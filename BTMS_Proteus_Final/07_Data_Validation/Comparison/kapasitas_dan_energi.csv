@@ -1,4 +1,4 @@
 ﻿sesi;peran;keterangan;muatan pada rentang beban (Ah);energi pack ukur (JK), hanya selang valid (Wh);energi pack model, selang yang sama (Wh);cakupan muatan selang JK (%);energi beban ukur (INA226), hanya selang valid (Wh);energi beban model, selang yang sama (Wh);cakupan muatan selang INA226 (%);energi pack ukur, celah data diinterpolasi linear (Wh);energi pack model, seluruh beban (Wh);median V pack ukur (V);median V pack model (V);hambatan enam kanal (mohm);hambatan jalur (mohm)
 M4;identifikasi;"1 Nov 2026 siang, 8,80 A, dari penuh sampai UVP; beban terhenti 44 s setelah 3600 s";9,0754;155,6;155,6;94,327;153,38;153,43;93,761;166,46;166,45;18,212;18,21;146,93;15,614
 M3;validasi;1 Nov 2026 dini hari, 8,80 A, dari penuh sampai UVP;8,2837;149,04;149,73;99,096;147,32;148,36;98,97;149,41;150,11;18,191;18,251;146,93;15,614
-S06;validasi;25 Des 2026, resistor wirewound 1-2 buah;3,0549;57,83;58,076;98,386;56,632;56,807;98,386;57,83;58,076;19,153;19,238;43,675;40,917
+S06;validasi sebagian;25 Des 2026, resistor wirewound 1-2 buah;3,0549;57,83;58,076;98,386;56,632;56,807;98,386;57,83;58,076;19,153;19,238;43,675;40,917

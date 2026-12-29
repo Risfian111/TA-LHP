@@ -1,0 +1,6 @@
+{
+ "project": "BTMS_Comm_Overrange.pdsprj",
+ "mega_ms": 20969,
+ "wall_s": 116.5,
+ "log": "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.\nLoaded netlist 'LISA1625.SDF' for design 'BTMS_Comm_Overrange.pdsprj'\nAVR Release 8.3SP0 build 25647 for ATMEGA2560.\tU1\nLoading HEX file 'firmware\\BTMS_Mega_R100_REV4.hex'.\tU1\nRead total of 15214 bytes from file 'firmware\\BTMS_Mega_R100_REV4.hex'.\tU1\nAVR Release 8.3SP0 build 25647 for ATMEGA328P.\tU2\nLoading HEX file 'firmware\\ina226_emul.hex'.\tU2\nRead total of 5982 bytes from file 'firmware\\ina226_emul.hex'.\tU2\nAVR Release 8.3SP0 build 25647 for ATMEGA328P.\tU3\nLoading HEX file 'firmware\\jkbms_emul.hex'.\tU3\nRead total of 6264 bytes from file 'firmware\\jkbms_emul.hex'.\tU3\nAVR Release 8.3SP0 build 25647 for ATMEGA644P.\tU4\nLoading HEX file 'firmware\\mcp2515_receiver.hex'.\tU4\nRead total of 8102 bytes from file 'firmware\\mcp2515_receiver.hex'.\tU4\nSimulation is not running in real time due to excessive CPU load."
+}

@@ -1,0 +1,24 @@
+﻿proyek;grafik;grafik dengan baris Simulation COMPLETE;sesi Proteus yang diperiksa;semua grafik mencapai waktu akhir di semua sesi;peringatan di semua sesi;hasil
+RC_Charging;2;2;2;ya;0;PASS
+RC_Charging_Discharging;5;5;2;ya;0;PASS
+RC_Equivalent_Load_Discharge;1;1;2;ya;0;PASS
+Cell_Level_6S_Baseline;8;8;2;ya;0;PASS
+Dynamic_OCV_SOC_Linear;8;8;2;ya;0;PASS
+Dynamic_OCV_SOC_LUT;8;8;2;ya;0;PASS
+SOC_Integrator;4;4;2;ya;0;PASS
+Static_Rint;5;5;2;ya;0;PASS
+CC_Discharge_Linear;10;10;5;ya;0;PASS
+CC_Discharge_LUT;10;10;2;ya;0;PASS
+Load_Switching;10;10;4;ya;0;PASS
+Wirewound_2;10;10;2;ya;0;PASS
+Wirewound_4;10;10;2;ya;0;PASS
+Wirewound_6;10;10;2;ya;0;PASS
+Wirewound_Comparison;12;12;2;ya;0;PASS
+INA226_Measurement_Model;10;10;2;ya;0;PASS
+BMS_Overvoltage;10;10;2;ya;0;PASS
+BMS_Undervoltage;10;10;4;ya;0;PASS
+Integrated_BTMS_Identified_M4;15;15;2;ya;0;PASS
+Integrated_BTMS_Theoretical;15;15;2;ya;0;PASS
+Replay_M3_Validasi;12;12;2;ya;0;PASS
+Replay_M4_Identifikasi;12;12;2;ya;0;PASS
+Replay_S06_Wirewound;12;12;2;ya;0;PASS

@@ -1,0 +1,26 @@
+﻿proyek;uji native di folder salinan;ERC;grafik dijalankan;berkas CSV sama persis;berkas CSV;ko-simulasi sampai (ms);teks terminal sama;berkas asli tidak berubah;diulang karena Proteus berhenti sendiri;status
+RC_Charging;PASS;bersih;2;2;2;;;ya;0;PASS
+RC_Charging_Discharging;PASS;bersih;5;5;5;;;ya;1;PASS
+RC_Equivalent_Load_Discharge;PASS;bersih;1;1;1;;;ya;0;PASS
+Cell_Level_6S_Baseline;PASS;bersih;8;8;8;;;ya;0;PASS
+Dynamic_OCV_SOC_Linear;PASS;bersih;8;8;8;;;ya;0;PASS
+Dynamic_OCV_SOC_LUT;PASS;bersih;8;8;8;;;ya;0;PASS
+SOC_Integrator;PASS;bersih;4;4;4;;;ya;0;PASS
+Static_Rint;PASS;bersih;5;5;5;;;ya;0;PASS
+CC_Discharge_Linear;PASS;bersih;10;10;10;;;ya;0;PASS
+CC_Discharge_LUT;PASS;bersih;10;10;10;;;ya;0;PASS
+Load_Switching;PASS;bersih;10;10;10;;;ya;0;PASS
+Wirewound_2;PASS;bersih;10;10;10;;;ya;0;PASS
+Wirewound_4;PASS;bersih;10;10;10;;;ya;0;PASS
+Wirewound_6;PASS;bersih;10;10;10;;;ya;0;PASS
+Wirewound_Comparison;PASS;bersih;12;12;12;;;ya;0;PASS
+INA226_Measurement_Model;PASS;bersih;10;10;10;;;ya;0;PASS
+BMS_Overvoltage;PASS;bersih;10;10;10;;;ya;0;PASS
+BMS_Undervoltage;PASS;bersih;10;10;10;;;ya;0;PASS
+BTMS_Comm_Overrange;PASS;bersih;0;0;0;9969;ya;ya;0;PASS
+BTMS_Comm_UVP;PASS;bersih;0;0;0;9969;ya;ya;0;PASS
+Integrated_BTMS_Identified_M4;PASS;bersih;15;15;15;;;ya;0;PASS
+Integrated_BTMS_Theoretical;PASS;bersih;15;15;15;;;ya;0;PASS
+Replay_M3_Validasi;PASS;bersih;12;12;12;;;ya;0;PASS
+Replay_M4_Identifikasi;PASS;bersih;12;12;12;;;ya;0;PASS
+Replay_S06_Wirewound;PASS;bersih;12;12;12;;;ya;0;PASS

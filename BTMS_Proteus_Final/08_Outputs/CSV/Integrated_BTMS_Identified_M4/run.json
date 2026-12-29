@@ -1,16 +1,16 @@
 {
  "project": "Integrated_BTMS_Identified_M4.pdsprj",
  "steps": {
-  "open": 7.4,
+  "open": 15.8,
   "nets": 78,
-  "saved": 366512,
+  "saved": 366508,
   "exit1": 0,
   "exit2": 0,
-  "total_s": 1064.4
+  "total_s": 532.0
  },
  "sim": {
   "OCV and Terminal Voltage": {
-   "sec": 3.48,
+   "sec": 2.95,
    "n": 797,
    "t": 3120.0,
    "last": {
@@ -23,7 +23,7 @@
    "warn": []
   },
   "Cell Voltages": {
-   "sec": 3.2,
+   "sec": 2.52,
    "n": 1296,
    "t": 3120.0,
    "last": {
@@ -39,7 +39,7 @@
    "warn": []
   },
   "Cell Minimum and Maximum": {
-   "sec": 3.56,
+   "sec": 3.29,
    "n": 764,
    "t": 3120.0,
    "last": {
@@ -51,7 +51,7 @@
    "warn": []
   },
   "Cell Voltage Delta": {
-   "sec": 3.21,
+   "sec": 3.56,
    "n": 676,
    "t": 3120.0,
    "last": {
@@ -63,7 +63,7 @@
    "warn": []
   },
   "Discharge Current": {
-   "sec": 2.85,
+   "sec": 3.4,
    "n": 1703,
    "t": 3120.0,
    "last": {
@@ -75,7 +75,7 @@
    "warn": []
   },
   "Discharged, Remaining Capacity": {
-   "sec": 3.26,
+   "sec": 2.94,
    "n": 1254,
    "t": 3120.0,
    "last": {
@@ -88,7 +88,7 @@
    "warn": []
   },
   "Accumulated Energy": {
-   "sec": 3.08,
+   "sec": 2.85,
    "n": 730,
    "t": 3120.0,
    "last": {
@@ -99,7 +99,7 @@
    "warn": []
   },
   "Shunt Voltage": {
-   "sec": 3.11,
+   "sec": 2.56,
    "n": 1693,
    "t": 3120.0,
    "last": {
@@ -111,7 +111,7 @@
    "warn": []
   },
   "Load Power": {
-   "sec": 2.97,
+   "sec": 2.34,
    "n": 2560,
    "t": 3120.0,
    "last": {
@@ -123,7 +123,7 @@
    "warn": []
   },
   "Power Loss": {
-   "sec": 3.04,
+   "sec": 2.37,
    "n": 773,
    "t": 3120.0,
    "last": {
@@ -136,7 +136,7 @@
    "warn": []
   },
   "BMS Protection Status": {
-   "sec": 2.9,
+   "sec": 2.47,
    "n": 633,
    "t": 3120.0,
    "last": {
@@ -151,7 +151,7 @@
    "warn": []
   },
   "UVP Detail: Cell Voltages": {
-   "sec": 55.41,
+   "sec": 48.7,
    "n": 587,
    "t": 3120.0,
    "last": {
@@ -169,7 +169,7 @@
    "warn": []
   },
   "UVP Detail: Pack Current": {
-   "sec": 61.65,
+   "sec": 77.96,
    "n": 4372,
    "t": 3120.0,
    "last": {
@@ -181,7 +181,7 @@
    "warn": []
   },
   "UVP Detail: Timer, UVP, DSG": {
-   "sec": 59.67,
+   "sec": 49.4,
    "n": 4885,
    "t": 3120.0,
    "last": {
@@ -194,7 +194,7 @@
    "warn": []
   },
   "UVP Detail: Bus Voltage": {
-   "sec": 50.55,
+   "sec": 55.83,
    "n": 1438,
    "t": 3120.0,
    "last": {
@@ -215,7 +215,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6073.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5710.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell Voltages": [
@@ -226,7 +226,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6079.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5717.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell Minimum and Maximum": [
@@ -237,7 +237,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6086.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5724.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell Voltage Delta": [
@@ -248,7 +248,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6093.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5732.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Discharge Current": [
@@ -259,7 +259,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6098.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5740.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Discharged, Remaining Capacity": [
@@ -270,7 +270,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6104.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5748.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Accumulated Energy": [
@@ -281,7 +281,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6110.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5755.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Shunt Voltage": [
@@ -292,7 +292,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6116.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5762.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Load Power": [
@@ -303,7 +303,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6121.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5767.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Power Loss": [
@@ -314,7 +314,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6127.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5772.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "BMS Protection Status": [
@@ -325,7 +325,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [B0676DE5]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6132.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5777.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "UVP Detail: Cell Voltages": [
@@ -336,7 +336,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [A7D34544]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6138.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5783.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "UVP Detail: Pack Current": [
@@ -347,7 +347,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [A7D34544]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6195.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5834.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "UVP Detail: Timer, UVP, DSG": [
@@ -358,7 +358,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [A7D34544]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6260.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5915.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ],
   "UVP Detail: Bus Voltage": [
@@ -369,7 +369,7 @@
    "Partition analysis completed OK.",
    "Simulating partition [A7D34544]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA6321.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
+   "Loaded netlist 'LISA5967.SDF' for design 'Integrated_BTMS_Identified_M4.pdsprj'",
    "Simulation COMPLETE."
   ]
  },
@@ -397,7 +397,7 @@
   "UVP Detail: Bus Voltage"
  ],
  "reopen": {
-  "sec": 7.1,
+  "sec": 8.2,
   "same_nets": true,
   "same_parts": true,
   "graphs": true,
@@ -405,5 +405,6 @@
  },
  "netcheck": [],
  "all_graphs": true,
+ "inside_sheet": true,
  "native_pass": true
 }

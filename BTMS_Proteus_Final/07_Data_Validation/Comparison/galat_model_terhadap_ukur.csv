@@ -53,21 +53,21 @@ M3;validasi;7 Ah sampai UVP;tegangan kanal sel 6;mV;246;9,033;9,088;11,23;9,033
 M3;validasi;7 Ah sampai UVP;tegangan pack (jumlah enam sel JK);mV;246;212,4;242,6;509;212,4
 M3;validasi;7 Ah sampai UVP;tegangan beban (INA226);mV;246;259,2;285,1;566,1;259,2
 M3;validasi;7 Ah sampai UVP;arus INA226 mentah terhadap arus acuan;A;246;1,795;1,795;1,813;-1,795
-S06;validasi;seluruh beban;tegangan kanal sel 1;mV;859;16,49;16,71;19,17;16,43
-S06;validasi;seluruh beban;tegangan kanal sel 2;mV;859;60,49;64,52;93,47;60,49
-S06;validasi;seluruh beban;tegangan kanal sel 3;mV;859;22,6;24,14;79,47;-22,6
-S06;validasi;seluruh beban;tegangan kanal sel 4;mV;859;16,58;18,52;74,51;-16,58
-S06;validasi;seluruh beban;tegangan kanal sel 5;mV;859;12,72;13,93;49,01;10,27
-S06;validasi;seluruh beban;tegangan kanal sel 6;mV;859;33,28;34,99;54,76;33,28
-S06;validasi;seluruh beban;tegangan pack (jumlah enam sel JK);mV;859;87,34;88,77;139,1;81,3
-S06;validasi;seluruh beban;tegangan beban (INA226);mV;859;65,5;67,5;154,2;57,71
-S06;validasi;seluruh beban;arus INA226 mentah terhadap arus acuan;A;859;3,71;3,711;3,901;-3,71
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 1;mV;785;16,98;17;19,09;16,98
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 2;mV;785;64,24;67,17;93,47;64,24
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 3;mV;785;20,54;20,55;22,74;-20,54
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 4;mV;785;14,66;14,69;17,87;-14,66
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 5;mV;785;12,3;12,88;17,67;12,3
-S06;validasi;setelah 0,3 Ah;tegangan kanal sel 6;mV;785;31,76;33,3;49,26;31,76
-S06;validasi;setelah 0,3 Ah;tegangan pack (jumlah enam sel JK);mV;785;90,08;90,54;112,9;90,08
-S06;validasi;setelah 0,3 Ah;tegangan beban (INA226);mV;785;66,21;66,99;94,4;66,21
-S06;validasi;setelah 0,3 Ah;arus INA226 mentah terhadap arus acuan;A;785;3,7;3,7;3,82;-3,7
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 1;mV;859;16,49;16,71;19,17;16,43
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 2;mV;859;60,49;64,52;93,47;60,49
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 3;mV;859;22,6;24,14;79,47;-22,6
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 4;mV;859;16,58;18,52;74,51;-16,58
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 5;mV;859;12,72;13,93;49,01;10,27
+S06;validasi sebagian;seluruh beban;tegangan kanal sel 6;mV;859;33,28;34,99;54,76;33,28
+S06;validasi sebagian;seluruh beban;tegangan pack (jumlah enam sel JK);mV;859;87,34;88,77;139,1;81,3
+S06;validasi sebagian;seluruh beban;tegangan beban (INA226);mV;859;65,5;67,5;154,2;57,71
+S06;validasi sebagian;seluruh beban;arus INA226 mentah terhadap arus acuan;A;859;3,71;3,711;3,901;-3,71
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 1;mV;785;16,98;17;19,09;16,98
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 2;mV;785;64,24;67,17;93,47;64,24
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 3;mV;785;20,54;20,55;22,74;-20,54
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 4;mV;785;14,66;14,69;17,87;-14,66
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 5;mV;785;12,3;12,88;17,67;12,3
+S06;validasi sebagian;setelah 0,3 Ah;tegangan kanal sel 6;mV;785;31,76;33,3;49,26;31,76
+S06;validasi sebagian;setelah 0,3 Ah;tegangan pack (jumlah enam sel JK);mV;785;90,08;90,54;112,9;90,08
+S06;validasi sebagian;setelah 0,3 Ah;tegangan beban (INA226);mV;785;66,21;66,99;94,4;66,21
+S06;validasi sebagian;setelah 0,3 Ah;arus INA226 mentah terhadap arus acuan;A;785;3,7;3,7;3,82;-3,7

@@ -1,0 +1,29 @@
+{
+ "project": "BTMS_Comm_UVP.pdsprj",
+ "steps": {
+  "open": 4.6,
+  "nets": 166,
+  "saved": 23167,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 37.0
+ },
+ "sim": {},
+ "logs": {},
+ "notes": [],
+ "netlist": {
+  "nets": 166,
+  "parts": 14
+ },
+ "erc": true,
+ "graphs": [],
+ "reopen": {
+  "sec": 5.2,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true
+ },
+ "netcheck": [],
+ "all_graphs": true,
+ "native_pass": true
+}

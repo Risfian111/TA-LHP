@@ -1,0 +1,3 @@
+# Preserve the checksums listed in daftar_hex.csv on checkout.
+06_Integrated_System/Communication/firmware/*.hex -text
+06_Integrated_System/Communication/emulator/* -text

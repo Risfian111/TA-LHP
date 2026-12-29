@@ -1,0 +1,29 @@
+{
+ "project": "BTMS_Comm_Overrange.pdsprj",
+ "steps": {
+  "open": 4.8,
+  "nets": 166,
+  "saved": 23396,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 36.2
+ },
+ "sim": {},
+ "logs": {},
+ "notes": [],
+ "netlist": {
+  "nets": 166,
+  "parts": 16
+ },
+ "erc": true,
+ "graphs": [],
+ "reopen": {
+  "sec": 5.4,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true
+ },
+ "netcheck": [],
+ "all_graphs": true,
+ "native_pass": true
+}

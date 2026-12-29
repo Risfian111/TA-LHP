@@ -1,21 +1,21 @@
 ﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
-Cell_Level_6S_Baseline;Cell Voltages;Sel 1;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltages;Sel 2;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltages;Sel 3;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltages;Sel 4;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltages;Sel 5;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltages;Sel 6;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Minimum and Maximum;Minimum;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Minimum and Maximum;Maksimum;V;81;1;2,307e-06;2,82424e-06;4,99966e-06;0,0003;3,33;3,33;PASS
-Cell_Level_6S_Baseline;Cell Voltage Delta;Delta;V;805;17;4,71643e-13;4,71711e-13;4,93383e-13;0,0003;4,64961e-13;0;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 1;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 2;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 3;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 4;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 5;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Cell State of Charge;Sel 6;%;87;16;2,24582e-05;2,73474e-05;4,56222e-05;0,001;83,3333;83,3333;PASS
-Cell_Level_6S_Baseline;Pack Terminal Voltage;V pack;V;81;1;1,1665e-05;1,37166e-05;5e-05;0,0005;19,98;19,98;PASS
-Cell_Level_6S_Baseline;Discharge Current;I;A;111;1;7,24319e-12;1,20726e-11;2,18279e-11;0,0001;-2,00089e-11;0;PASS
-Cell_Level_6S_Baseline;Shunt Voltage;V shunt;V;81;1;1,5359e-15;4,654e-15;1,77636e-14;1e-07;1,42109e-14;0;PASS
-Cell_Level_6S_Baseline;Pack Power;P pack;W;113;1;0,000160435;0,000232874;0,000480347;0,01;-3,99777e-10;0;PASS
-Cell_Level_6S_Baseline;Pack Terminal Voltage;terhadap CC_Discharge_LUT 0,4C;V;400;0;3,18475e-05;3,57867e-05;0,000260566;0,001;19,98;19,98;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 1;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 2;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 3;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 4;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 5;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltages;Sel 6;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Minimum and Maximum;Minimum;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Minimum and Maximum;Maksimum;V;82;4;2,25322e-06;2,75228e-06;4,76352e-06;0,0003;3,33;3,33;PASS
+Cell_Level_6S_Baseline;Cell Voltage Delta;Delta;V;807;18;4,71834e-13;4,71905e-13;4,93383e-13;0,0003;4,66294e-13;0;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 1;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 2;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 3;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 4;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 5;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Cell State of Charge;Sel 6;%;87;18;2,28767e-05;2,75769e-05;4,91e-05;0,001;83,3333;83,3333;PASS
+Cell_Level_6S_Baseline;Pack Terminal Voltage;V pack;V;82;4;1,4365e-05;1,64492e-05;5e-05;0,0005;19,98;19,98;PASS
+Cell_Level_6S_Baseline;Discharge Current;I;A;100;1;5,85715e-12;1,08821e-11;2,18279e-11;0,0001;-2,00089e-11;0;PASS
+Cell_Level_6S_Baseline;Shunt Voltage;V shunt;V;82;4;1,51718e-15;4,62553e-15;1,77636e-14;1e-07;1,42109e-14;0;PASS
+Cell_Level_6S_Baseline;Pack Power;P pack;W;132;4;0,000190547;0,000252982;0,000483903;0,01;-3,99777e-10;0;PASS
+Cell_Level_6S_Baseline;Pack Terminal Voltage;terhadap CC_Discharge_LUT 0,4C;V;400;0;2,0148e-05;2,49422e-05;5,58106e-05;0,001;19,98;19,98;PASS

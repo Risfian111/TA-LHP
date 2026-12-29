@@ -1,0 +1,617 @@
+﻿proyek;jaringan;pin yang tersambung;jumlah pin
+01_RC_Dynamics/RC_Charging.pdsprj;#00000;R1.1 V1.+;2
+01_RC_Dynamics/RC_Charging.pdsprj;#00002;C1.1 R1.2;2
+01_RC_Dynamics/RC_Charging.pdsprj;GND;C1.2 V1.-;2
+01_RC_Dynamics/RC_Charging_Discharging.pdsprj;#00000;R1.1 V1.+;2
+01_RC_Dynamics/RC_Charging_Discharging.pdsprj;#00002;C1.1 R1.2;2
+01_RC_Dynamics/RC_Charging_Discharging.pdsprj;#00004;C2.1 R2.2;2
+01_RC_Dynamics/RC_Charging_Discharging.pdsprj;GND;C1.2 C2.2 V1.-;3
+01_RC_Dynamics/RC_Equivalent_Load_Discharge.pdsprj;#00001;C_REF2.1 R_EQ2.2;2
+01_RC_Dynamics/RC_Equivalent_Load_Discharge.pdsprj;#00004;C_REF4.1 R_EQ4.2;2
+01_RC_Dynamics/RC_Equivalent_Load_Discharge.pdsprj;#00007;C_REF6.1 R_EQ6.2;2
+01_RC_Dynamics/RC_Equivalent_Load_Discharge.pdsprj;GND;C_REF2.2 C_REF4.2 C_REF6.2;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00088;E_MAX_1.+ E_MAX_2.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00092;E_MAX_2.+ E_MAX_3.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00095;E_MAX_3.+ E_MAX_4.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00098;E_MAX_4.+ E_MAX_5.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00104;E_MIN_1.+ E_MIN_2.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00108;E_MIN_2.+ E_MIN_3.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00111;E_MIN_3.+ E_MIN_4.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;#00114;E_MIN_4.+ E_MIN_5.A;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X1;C_INT_1.1 E_CELL_1.A G_INT_1.-;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X2;C_INT_2.1 E_CELL_2.A G_INT_2.-;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X3;C_INT_3.1 E_CELL_3.A G_INT_3.-;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X4;C_INT_4.1 E_CELL_4.A G_INT_4.-;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X5;C_INT_5.1 E_CELL_5.A G_INT_5.-;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;X6;C_INT_6.1 E_CELL_6.A G_INT_6.- G_LOAD.B;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;SP;FU1.2 G_INT_1.P G_INT_2.P G_INT_3.P G_INT_4.P G_INT_5.P G_INT_6.P R_SHUNT.1;8
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;SN;G_INT_1.N G_INT_2.N G_INT_3.N G_INT_4.N G_INT_5.N G_INT_6.N G_LOAD.+ R_SHUNT.2;8
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C1;E_CELL_2.- E_VC_1.A E_VC_2.B R_INT_1.2;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C2;E_CELL_3.- E_VC_2.A E_VC_3.B R_INT_2.2;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C3;E_CELL_4.- E_VC_3.A E_VC_4.B R_INT_3.2;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C4;E_CELL_5.- E_VC_4.A E_VC_5.B R_INT_4.2;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C6;E_VC_6.A FU1.1 R_INT_6.2;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;C5;E_CELL_6.- E_VC_5.A E_VC_6.B R_INT_5.2;4
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VMAX;E_DELTA.A E_MAX_5.+;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC1;E_MAX_1.A E_MIN_1.A E_VC_1.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC2;E_MAX_1.B E_MIN_1.B E_VC_2.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC3;E_MAX_2.B E_MIN_2.B E_VC_3.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC4;E_MAX_3.B E_MIN_3.B E_VC_4.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC5;E_MAX_4.B E_MIN_4.B E_VC_5.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VMIN;E_DELTA.B E_MIN_5.+;2
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;VC6;E_MAX_5.B E_MIN_5.B E_VC_6.+;3
+02_Battery_Rint_Model/Cell_Level_6S/Cell_Level_6S_Baseline.pdsprj;GND;C_INT_1.2 C_INT_2.2 C_INT_3.2 C_INT_4.2 C_INT_5.2 C_INT_6.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B E_DELTA.- E_MAX_1.- E_MAX_2.- E_MAX_3.- E_MAX_4.- E_MAX_5.- E_MIN_1.- E_MIN_2.- E_MIN_3.- E_MIN_4.- E_MIN_5.- E_VC_1.- E_VC_1.B E_VC_2.- E_VC_3.- E_VC_4.- E_VC_5.- E_VC_6.- G_INT_1.+ G_INT_2.+ G_INT_3.+ G_INT_4.+ G_INT_5.+ G_INT_6.+ G_LOAD.-;38
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;#00000;E_SOC_A.- V_OCV_A.+;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;#00002;E_SOC_A.+ R_PACK_A.1;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;#00005;FU_A.1 R_PACK_A.2;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;#00016;C_E_A.1 G_E_A.-;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;X_A;C_INT_A.1 E_SOC_A.P G_INT_A.- G_LOAD_A.B;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;SN_A;G_E_A.B G_INT_A.N G_LOAD_A.+ R_SHUNT_A.2;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_Linear.pdsprj;GND;C_E_A.2 C_INT_A.2 E_SOC_A.N G_E_A.+ G_INT_A.+ G_LOAD_A.- V_OCV_A.-;7
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00015;C_E_A.1 G_E_A.-;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00019;E_OCV_B.+ R_PACK_B.1;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00023;FU_B.1 R_PACK_B.2;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;#00034;C_E_B.1 G_E_B.-;2
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.- G_LOAD_A.B;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;SN_A;G_E_A.B G_INT_A.N G_LOAD_A.+ R_SHUNT_A.2;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;X_B;C_INT_B.1 E_OCV_B.A G_INT_B.- G_LOAD_B.B;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;SP_B;FU_B.2 G_E_B.A G_INT_B.P R_SHUNT_B.1;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;SN_B;G_E_B.B G_INT_B.N G_LOAD_B.+ R_SHUNT_B.2;4
+02_Battery_Rint_Model/Dynamic_OCV_SOC/Dynamic_OCV_SOC_LUT.pdsprj;GND;C_E_A.2 C_E_B.2 C_INT_A.2 C_INT_B.2 E_OCV_A.- E_OCV_A.B E_OCV_B.- E_OCV_B.B G_E_A.+ G_E_B.+ G_INT_A.+ G_INT_B.+ G_LOAD_A.- G_LOAD_B.-;14
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00001;G_INT_A.P R_IN_A.2;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00002;C_INT_A.1 G_INT_A.-;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00004;G_INT_B.P R_IN_B.2;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00005;C_INT_B.1 G_INT_B.-;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00007;G_INT_C.P R_IN_C.2;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;#00008;C_INT_C.1 G_INT_C.-;2
+02_Battery_Rint_Model/SOC_Integrator/SOC_Integrator.pdsprj;GND;C_INT_A.2 C_INT_B.2 C_INT_C.2 G_INT_A.+ G_INT_A.N G_INT_B.+ G_INT_B.N G_INT_C.+ G_INT_C.N R_IN_A.1 R_IN_B.1 R_IN_C.1;12
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00000;R_PACK_A.1 V_OCV_A.+;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00002;I_LOAD_A.+ R_PACK_A.2;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00003;I_LOAD_A.- R_SHUNT_A.1;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00004;R_PACK_B.1 V_OCV_B.+;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00006;I_LOAD_B.+ R_PACK_B.2;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00007;I_LOAD_B.- R_SHUNT_B.1;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00008;R_PACK_C.1 V_OCV_C.+;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00010;I_LOAD_C.+ R_PACK_C.2;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00011;I_LOAD_C.- R_SHUNT_C.1;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00012;R_PACK_D.1 V_OCV_D.+;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00014;R_PACK_D.2 R_SHUNT_D.1;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;#00015;I_LOAD_D.+ R_SHUNT_D.2;2
+02_Battery_Rint_Model/Static_Rint/Static_Rint.pdsprj;GND;I_LOAD_D.- R_SHUNT_A.2 R_SHUNT_B.2 R_SHUNT_C.2 V_OCV_A.- V_OCV_B.- V_OCV_C.- V_OCV_D.-;8
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00000;E_SOC_A.- V_OCV_A.+;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00002;E_SOC_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00005;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00016;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00020;E_SOC_B.- V_OCV_B.+;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00022;E_SOC_B.+ R_PACK_B.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00025;FU_B.1 R_PACK_B.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00036;C_E_B.1 G_E_B.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00040;E_SOC_C.- V_OCV_C.+;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00042;E_SOC_C.+ R_PACK_C.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00045;FU_C.1 R_PACK_C.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;#00056;C_E_C.1 G_E_C.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;X_A;C_INT_A.1 E_SOC_A.P G_INT_A.- G_LOAD_A.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SN_A;G_E_A.B G_INT_A.N G_LOAD_A.+ R_SHUNT_A.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;X_B;C_INT_B.1 E_SOC_B.P G_INT_B.- G_LOAD_B.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SP_B;FU_B.2 G_E_B.A G_INT_B.P R_SHUNT_B.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SN_B;G_E_B.B G_INT_B.N G_LOAD_B.+ R_SHUNT_B.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;X_C;C_INT_C.1 E_SOC_C.P G_INT_C.- G_LOAD_C.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SP_C;FU_C.2 G_E_C.A G_INT_C.P R_SHUNT_C.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;SN_C;G_E_C.B G_INT_C.N G_LOAD_C.+ R_SHUNT_C.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_Linear.pdsprj;GND;C_E_A.2 C_E_B.2 C_E_C.2 C_INT_A.2 C_INT_B.2 C_INT_C.2 E_SOC_A.N E_SOC_B.N E_SOC_C.N G_E_A.+ G_E_B.+ G_E_C.+ G_INT_A.+ G_INT_B.+ G_INT_C.+ G_LOAD_A.- G_LOAD_B.- G_LOAD_C.- V_OCV_A.- V_OCV_B.- V_OCV_C.-;21
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00015;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00019;E_OCV_B.+ R_PACK_B.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00023;FU_B.1 R_PACK_B.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00034;C_E_B.1 G_E_B.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00038;E_OCV_C.+ R_PACK_C.1;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00042;FU_C.1 R_PACK_C.2;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;#00053;C_E_C.1 G_E_C.-;2
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.- G_LOAD_A.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SN_A;G_E_A.B G_INT_A.N G_LOAD_A.+ R_SHUNT_A.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;X_B;C_INT_B.1 E_OCV_B.A G_INT_B.- G_LOAD_B.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SP_B;FU_B.2 G_E_B.A G_INT_B.P R_SHUNT_B.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SN_B;G_E_B.B G_INT_B.N G_LOAD_B.+ R_SHUNT_B.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;X_C;C_INT_C.1 E_OCV_C.A G_INT_C.- G_LOAD_C.B;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SP_C;FU_C.2 G_E_C.A G_INT_C.P R_SHUNT_C.1;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;SN_C;G_E_C.B G_INT_C.N G_LOAD_C.+ R_SHUNT_C.2;4
+03_Discharge_Scenarios/Constant_Current/CC_Discharge_LUT.pdsprj;GND;C_E_A.2 C_E_B.2 C_E_C.2 C_INT_A.2 C_INT_B.2 C_INT_C.2 E_OCV_A.- E_OCV_A.B E_OCV_B.- E_OCV_B.B E_OCV_C.- E_OCV_C.B G_E_A.+ G_E_B.+ G_E_C.+ G_INT_A.+ G_INT_B.+ G_INT_C.+ G_LOAD_A.- G_LOAD_B.- G_LOAD_C.-;21
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00007;R_LOAD_1.2 SW1.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00010;R_LOAD_2.2 SW2.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00013;R_LOAD_3.2 SW3.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00016;R_LOAD_4.2 SW4.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00019;R_LOAD_5.2 SW5.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00022;R_LOAD_6.2 SW6.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;#00031;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;SN_A;G_E_A.B G_INT_A.N R_SHUNT_A.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+;9
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;ON_A;SW1.P SW2.P;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;ON_B;SW3.P SW4.P;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;ON_C;SW5.P SW6.P;2
+03_Discharge_Scenarios/Load_Switching/Load_Switching.pdsprj;GND;C_E_A.2 C_INT_A.2 E_OCV_A.- E_OCV_A.B G_E_A.+ G_INT_A.+ R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N;18
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00007;R_LOAD_1.2 SW1.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00010;R_LOAD_2.2 SW2.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00013;R_LOAD_3.2 SW3.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00015;R_LOAD_4.2 SW4.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00017;R_LOAD_5.2 SW5.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00019;R_LOAD_6.2 SW6.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;#00027;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;SN_A;G_E_A.B G_INT_A.N R_SHUNT_A.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+;9
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;ON;SW1.P SW2.P;2
+03_Discharge_Scenarios/Wirewound_2/Wirewound_2.pdsprj;GND;C_E_A.2 C_INT_A.2 E_OCV_A.- E_OCV_A.B G_E_A.+ G_INT_A.+ R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 SW1.N SW2.N SW3.N SW3.P SW4.N SW4.P SW5.N SW5.P SW6.N SW6.P;22
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00007;R_LOAD_1.2 SW1.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00010;R_LOAD_2.2 SW2.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00013;R_LOAD_3.2 SW3.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00016;R_LOAD_4.2 SW4.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00019;R_LOAD_5.2 SW5.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00021;R_LOAD_6.2 SW6.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;#00029;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;SN_A;G_E_A.B G_INT_A.N R_SHUNT_A.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+;9
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;ON;SW1.P SW2.P SW3.P SW4.P;4
+03_Discharge_Scenarios/Wirewound_4/Wirewound_4.pdsprj;GND;C_E_A.2 C_INT_A.2 E_OCV_A.- E_OCV_A.B G_E_A.+ G_INT_A.+ R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW5.P SW6.N SW6.P;20
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00007;R_LOAD_1.2 SW1.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00010;R_LOAD_2.2 SW2.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00013;R_LOAD_3.2 SW3.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00016;R_LOAD_4.2 SW4.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00019;R_LOAD_5.2 SW5.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00022;R_LOAD_6.2 SW6.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;#00031;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;SN_A;G_E_A.B G_INT_A.N R_SHUNT_A.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+;9
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;ON;SW1.P SW2.P SW3.P SW4.P SW5.P SW6.P;6
+03_Discharge_Scenarios/Wirewound_6/Wirewound_6.pdsprj;GND;C_E_A.2 C_INT_A.2 E_OCV_A.- E_OCV_A.B G_E_A.+ G_INT_A.+ R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N;18
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00007;R_LOAD_A.2 SW_A.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00016;C_E_A.1 G_E_A.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00020;E_OCV_B.+ R_PACK_B.1;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00024;FU_B.1 R_PACK_B.2;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00027;R_LOAD_B.2 SW_B.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00036;C_E_B.1 G_E_B.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00040;E_OCV_C.+ R_PACK_C.1;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00044;FU_C.1 R_PACK_C.2;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00047;R_LOAD_C.2 SW_C.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00056;C_E_C.1 G_E_C.-;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00060;R_ID2.2 V_ID2.+;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00062;R_ID4.2 V_ID4.+;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;#00064;R_ID6.2 V_ID6.+;2
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SP_A;FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SN_A;G_E_A.B G_INT_A.N R_SHUNT_A.2 SW_A.+;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;X_B;C_INT_B.1 E_OCV_B.A G_INT_B.-;3
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SP_B;FU_B.2 G_E_B.A G_INT_B.P R_SHUNT_B.1;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SN_B;G_E_B.B G_INT_B.N R_SHUNT_B.2 SW_B.+;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;X_C;C_INT_C.1 E_OCV_C.A G_INT_C.-;3
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SP_C;FU_C.2 G_E_C.A G_INT_C.P R_SHUNT_C.1;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;SN_C;G_E_C.B G_INT_C.N R_SHUNT_C.2 SW_C.+;4
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;ON;SW_A.P SW_B.P SW_C.P;3
+03_Discharge_Scenarios/Wirewound_Comparison/Wirewound_Comparison.pdsprj;GND;C_E_A.2 C_E_B.2 C_E_C.2 C_INT_A.2 C_INT_B.2 C_INT_C.2 E_OCV_A.- E_OCV_A.B E_OCV_B.- E_OCV_B.B E_OCV_C.- E_OCV_C.B G_E_A.+ G_E_B.+ G_E_C.+ G_INT_A.+ G_INT_B.+ G_INT_C.+ R_ID2.1 R_ID4.1 R_ID6.1 R_LOAD_A.1 R_LOAD_B.1 R_LOAD_C.1 SW_A.N SW_B.N SW_C.N V_ID2.- V_ID4.- V_ID6.-;30
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00000;E_OCV_A.+ R_PACK_A.1;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00004;FU_A.1 R_PACK_A.2;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00007;R_LOAD_1.2 SW1.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00010;R_LOAD_2.2 SW2.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00013;R_LOAD_3.2 SW3.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00016;R_LOAD_4.2 SW4.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00019;R_LOAD_5.2 SW5.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00022;R_LOAD_6.2 SW6.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00050;C_AH.1 G_AH.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00055;C_WH.1 G_WH.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;#00065;C_E_A.1 G_E_A.-;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;VSH;E_ADCS.A E_VSH.+;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;ADCS;E_ADCS.+ E_IINA.A;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;ADCB;E_ADCB.+ E_PINA.A;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;IINA;E_ICAN.A E_IINA.+ E_PINA.B G_AH.P;4
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;PINA;E_PINA.+ G_WH.P;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;X_A;C_INT_A.1 E_OCV_A.A G_INT_A.-;3
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;SP_A;E_VSH.A FU_A.2 G_E_A.A G_INT_A.P R_SHUNT_A.1;5
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;SN_A;E_ADCB.A E_VSH.B G_E_A.B G_INT_A.N R_SHUNT_A.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+;11
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;SPT;E_IT.A G_T.- R_SHUNT_T.1;3
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;ON_A;SW1.P SW2.P;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;ON_B;SW3.P SW4.P;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;ON_C;SW5.P SW6.P;2
+04_Monitoring_INA226/INA226_Measurement_Model.pdsprj;GND;C_AH.2 C_E_A.2 C_INT_A.2 C_WH.2 E_ADCB.- E_ADCB.B E_ADCS.- E_ADCS.B E_ICAN.- E_ICAN.B E_IINA.- E_IINA.B E_IT.- E_IT.B E_OCV_A.- E_OCV_A.B E_PINA.- E_VSH.- G_AH.+ G_AH.N G_E_A.+ G_INT_A.+ G_T.+ G_T.B G_WH.+ G_WH.N R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 R_SHUNT_T.2 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N;39
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00028;D_CHG.K D_DSG.K Q_CHG.+ Q_DSG.-;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00034;R_LOAD_1.2 SW1.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00037;R_LOAD_2.2 SW2.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00040;R_LOAD_3.2 SW3.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00043;R_LOAD_4.2 SW4.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00046;R_LOAD_5.2 SW5.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00049;R_LOAD_6.2 SW6.-;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00110;E_MAX_1.+ E_MAX_2.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00114;E_MAX_2.+ E_MAX_3.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00117;E_MAX_3.+ E_MAX_4.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00120;E_MAX_4.+ E_MAX_5.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00126;E_MIN_1.+ E_MIN_2.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00130;E_MIN_2.+ E_MIN_3.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00133;E_MIN_3.+ E_MIN_4.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00136;E_MIN_4.+ E_MIN_5.A;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00149;K_IMB.- R_IMB.2;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00153;G_UV.A K_UV.+;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00165;G_OV.A K_OV.+;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00177;G_OC.A K_OC.+;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00189;G_CO.A K_CO.+;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;#00209;S_CHG.+ V_CHG.+;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X1;C_INT_1.1 E_CELL_1.A G_INT_1.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X2;C_INT_2.1 E_CELL_2.A G_INT_2.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X3;C_INT_3.1 E_CELL_3.A G_INT_3.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X4;C_INT_4.1 E_CELL_4.A G_INT_4.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X5;C_INT_5.1 E_CELL_5.A G_INT_5.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;X6;C_INT_6.1 E_CELL_6.A G_INT_6.-;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;SP;FU1.2 G_INT_1.P G_INT_2.P G_INT_3.P G_INT_4.P G_INT_5.P G_INT_6.P R_SHUNT.1;8
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C1;E_CELL_2.- E_VC_1.A E_VC_2.B R_INT_1.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C2;E_CELL_3.- E_VC_2.A E_VC_3.B R_INT_2.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C3;E_CELL_4.- E_VC_3.A E_VC_4.B R_INT_3.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C4;E_CELL_5.- E_VC_4.A E_VC_5.B R_INT_4.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C6;E_VC_6.A FU1.1 R_INT_6.2;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;C5;E_CELL_6.- E_VC_5.A E_VC_6.B R_INT_5.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC1;E_MAX_1.A E_MIN_1.A E_VC_1.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC2;E_MAX_1.B E_MIN_1.B E_VC_2.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC3;E_MAX_2.B E_MIN_2.B E_VC_3.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC4;E_MAX_3.B E_MIN_3.B E_VC_4.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC5;E_MAX_4.B E_MIN_4.B E_VC_5.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VC6;E_MAX_5.B E_MIN_5.B E_VC_6.+;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;JKN;D_DSG.A E_IJK.A Q_DSG.+ R_JK.2;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VDELTA;E_DELTA.+ K_IMB.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VMIN;E_DELTA.B E_MIN_5.+ K_UV.A;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;TUV;C_UV.1 G_UV.+ G_UV.B S_UV.P;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;VMAX;E_DELTA.A E_MAX_5.+ K_OV.A;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;TOV;C_OV.1 G_OV.+ G_OV.B S_OV.P;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;TOC;C_OC.1 G_OC.+ G_OC.B S_OC.P;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;IJK;E_IJK.+ K_CO.A K_OC.A;3
+05_BMS_Protection/BMS_Overvoltage.pdsprj;TCO;C_CO.1 G_CO.+ G_CO.B S_CO.P;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;V1;K_IMB.+ S_CO.+ S_OC.+ S_OV.+ S_UV.+ V_DD.+;6
+05_BMS_Protection/BMS_Overvoltage.pdsprj;DSG;E_DSG.+ Q_DSG.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;UV;E_DSG.A K_UV.B R2_UV.2 S_UV.-;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;OC;E_DSG.B K_OC.B R2_OC.2 S_OC.-;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;CHG;E_CHG.+ Q_CHG.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;OV;E_CHG.A K_OV.B R2_OV.2 S_OV.-;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;CO;E_CHG.B K_CO.B R2_CO.2 S_CO.-;4
+05_BMS_Protection/BMS_Overvoltage.pdsprj;PN;D_CHG.A Q_CHG.- R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 V_CHG.-;9
+05_BMS_Protection/BMS_Overvoltage.pdsprj;SN;G_INT_1.N G_INT_2.N G_INT_3.N G_INT_4.N G_INT_5.N G_INT_6.N R_SHUNT.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+ S_CHG.-;14
+05_BMS_Protection/BMS_Overvoltage.pdsprj;ON_A;SW1.P SW2.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;ON_B;SW3.P SW4.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;ON_C;SW5.P SW6.P;2
+05_BMS_Protection/BMS_Overvoltage.pdsprj;GND;C_CO.2 C_INT_1.2 C_INT_2.2 C_INT_3.2 C_INT_4.2 C_INT_5.2 C_INT_6.2 C_OC.2 C_OV.2 C_UV.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B E_CHG.- E_DELTA.- E_DSG.- E_IJK.- E_IJK.B E_MAX_1.- E_MAX_2.- E_MAX_3.- E_MAX_4.- E_MAX_5.- E_MIN_1.- E_MIN_2.- E_MIN_3.- E_MIN_4.- E_MIN_5.- E_VC_1.- E_VC_2.- E_VC_3.- E_VC_4.- E_VC_5.- E_VC_6.- G_CO.- G_INT_1.+ G_INT_2.+ G_INT_3.+ G_INT_4.+ G_INT_5.+ G_INT_6.+ G_OC.- G_OV.- G_UV.- K_CO.- K_IMB.N K_OC.- K_OV.- K_UV.- Q_CHG.N Q_DSG.N R2_CO.1 R2_OC.1 R2_OV.1 R2_UV.1 R_IMB.1 R_JK.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N S_CHG.N S_CO.N S_OC.N S_OV.N S_UV.N V_DD.-;73
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00028;D_CHG.K D_DSG.K Q_CHG.+ Q_DSG.-;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00034;R_LOAD_1.2 SW1.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00037;R_LOAD_2.2 SW2.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00040;R_LOAD_3.2 SW3.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00043;R_LOAD_4.2 SW4.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00046;R_LOAD_5.2 SW5.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00049;R_LOAD_6.2 SW6.-;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00110;E_MAX_1.+ E_MAX_2.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00114;E_MAX_2.+ E_MAX_3.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00117;E_MAX_3.+ E_MAX_4.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00120;E_MAX_4.+ E_MAX_5.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00126;E_MIN_1.+ E_MIN_2.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00130;E_MIN_2.+ E_MIN_3.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00133;E_MIN_3.+ E_MIN_4.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00136;E_MIN_4.+ E_MIN_5.A;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00149;K_IMB.- R_IMB.2;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00153;G_UV.A K_UV.+;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00165;G_OV.A K_OV.+;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00177;G_OC.A K_OC.+;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00189;G_CO.A K_CO.+;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;#00209;S_CHG.+ V_CHG.+;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X1;C_INT_1.1 E_CELL_1.A G_INT_1.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X2;C_INT_2.1 E_CELL_2.A G_INT_2.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X3;C_INT_3.1 E_CELL_3.A G_INT_3.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X4;C_INT_4.1 E_CELL_4.A G_INT_4.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X5;C_INT_5.1 E_CELL_5.A G_INT_5.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;X6;C_INT_6.1 E_CELL_6.A G_INT_6.-;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;SP;FU1.2 G_INT_1.P G_INT_2.P G_INT_3.P G_INT_4.P G_INT_5.P G_INT_6.P R_SHUNT.1;8
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C1;E_CELL_2.- E_VC_1.A E_VC_2.B R_INT_1.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C2;E_CELL_3.- E_VC_2.A E_VC_3.B R_INT_2.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C3;E_CELL_4.- E_VC_3.A E_VC_4.B R_INT_3.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C4;E_CELL_5.- E_VC_4.A E_VC_5.B R_INT_4.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C6;E_VC_6.A FU1.1 R_INT_6.2;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;C5;E_CELL_6.- E_VC_5.A E_VC_6.B R_INT_5.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC1;E_MAX_1.A E_MIN_1.A E_VC_1.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC2;E_MAX_1.B E_MIN_1.B E_VC_2.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC3;E_MAX_2.B E_MIN_2.B E_VC_3.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC4;E_MAX_3.B E_MIN_3.B E_VC_4.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC5;E_MAX_4.B E_MIN_4.B E_VC_5.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VC6;E_MAX_5.B E_MIN_5.B E_VC_6.+;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;JKN;D_DSG.A E_IJK.A Q_DSG.+ R_JK.2;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VDELTA;E_DELTA.+ K_IMB.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VMIN;E_DELTA.B E_MIN_5.+ K_UV.A;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;TUV;C_UV.1 G_UV.+ G_UV.B S_UV.P;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;VMAX;E_DELTA.A E_MAX_5.+ K_OV.A;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;TOV;C_OV.1 G_OV.+ G_OV.B S_OV.P;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;TOC;C_OC.1 G_OC.+ G_OC.B S_OC.P;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;IJK;E_IJK.+ K_CO.A K_OC.A;3
+05_BMS_Protection/BMS_Undervoltage.pdsprj;TCO;C_CO.1 G_CO.+ G_CO.B S_CO.P;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;V1;K_IMB.+ S_CO.+ S_OC.+ S_OV.+ S_UV.+ V_DD.+;6
+05_BMS_Protection/BMS_Undervoltage.pdsprj;DSG;E_DSG.+ Q_DSG.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;UV;E_DSG.A K_UV.B R2_UV.2 S_UV.-;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;OC;E_DSG.B K_OC.B R2_OC.2 S_OC.-;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;CHG;E_CHG.+ Q_CHG.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;OV;E_CHG.A K_OV.B R2_OV.2 S_OV.-;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;CO;E_CHG.B K_CO.B R2_CO.2 S_CO.-;4
+05_BMS_Protection/BMS_Undervoltage.pdsprj;PN;D_CHG.A Q_CHG.- R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 V_CHG.-;9
+05_BMS_Protection/BMS_Undervoltage.pdsprj;SN;G_INT_1.N G_INT_2.N G_INT_3.N G_INT_4.N G_INT_5.N G_INT_6.N R_SHUNT.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+ S_CHG.-;14
+05_BMS_Protection/BMS_Undervoltage.pdsprj;ON_A;SW1.P SW2.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;ON_B;SW3.P SW4.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;ON_C;SW5.P SW6.P;2
+05_BMS_Protection/BMS_Undervoltage.pdsprj;GND;C_CO.2 C_INT_1.2 C_INT_2.2 C_INT_3.2 C_INT_4.2 C_INT_5.2 C_INT_6.2 C_OC.2 C_OV.2 C_UV.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B E_CHG.- E_DELTA.- E_DSG.- E_IJK.- E_IJK.B E_MAX_1.- E_MAX_2.- E_MAX_3.- E_MAX_4.- E_MAX_5.- E_MIN_1.- E_MIN_2.- E_MIN_3.- E_MIN_4.- E_MIN_5.- E_VC_1.- E_VC_2.- E_VC_3.- E_VC_4.- E_VC_5.- E_VC_6.- G_CO.- G_INT_1.+ G_INT_2.+ G_INT_3.+ G_INT_4.+ G_INT_5.+ G_INT_6.+ G_OC.- G_OV.- G_UV.- K_CO.- K_IMB.N K_OC.- K_OV.- K_UV.- Q_CHG.N Q_DSG.N R2_CO.1 R2_OC.1 R2_OV.1 R2_UV.1 R_IMB.1 R_JK.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N S_CHG.N S_CO.N S_OC.N S_OV.N S_UV.N V_DD.-;73
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00027;R_RST1.2 U1.$RESET$;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00083;R_NTC.2 U1.PF0/ADC0 U1.PF1/ADC1 U1.PF2/ADC2 U1.PF3/ADC3 U1.PF4/ADC4/TCK U1.PF5/ADC5/TMS;7
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00090;R_SEL2.1 U2.PB0/ICP1/CLKO/PCINT0;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00107;R_RST2.2 U2.PC6/$RESET$/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00121;R_SEL3.1 U3.PB0/ICP1/CLKO/PCINT0;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00138;R_RST3.2 U3.PC6/$RESET$/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00194;VT_USB.CTS VT_USB.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00197;VT_RX.CTS VT_RX.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;#00200;VT_HMI.CTS VT_HMI.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;SCL;R_SCL.2 U1.PD0/SCL/INT0 U2.PC5/ADC5/SCL/PCINT13;3
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;SDA;R_SDA.2 U1.PD1/SDA/INT1 U2.PC4/ADC4/SDA/PCINT12;3
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;BMS_RX;U1.PD2/RXD1/INT2 U3.PD1/TXD/PCINT17;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;BMS_TX;U1.PD3/TXD1/INT3 U3.PD0/RXD/PCINT16;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;CAN_MISO;U1.PB2/MOSI/PCINT2 U4.PB6/MISO/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;CAN_MOSI;U1.PL0/ICP4 U4.PB5/MOSI/PCINT13;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;CAN_CS;U1.PB0/$SS$/PCINT0 U4.PB4/$SS$/OC0B/PCINT12;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;CAN_SCK;U1.PL2/T5 U4.PB7/SCK/PCINT15;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;CAN_INT;R_INT.2 U1.PL4/OC5B;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;USB_TX;U1.PE1/TXD0/PDO VT_USB.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;RX_JSON;U4.PD1/TXD0/PCINT25 VT_RX.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;HMI_TX;U4.PD3/INT1/TXD1/PCINT27 VT_HMI.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;GND;R_NTC.1 R_SEL2.2 R_SEL3.2 U1.GND U2.ADC6 U2.ADC7 U2.GND U3.ADC6 U3.ADC7 U3.GND U4.GND;11
+06_Integrated_System/Communication/BTMS_Comm_Overrange.pdsprj;VCC/VDD;R_INT.1 R_RST1.1 R_RST2.1 R_RST3.1 R_SCL.1 R_SDA.1 U1.AVCC U1.VCC U2.AREF U2.AVCC U2.VCC U3.AREF U3.AVCC U3.VCC U4.$RESET$ U4.AVCC U4.VCC;17
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00027;R_RST1.2 U1.$RESET$;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00083;R_NTC.2 U1.PF0/ADC0 U1.PF1/ADC1 U1.PF2/ADC2 U1.PF3/ADC3 U1.PF4/ADC4/TCK U1.PF5/ADC5/TMS;7
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00107;R_RST2.2 U2.PC6/$RESET$/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00138;R_RST3.2 U3.PC6/$RESET$/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00192;VT_USB.CTS VT_USB.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00195;VT_RX.CTS VT_RX.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;#00198;VT_HMI.CTS VT_HMI.RTS;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;SCL;R_SCL.2 U1.PD0/SCL/INT0 U2.PC5/ADC5/SCL/PCINT13;3
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;SDA;R_SDA.2 U1.PD1/SDA/INT1 U2.PC4/ADC4/SDA/PCINT12;3
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;BMS_RX;U1.PD2/RXD1/INT2 U3.PD1/TXD/PCINT17;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;BMS_TX;U1.PD3/TXD1/INT3 U3.PD0/RXD/PCINT16;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;CAN_MISO;U1.PB2/MOSI/PCINT2 U4.PB6/MISO/PCINT14;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;CAN_MOSI;U1.PL0/ICP4 U4.PB5/MOSI/PCINT13;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;CAN_CS;U1.PB0/$SS$/PCINT0 U4.PB4/$SS$/OC0B/PCINT12;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;CAN_SCK;U1.PL2/T5 U4.PB7/SCK/PCINT15;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;CAN_INT;R_INT.2 U1.PL4/OC5B;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;USB_TX;U1.PE1/TXD0/PDO VT_USB.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;RX_JSON;U4.PD1/TXD0/PCINT25 VT_RX.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;HMI_TX;U4.PD3/INT1/TXD1/PCINT27 VT_HMI.RXD;2
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;GND;R_NTC.1 U1.GND U2.ADC6 U2.ADC7 U2.GND U3.ADC6 U3.ADC7 U3.GND U4.GND;9
+06_Integrated_System/Communication/BTMS_Comm_UVP.pdsprj;VCC/VDD;R_INT.1 R_RST1.1 R_RST2.1 R_RST3.1 R_SCL.1 R_SDA.1 U1.AVCC U1.VCC U2.AREF U2.AVCC U2.VCC U3.AREF U3.AVCC U3.VCC U4.$RESET$ U4.AVCC U4.VCC;17
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00028;D_CHG.K D_DSG.K Q_CHG.+ Q_DSG.-;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00034;R_LOAD_1.2 SW1.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00037;R_LOAD_2.2 SW2.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00040;R_LOAD_3.2 SW3.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00043;R_LOAD_4.2 SW4.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00046;R_LOAD_5.2 SW5.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00049;R_LOAD_6.2 SW6.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00110;E_MAX_1.+ E_MAX_2.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00114;E_MAX_2.+ E_MAX_3.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00117;E_MAX_3.+ E_MAX_4.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00120;E_MAX_4.+ E_MAX_5.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00126;E_MIN_1.+ E_MIN_2.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00130;E_MIN_2.+ E_MIN_3.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00133;E_MIN_3.+ E_MIN_4.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00136;E_MIN_4.+ E_MIN_5.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00149;K_IMB.- R_IMB.2;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00153;G_UV.A K_UV.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00165;G_OV.A K_OV.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00177;G_OC.A K_OC.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00189;G_CO.A K_CO.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00209;S_CHG.+ V_CHG.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00239;C_AH.1 G_AH.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;#00244;C_WH.1 G_WH.-;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X1;C_INT_1.1 E_CELL_1.A G_INT_1.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X2;C_INT_2.1 E_CELL_2.A G_INT_2.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X3;C_INT_3.1 E_CELL_3.A G_INT_3.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X4;C_INT_4.1 E_CELL_4.A G_INT_4.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X5;C_INT_5.1 E_CELL_5.A G_INT_5.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;X6;C_INT_6.1 E_CELL_6.A G_INT_6.-;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C1;E_CELL_2.- E_VC_1.A E_VC_2.B R_INT_1.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C2;E_CELL_3.- E_VC_2.A E_VC_3.B R_INT_2.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C3;E_CELL_4.- E_VC_3.A E_VC_4.B R_INT_3.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C4;E_CELL_5.- E_VC_4.A E_VC_5.B R_INT_4.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C6;E_VC_6.A FU1.1 R_INT_6.2;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;C5;E_CELL_6.- E_VC_5.A E_VC_6.B R_INT_5.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC1;E_MAX_1.A E_MIN_1.A E_VC_1.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC2;E_MAX_1.B E_MIN_1.B E_VC_2.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC3;E_MAX_2.B E_MIN_2.B E_VC_3.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC4;E_MAX_3.B E_MIN_3.B E_VC_4.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC5;E_MAX_4.B E_MIN_4.B E_VC_5.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VC6;E_MAX_5.B E_MIN_5.B E_VC_6.+;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;JKN;D_DSG.A E_IJK.A Q_DSG.+ R_JK.2;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VDELTA;E_DELTA.+ K_IMB.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VMIN;E_DELTA.B E_MIN_5.+ K_UV.A;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;TUV;C_UV.1 G_UV.+ G_UV.B S_UV.P;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VMAX;E_DELTA.A E_MAX_5.+ K_OV.A;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;TOV;C_OV.1 G_OV.+ G_OV.B S_OV.P;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;TOC;C_OC.1 G_OC.+ G_OC.B S_OC.P;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;IJK;E_IJK.+ K_CO.A K_OC.A;3
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;TCO;C_CO.1 G_CO.+ G_CO.B S_CO.P;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;V1;K_IMB.+ S_CO.+ S_OC.+ S_OV.+ S_UV.+ V_DD.+;6
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;DSG;E_DSG.+ Q_DSG.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;UV;E_DSG.A K_UV.B R2_UV.2 S_UV.-;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;OC;E_DSG.B K_OC.B R2_OC.2 S_OC.-;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;CHG;E_CHG.+ Q_CHG.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;OV;E_CHG.A K_OV.B R2_OV.2 S_OV.-;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;CO;E_CHG.B K_CO.B R2_CO.2 S_CO.-;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;SP;E_VSH.A FU1.2 G_INT_1.P G_INT_2.P G_INT_3.P G_INT_4.P G_INT_5.P G_INT_6.P R_SHUNT.1;9
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;VSH;E_ADCS.A E_VSH.+;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;SN;E_ADCB.A E_VSH.B G_INT_1.N G_INT_2.N G_INT_3.N G_INT_4.N G_INT_5.N G_INT_6.N R_SHUNT.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+ S_CHG.-;16
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;PN;D_CHG.A E_ADCB.B Q_CHG.- R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 V_CHG.-;10
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;ADCS;E_ADCS.+ E_IINA.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;ADCB;E_ADCB.+ E_PINA.A;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;IINA;E_ICAN.A E_IINA.+ E_PINA.B G_AH.P;4
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;PINA;E_PINA.+ G_WH.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;ON_A;SW1.P SW2.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;ON_B;SW3.P SW4.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;ON_C;SW5.P SW6.P;2
+06_Integrated_System/Integrated_BTMS_Identified_M4.pdsprj;GND;C_AH.2 C_CO.2 C_INT_1.2 C_INT_2.2 C_INT_3.2 C_INT_4.2 C_INT_5.2 C_INT_6.2 C_OC.2 C_OV.2 C_UV.2 C_WH.2 E_ADCB.- E_ADCS.- E_ADCS.B E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B E_CHG.- E_DELTA.- E_DSG.- E_ICAN.- E_ICAN.B E_IINA.- E_IINA.B E_IJK.- E_IJK.B E_MAX_1.- E_MAX_2.- E_MAX_3.- E_MAX_4.- E_MAX_5.- E_MIN_1.- E_MIN_2.- E_MIN_3.- E_MIN_4.- E_MIN_5.- E_PINA.- E_VC_1.- E_VC_2.- E_VC_3.- E_VC_4.- E_VC_5.- E_VC_6.- E_VSH.- G_AH.+ G_AH.N G_CO.- G_INT_1.+ G_INT_2.+ G_INT_3.+ G_INT_4.+ G_INT_5.+ G_INT_6.+ G_OC.- G_OV.- G_UV.- G_WH.+ G_WH.N K_CO.- K_IMB.N K_OC.- K_OV.- K_UV.- Q_CHG.N Q_DSG.N R2_CO.1 R2_OC.1 R2_OV.1 R2_UV.1 R_IMB.1 R_JK.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N S_CHG.N S_CO.N S_OC.N S_OV.N S_UV.N V_DD.-;88
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00028;D_CHG.K D_DSG.K Q_CHG.+ Q_DSG.-;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00034;R_LOAD_1.2 SW1.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00037;R_LOAD_2.2 SW2.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00040;R_LOAD_3.2 SW3.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00043;R_LOAD_4.2 SW4.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00046;R_LOAD_5.2 SW5.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00049;R_LOAD_6.2 SW6.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00110;E_MAX_1.+ E_MAX_2.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00114;E_MAX_2.+ E_MAX_3.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00117;E_MAX_3.+ E_MAX_4.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00120;E_MAX_4.+ E_MAX_5.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00126;E_MIN_1.+ E_MIN_2.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00130;E_MIN_2.+ E_MIN_3.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00133;E_MIN_3.+ E_MIN_4.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00136;E_MIN_4.+ E_MIN_5.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00149;K_IMB.- R_IMB.2;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00153;G_UV.A K_UV.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00165;G_OV.A K_OV.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00177;G_OC.A K_OC.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00189;G_CO.A K_CO.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00209;S_CHG.+ V_CHG.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00239;C_AH.1 G_AH.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;#00244;C_WH.1 G_WH.-;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X1;C_INT_1.1 E_CELL_1.A G_INT_1.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X2;C_INT_2.1 E_CELL_2.A G_INT_2.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X3;C_INT_3.1 E_CELL_3.A G_INT_3.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X4;C_INT_4.1 E_CELL_4.A G_INT_4.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X5;C_INT_5.1 E_CELL_5.A G_INT_5.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;X6;C_INT_6.1 E_CELL_6.A G_INT_6.-;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C1;E_CELL_2.- E_VC_1.A E_VC_2.B R_INT_1.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C2;E_CELL_3.- E_VC_2.A E_VC_3.B R_INT_2.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C3;E_CELL_4.- E_VC_3.A E_VC_4.B R_INT_3.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C4;E_CELL_5.- E_VC_4.A E_VC_5.B R_INT_4.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C6;E_VC_6.A FU1.1 R_INT_6.2;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;C5;E_CELL_6.- E_VC_5.A E_VC_6.B R_INT_5.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC1;E_MAX_1.A E_MIN_1.A E_VC_1.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC2;E_MAX_1.B E_MIN_1.B E_VC_2.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC3;E_MAX_2.B E_MIN_2.B E_VC_3.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC4;E_MAX_3.B E_MIN_3.B E_VC_4.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC5;E_MAX_4.B E_MIN_4.B E_VC_5.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VC6;E_MAX_5.B E_MIN_5.B E_VC_6.+;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;JKN;D_DSG.A E_IJK.A Q_DSG.+ R_JK.2;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VDELTA;E_DELTA.+ K_IMB.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VMIN;E_DELTA.B E_MIN_5.+ K_UV.A;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;TUV;C_UV.1 G_UV.+ G_UV.B S_UV.P;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VMAX;E_DELTA.A E_MAX_5.+ K_OV.A;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;TOV;C_OV.1 G_OV.+ G_OV.B S_OV.P;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;TOC;C_OC.1 G_OC.+ G_OC.B S_OC.P;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;IJK;E_IJK.+ K_CO.A K_OC.A;3
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;TCO;C_CO.1 G_CO.+ G_CO.B S_CO.P;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;V1;K_IMB.+ S_CO.+ S_OC.+ S_OV.+ S_UV.+ V_DD.+;6
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;DSG;E_DSG.+ Q_DSG.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;UV;E_DSG.A K_UV.B R2_UV.2 S_UV.-;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;OC;E_DSG.B K_OC.B R2_OC.2 S_OC.-;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;CHG;E_CHG.+ Q_CHG.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;OV;E_CHG.A K_OV.B R2_OV.2 S_OV.-;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;CO;E_CHG.B K_CO.B R2_CO.2 S_CO.-;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;SP;E_VSH.A FU1.2 G_INT_1.P G_INT_2.P G_INT_3.P G_INT_4.P G_INT_5.P G_INT_6.P R_SHUNT.1;9
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;VSH;E_ADCS.A E_VSH.+;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;SN;E_ADCB.A E_VSH.B G_INT_1.N G_INT_2.N G_INT_3.N G_INT_4.N G_INT_5.N G_INT_6.N R_SHUNT.2 SW1.+ SW2.+ SW3.+ SW4.+ SW5.+ SW6.+ S_CHG.-;16
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;PN;D_CHG.A E_ADCB.B Q_CHG.- R_LOAD_1.1 R_LOAD_2.1 R_LOAD_3.1 R_LOAD_4.1 R_LOAD_5.1 R_LOAD_6.1 V_CHG.-;10
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;ADCS;E_ADCS.+ E_IINA.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;ADCB;E_ADCB.+ E_PINA.A;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;IINA;E_ICAN.A E_IINA.+ E_PINA.B G_AH.P;4
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;PINA;E_PINA.+ G_WH.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;ON_A;SW1.P SW2.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;ON_B;SW3.P SW4.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;ON_C;SW5.P SW6.P;2
+06_Integrated_System/Integrated_BTMS_Theoretical.pdsprj;GND;C_AH.2 C_CO.2 C_INT_1.2 C_INT_2.2 C_INT_3.2 C_INT_4.2 C_INT_5.2 C_INT_6.2 C_OC.2 C_OV.2 C_UV.2 C_WH.2 E_ADCB.- E_ADCS.- E_ADCS.B E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B E_CHG.- E_DELTA.- E_DSG.- E_ICAN.- E_ICAN.B E_IINA.- E_IINA.B E_IJK.- E_IJK.B E_MAX_1.- E_MAX_2.- E_MAX_3.- E_MAX_4.- E_MAX_5.- E_MIN_1.- E_MIN_2.- E_MIN_3.- E_MIN_4.- E_MIN_5.- E_PINA.- E_VC_1.- E_VC_2.- E_VC_3.- E_VC_4.- E_VC_5.- E_VC_6.- E_VSH.- G_AH.+ G_AH.N G_CO.- G_INT_1.+ G_INT_2.+ G_INT_3.+ G_INT_4.+ G_INT_5.+ G_INT_6.+ G_OC.- G_OV.- G_UV.- G_WH.+ G_WH.N K_CO.- K_IMB.N K_OC.- K_OV.- K_UV.- Q_CHG.N Q_DSG.N R2_CO.1 R2_OC.1 R2_OV.1 R2_UV.1 R_IMB.1 R_JK.1 SW1.N SW2.N SW3.N SW4.N SW5.N SW6.N S_CHG.N S_CO.N S_OC.N S_OV.N S_UV.N V_DD.-;88
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00004;E_CELL_2.- R_INT_1.2;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00008;E_CELL_3.- R_INT_2.2;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00012;E_CELL_4.- R_INT_3.2;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00016;E_CELL_5.- R_INT_4.2;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00020;E_CELL_6.- R_INT_5.2;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;#00024;R_INT_6.2 R_JALUR.1;2
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;XQ;C_INT.1 E_CELL_1.A E_CELL_2.A E_CELL_3.A E_CELL_4.A E_CELL_5.A E_CELL_6.A G_INT.-;8
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;SP;G_INT.P R_JALUR.2 R_SHUNT.1;3
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;SN;G_INT.N G_LOAD.+ R_SHUNT.2;3
+07_Data_Validation/Simulation/Replay_M3_Validasi.pdsprj;GND;C_INT.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B G_INT.+ G_LOAD.- G_LOAD.B;11
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00004;E_CELL_2.- R_INT_1.2;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00008;E_CELL_3.- R_INT_2.2;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00012;E_CELL_4.- R_INT_3.2;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00016;E_CELL_5.- R_INT_4.2;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00020;E_CELL_6.- R_INT_5.2;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;#00024;R_INT_6.2 R_JALUR.1;2
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;XQ;C_INT.1 E_CELL_1.A E_CELL_2.A E_CELL_3.A E_CELL_4.A E_CELL_5.A E_CELL_6.A G_INT.-;8
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;SP;G_INT.P R_JALUR.2 R_SHUNT.1;3
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;SN;G_INT.N G_LOAD.+ R_SHUNT.2;3
+07_Data_Validation/Simulation/Replay_M4_Identifikasi.pdsprj;GND;C_INT.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B G_INT.+ G_LOAD.- G_LOAD.B;11
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00000;E_CELL_1.+ R_INT_1.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00004;E_CELL_2.- R_INT_1.2;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00005;E_CELL_2.+ R_INT_2.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00008;E_CELL_3.- R_INT_2.2;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00009;E_CELL_3.+ R_INT_3.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00012;E_CELL_4.- R_INT_3.2;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00013;E_CELL_4.+ R_INT_4.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00016;E_CELL_5.- R_INT_4.2;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00017;E_CELL_5.+ R_INT_5.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00020;E_CELL_6.- R_INT_5.2;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00021;E_CELL_6.+ R_INT_6.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;#00024;R_INT_6.2 R_JALUR.1;2
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;XQ;C_INT.1 E_CELL_1.A E_CELL_2.A E_CELL_3.A E_CELL_4.A E_CELL_5.A E_CELL_6.A G_INT.-;8
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;SP;G_INT.P R_JALUR.2 R_SHUNT.1;3
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;SN;G_INT.N G_LOAD.+ R_SHUNT.2;3
+07_Data_Validation/Simulation/Replay_S06_Wirewound.pdsprj;GND;C_INT.2 E_CELL_1.- E_CELL_1.B E_CELL_2.B E_CELL_3.B E_CELL_4.B E_CELL_5.B E_CELL_6.B G_INT.+ G_LOAD.- G_LOAD.B;11

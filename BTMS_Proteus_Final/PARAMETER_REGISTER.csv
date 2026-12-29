@@ -1,0 +1,88 @@
+﻿kelompok;parameter;simbol;nilai;satuan;status nilai;sumber;dipakai pada;perlu pengujian;catatan
+Baterai, model teoretis;Jumlah sel seri;Ns;6;sel;RANCANGAN;Laporan 29 Desember 2026, 3.2.6.1;semua model baterai;tidak;
+Baterai, model teoretis;Jumlah susunan paralel;Np;1;;RANCANGAN;Laporan 29 Desember 2026, 3.2.6.1;semua model baterai;tidak;
+Baterai, model teoretis;Tegangan nominal sel;V_sel;3,2;V;RANCANGAN;Laporan 29 Desember 2026, 3.2.6.1;hitungan arus dan daya ideal;tidak;Lembar data EVE LF22K mencantumkan 3,22 V
+Baterai, model teoretis;Tegangan nominal paket;V_pack;19,2;V;TURUNAN;6 x 3,2 V;Wirewound_Comparison (nilai ideal);tidak;
+Baterai, model teoretis;Kapasitas nominal;Q;22;Ah;LEMBAR DATA;EVE LF22K, kapasitas minimum;semua model baterai;ya: uji kapasitas tiap sel;Muatan yang dapat dipakai pada susunan uji jauh lebih kecil, lihat kelompok hasil ukur
+Baterai, model teoretis;Muatan penuh;Q_C;79200;C;TURUNAN;3600 x 22 Ah;integrator muatan;tidak;
+Baterai, model teoretis;Energi nominal paket;E;422,4;Wh;TURUNAN;19,2 V x 22 Ah;acuan;tidak;
+Baterai, model teoretis;Hambatan internal sel;R_sel;4;mohm;ASUMSI;ditetapkan untuk simulasi;model teoretis;ya: uji pulsa arus di terminal tiap sel;Lembar data: impedansi AC di bawah 0,5 mohm, hambatan DC paling besar 3,0 mohm
+Baterai, model teoretis;Hambatan internal paket;R_pack;24;mohm;TURUNAN (ASUMSI);6 x 4 mohm;model teoretis;ya;Hambatan seri terukur 3,4 sampai 6,8 kali lebih besar
+Baterai, model teoretis;SOC awal;SOC0;100;%;ASUMSI;ditetapkan untuk simulasi;semua skenario kecuali UVP dan OVP;ya: samakan prosedur pengisian penuh;
+Baterai, model teoretis;OCV linear pada x = 0;a;20,1;V;PERAGAAN;ditetapkan untuk simulasi;Static_Rint, Dynamic_OCV_SOC_Linear, CC_Discharge_Linear;tidak;
+Baterai, model teoretis;Penurunan OCV linear dari x = 0 ke x = 1;b;0,6;V;PERAGAAN;ditetapkan untuk simulasi;Dynamic_OCV_SOC_Linear, CC_Discharge_Linear;tidak;
+Baterai, model teoretis;Tabel OCV-SOC;OCV(SOC);"13 titik; 2,80 V pada 0% sampai 3,50 V pada 100%";V;ASUMSI (ILUSTRATIF);proyek MATLAB pengguna, ditandai asumsi;model teoretis dengan tabel;ya: uji OCV dengan waktu istirahat;ILLUSTRATIVE OCV-SOC MODEL / NOT EXPERIMENTALLY VALIDATED
+Baterai, hasil identifikasi;Hambatan kanal sel 1;R_kanal,1;5,455;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 2;R_kanal,2;23,52;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 3;R_kanal,3;26,7;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 4;R_kanal,4;27,16;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 5;R_kanal,5;30,11;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 6;R_kanal,6;33,98;mohm;IDENTIFIKASI (M4);parameter_sel_M4.csv;Integrated_BTMS_Identified_M4, Replay_M4, Replay_M3;ya: ukur di terminal sel dan di sambungan;Memuat sambungan antarsel dan jalur ukur JK BMS
+Baterai, hasil identifikasi;Hambatan kanal sel 1 sampai 6, sesi S06;R_kanal;6,7269/7,5301/7,1285/7,7309/7,5301/7,0281;mohm;IDENTIFIKASI (pelepasan beban S06);hambatan_sel_antarsesi.csv;Replay_S06_Wirewound;ya;Dibaca dari satu kejadian
+Baterai, hasil identifikasi;Hambatan jalur paket ke INA226 tanpa shunt, M4;R_jalur;15,614;mohm;IDENTIFIKASI (M4);kapasitas_dan_energi.csv;"Replay_M4, Replay_M3; FU1 pada Integrated_BTMS_Identified_M4 (dikurangi MOSFET 1,1 mohm)";ya: ukur tegangan jatuh tiap bagian;
+Baterai, hasil identifikasi;Hambatan jalur paket ke INA226 tanpa shunt, S06;R_jalur;40,917;mohm;IDENTIFIKASI (pelepasan beban S06);kapasitas_dan_energi.csv;Replay_S06_Wirewound;ya: ukur tegangan jatuh tiap bagian;
+Baterai, hasil identifikasi;OCV semu enam kanal sel;OCV_semu(q);"15 titik; 0 sampai 9,08 Ah";V;IDENTIFIKASI (M4);tabel_ocv_semu_M4.csv;Integrated_BTMS_Identified_M4 dan tiga proyek Replay;ya: uji OCV dengan waktu istirahat;"Memuat polarisasi pada 8,80 A; nilai dibuat tetap di luar tabel"
+Hasil ukur untuk pembanding;Muatan sampai UVP pada 8,80 A, sesi M4;Q_guna;9,075;Ah;UKUR;kapasitas_sampai_uvp.csv;pembanding;ya: ulangi setelah sambungan diperbaiki;
+Hasil ukur untuk pembanding;Muatan sampai UVP pada 8,80 A, sesi M3;Q_guna;8,284;Ah;UKUR;kapasitas_sampai_uvp.csv;pembanding;ya: ulangi setelah sambungan diperbaiki;
+Hasil ukur untuk pembanding;Jumlah hambatan enam kanal sel, sesi M3;;149,2;mohm;UKUR;hambatan_sel_antarsesi.csv;pembanding;ya;
+Hasil ukur untuk pembanding;Jumlah hambatan enam kanal sel, sesi M4;;146,93;mohm;UKUR;hambatan_sel_antarsesi.csv;pembanding;ya;
+Hasil ukur untuk pembanding;Jumlah hambatan enam kanal sel, sesi S05;;142,61;mohm;UKUR;hambatan_sel_antarsesi.csv;pembanding;ya;
+Hasil ukur untuk pembanding;Jumlah hambatan enam kanal sel, sesi S06;;43,675;mohm;UKUR;hambatan_sel_antarsesi.csv;pembanding;ya;
+Beban;Resistor wirewound tiap cabang;R;3,3;ohm;RANCANGAN;Laporan 29 Desember 2026, 3.2.6.2;semua proyek beban resistor;ya: ukur tiap cabang dalam keadaan dingin dan panas;Hambatan efektif cabang terukur 3,68 ohm (S05) dan 3,73 ohm (S06)
+Beban;Jumlah cabang aktif;n;2/4/6;;RANCANGAN;Laporan 29 Desember 2026, 3.2.6.2;Wirewound_2, Wirewound_4, Wirewound_6;ya: empat dan enam cabang belum pernah diuji;
+Beban;Daya nominal resistor;P_nom;100;W;BELUM DIPASTIKAN;Laporan 29 Desember 2026, 3.2.6.2 (dengan syarat);garis batas pada grafik daya;ya: baca label dan lembar data resistor;Daya hitung tiap resistor 111,7 W pada 19,2 V
+Beban;Arus konstan;I;8,8/13,2/17,6;A;PERAGAAN;0,4C/0,6C/0,8C terhadap 22 Ah;Static_Rint, SOC_Integrator, Constant_Current;tidak;
+Beban;Hambatan sakelar beban saat tertutup;R_ON;0,1;mohm;ASUMSI;ditetapkan untuk simulasi;SW1 sampai SW6;ya: ukur tegangan jatuh sakelar;
+Beban;Hambatan sekering;R_FU;0,001;mohm;ASUMSI;ditetapkan untuk simulasi;semua model teoretis;ya: arus nominal dan hambatan sekering belum diketahui;
+Beban;Batas henti beban arus konstan;x_maks;0,999;;RANCANGAN;mencegah SOC keluar dari 0 sampai 1;proyek arus konstan;tidak;
+Shunt dan INA226;Hambatan shunt;R_shunt;0,75;mohm;LEMBAR DATA;label 100 A/75 mV;semua proyek daya;ya: toleransi belum diketahui;"Metadata dashboard menyebut enam shunt seri; periksa jumlah shunt yang terpasang"
+Shunt dan INA226;Langkah register tegangan shunt;LSB;2,5;uV;LEMBAR DATA;INA226, SBOS547;INA226_Measurement_Model dan proyek terintegrasi;tidak;Setara 3,33 mA
+Shunt dan INA226;Langkah register tegangan bus;LSB;1,25;mV;LEMBAR DATA;INA226, SBOS547;INA226_Measurement_Model dan proyek terintegrasi;tidak;
+Shunt dan INA226;Batas ukur tegangan shunt;V_FS;81,92;mV;LEMBAR DATA;INA226, SBOS547;INA226_Measurement_Model;tidak;Setara 109,2 A
+Shunt dan INA226;Offset shunt terbesar;V_os;10;uV;LEMBAR DATA;INA226, SBOS547;"anggaran galat; tidak dimodelkan pada rangkaian";tidak;
+Shunt dan INA226;Galat gain terbesar;e_g;0,1;%;LEMBAR DATA;INA226, SBOS547;"anggaran galat; tidak dimodelkan pada rangkaian";tidak;
+Shunt dan INA226;Alamat dan konfigurasi;;"0x40; 0x4127";;RANCANGAN;firmware Mega REV4;ko-simulasi;tidak;
+Shunt dan INA226;Resistor R100 bawaan modul;R100;0,1;ohm;PERLU DIPERIKSA;"dokumen sistem 26 Desember 2026 menyebut masih terpasang; revisi hardware menyebut sudah dilepas";tidak dimodelkan;ya: periksa modul;Jika sudah dilepas, INA_CAL_MODE harus 0
+Shunt dan INA226;Faktor koreksi pada firmware;K;1,57903;;KONSTANTA FIRMWARE;firmware Mega REV4 (R_LOOP 0,057153 ohm);ko-simulasi, kolom tambahan CSV;ya: ulangi pembandingan dengan alat acuan;Faktor yang diperlukan 1,26 sampai 1,28 (31 Oktober dan 1 November) dan 1,56 sampai 1,58 (Desember, semua beban)
+Shunt dan INA226;Offset arus pada firmware;INA_ZERO_A;-0,0054175;A;KONSTANTA FIRMWARE;firmware Mega REV4;ko-simulasi, kolom tambahan CSV;ya;
+Proteksi JK BMS;UVP: ambang aktif;;2,6;V;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;UVP: ambang lepas;;2,7;V;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;UVP: waktu aktif;;4,2;s;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;UVP: waktu lepas;;3;s;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OVP: ambang aktif;;3,6;V;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OVP: ambang lepas;;3,55;V;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OVP: waktu aktif;;3;s;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OVP: waktu lepas;;1;s;IDENTIFIKASI, SETELAN BELUM DIVERIFIKASI;parameter_bms_dari_data.csv;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP discharge: ambang aktif;;30;A;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP discharge: ambang lepas;;29;A;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP discharge: waktu aktif;;5;s;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP discharge: waktu lepas;;60;s;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP pengisian: ambang aktif;;20;A;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP pengisian: ambang lepas;;19;A;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP pengisian: waktu aktif;;5;s;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;OCP pengisian: waktu lepas;;60;s;PERAGAAN;nilai contoh;05_BMS_Protection dan proyek terintegrasi;ya: baca setelan dari aplikasi JK BMS;
+Proteksi JK BMS;Peringatan ketidakseimbangan: aktif/lepas;;50/40;mV;RANCANGAN;"batas peringatan sementara dashboard (50 mV); histeresis ditetapkan untuk simulasi";status pemantauan, tidak memutus beban;ya: tetapkan batas akhir;
+Proteksi JK BMS;Hambatan ukur arus BMS;R_JK;0,1;mohm;ASUMSI;ditetapkan untuk simulasi;05_BMS_Protection dan proyek terintegrasi;tidak;
+Proteksi JK BMS;Hambatan tiap MOSFET;R_FET;0,5;mohm;ASUMSI;ditetapkan untuk simulasi;05_BMS_Protection dan proyek terintegrasi;ya: ukur tegangan jatuh B- ke P-;
+Pengisi daya;Tegangan tanpa beban;V_CHG;21,6;V;IDENTIFIKASI;dua titik rekaman M6: 21,607 V pada 0 A dan 20,498 V pada 1,406 A;BMS_Overvoltage;tidak;
+Pengisi daya;Hambatan setara;R_CHG;0,79;ohm;IDENTIFIKASI;garis melalui dua titik rekaman M6;BMS_Overvoltage;tidak;
+Alat hitung simulasi;Skala arus integrator;k;1E-06;;RANCANGAN;dipilih agar arus integrator berorde mikroampere;integrator muatan;tidak;
+Alat hitung simulasi;Gain VCCS;G;0,00133333;A/V;TURUNAN;k/R_shunt;integrator muatan;tidak;
+Alat hitung simulasi;Kapasitor integrator muatan;C_int;0,0792;F;TURUNAN;k x 79.200 C;integrator muatan;tidak;Bukan kapasitansi fisik baterai
+Alat hitung simulasi;Kapasitor integrator energi;C_E;0,0036;F;RANCANGAN;1 V = 100 Wh;integrator energi;tidak;
+Alat hitung simulasi;Gain integrator energi;G_E;1,33333E-05;A/V²;TURUNAN;1E-8/R_shunt;integrator energi;tidak;
+Alat hitung simulasi;Kapasitor akumulator Ah pada INA226;C_AH;0,036;F;RANCANGAN;1 V = 10 Ah;INA226_Measurement_Model dan proyek terintegrasi;tidak;
+Alat hitung simulasi;Kapasitor pewaktu proteksi;C_T;1E-06;F;RANCANGAN;aktif pada 0,95 V, lepas pada 0,05 V;05_BMS_Protection dan proyek terintegrasi;tidak;
+Rangkaian RC (peragaan);Tegangan sumber;V1;5;V;PERAGAAN;rangkaian awal pengguna;RC_Charging, RC_Charging_Discharging;tidak;Bukan parameter baterai
+Rangkaian RC (peragaan);Resistor;R1, R2;1000;ohm;PERAGAAN;rangkaian awal pengguna;RC_Charging, RC_Charging_Discharging;tidak;
+Rangkaian RC (peragaan);Kapasitor;C1, C2;0,001;F;PERAGAAN;rangkaian awal pengguna;RC_Charging, RC_Charging_Discharging;tidak;
+Rangkaian RC (peragaan);Masukan PWLIN;;V(0)=0 V(0.1)=0 V(0.101)=5 V(7)=5 V(7.001)=0 V(12)=0;V;PERAGAAN;rangkaian awal pengguna;RC_Charging_Discharging;tidak;
+Rangkaian RC (peragaan);Resistor ekuivalen 2/4/6 cabang;R_eq;1,65/0,825/0,55;ohm;TURUNAN;3,3 ohm dibagi jumlah cabang;RC_Equivalent_Load_Discharge;tidak;
+Skenario peragaan;UVP: sel 4 yang dibuat lemah;;"19 Ah; 25 mohm; SOC awal 7,5%";;PERAGAAN;nilai contoh, bukan hasil uji;BMS_Undervoltage;tidak;
+Skenario peragaan;OVP: galat pembacaan yang disuntikkan pada sel 1;INJ;0,2;V;PERAGAAN;"galat virtual; tegangan sel sebenarnya tetap di bawah 3,5 V";BMS_Overvoltage;tidak;
+Komunikasi;I2C INA226;;100;kbit/s;RANCANGAN;firmware Mega REV4, D20/D21;06_Integrated_System/Communication;tidak;
+Komunikasi;RS485 JK BMS;;"115200; Modbus RTU alamat 0x01";baud;RANCANGAN;firmware Mega REV4, Serial1 D18/D19;06_Integrated_System/Communication;tidak;
+Komunikasi;CAN;;"250; osilator MCP2515 8 MHz";kbit/s;RANCANGAN;firmware Mega REV4, MOSI D49, MISO D51, SCK D47, CS D53;06_Integrated_System/Communication;tidak;
+Komunikasi;Periode pesan CAN dan baris CSV;;1000;ms;RANCANGAN;firmware Mega REV4;06_Integrated_System/Communication;tidak;
+Komunikasi;USB dan Nextion;;9600;baud;RANCANGAN;firmware Mega REV4 dan penerima;06_Integrated_System/Communication;tidak;
+Komunikasi;Batas arus pada pesan CAN 0x103;;32,767;A;TURUNAN;format 16 bit bertanda dalam mA;06_Integrated_System/Communication;tidak;

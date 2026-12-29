@@ -1,0 +1,32 @@
+﻿proyek;pemeriksaan;hasil;acuan;status
+BTMS_Comm_UVP;Siklus lengkap yang diperiksa;26;-;PASS
+BTMS_Comm_UVP;Frame CAN terkirim dan gagal menurut firmware;208 / 0;208 / 0;PASS
+BTMS_Comm_UVP;Periode siklus firmware (ms);999 s.d. 1001;1000 ± 5;PASS
+BTMS_Comm_UVP;Tegangan bus dan shunt INA226 tidak cocok dengan tabel plant (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;INA_Candidate_A tidak sama dengan 1,57903 x (I + 0,0054175) (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Enam tegangan sel tidak cocok dengan satu baris tabel (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Total, minimum, maksimum sel salah (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Arus JK BMS tidak cocok dengan tabel (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Alarm atau status UVP tidak cocok (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Hasil dekode CAN berbeda dengan CSV Mega (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;Nilai pada perintah Nextion salah (jumlah siklus);0;0;PASS
+BTMS_Comm_UVP;"Umur data JK BMS pada satu baris CSV, terbesar (s); data INA226 pada baris yang sama < 0,1 s";1,203;<= 1,3;PASS
+BTMS_Comm_UVP;Pack_Arus_A terhadap Vshunt/0,75 mΩ, galat maks (A);0,0003333;0,00051;PASS
+BTMS_Comm_UVP;Pack_Daya_W terhadap V.I, galat maks (W);0,000475;0,02;PASS
+BTMS_Comm_UVP;Jeda dari UVP di plant sampai baris CSV pertama yang ACTIVE (s);1,469;0 s.d. 2,6;PASS
+BTMS_Comm_Overrange;Siklus lengkap yang diperiksa;18;-;PASS
+BTMS_Comm_Overrange;Frame CAN terkirim dan gagal menurut firmware;144 / 0;144 / 0;PASS
+BTMS_Comm_Overrange;Periode siklus firmware (ms);999 s.d. 1000;1000 ± 5;PASS
+BTMS_Comm_Overrange;Tegangan bus dan shunt INA226 tidak cocok dengan tabel plant (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;INA_Candidate_A tidak sama dengan 1,57903 x (I + 0,0054175) (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Enam tegangan sel tidak cocok dengan satu baris tabel (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Total, minimum, maksimum sel salah (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Arus JK BMS tidak cocok dengan tabel (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Alarm atau status UVP tidak cocok (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Hasil dekode CAN berbeda dengan CSV Mega (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;Nilai pada perintah Nextion salah (jumlah siklus);0;0;PASS
+BTMS_Comm_Overrange;"Umur data JK BMS pada satu baris CSV, terbesar (s); data INA226 pada baris yang sama < 0,1 s";1,201;<= 1,3;PASS
+BTMS_Comm_Overrange;Pack_Arus_A terhadap Vshunt/0,75 mΩ, galat maks (A);0,0003333;0,00051;PASS
+BTMS_Comm_Overrange;Pack_Daya_W terhadap V.I, galat maks (W);0,0005;0,02;PASS
+BTMS_Comm_Overrange;"Siklus dengan arus > 32,767 A; semuanya terkirim kosong di frame 0x103";15 dari 15;semua;PASS
+BTMS_Comm_Overrange;Pada siklus itu arus INA226 di CSV sama dengan arus JK, selisih maks (A), 14 siklus tanpa perubahan beban;0,003;<= 0,05;PASS

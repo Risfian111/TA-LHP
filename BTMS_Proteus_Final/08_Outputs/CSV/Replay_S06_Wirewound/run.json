@@ -1,88 +1,88 @@
 {
  "project": "Replay_S06_Wirewound.pdsprj",
  "steps": {
-  "open": 5.7,
+  "open": 6.7,
   "nets": 17,
-  "saved": 107201,
+  "saved": 107208,
   "exit1": 0,
   "exit2": 0,
-  "total_s": 90.0
+  "total_s": 147.4
  },
  "sim": {
   "Cell 1 Measured vs Model": {
-   "sec": 1.96,
+   "sec": 1.13,
    "n": 428,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.305,
     "Model": 3.29046
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell 2 Measured vs Model": {
-   "sec": 1.04,
+   "sec": 1.02,
    "n": 454,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.187,
     "Model": 3.25611
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell 3 Measured vs Model": {
-   "sec": 0.66,
+   "sec": 1.15,
    "n": 434,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.305,
     "Model": 3.25886
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell 4 Measured vs Model": {
-   "sec": 0.77,
+   "sec": 0.78,
    "n": 435,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.293,
     "Model": 3.2512
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell 5 Measured vs Model": {
-   "sec": 0.6,
+   "sec": 1.07,
    "n": 418,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.295,
     "Model": 3.27851
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell 6 Measured vs Model": {
-   "sec": 0.78,
+   "sec": 1.66,
    "n": 433,
    "t": 1180.0,
    "last": {
     "Ukur (JK BMS)": 3.261,
     "Model": 3.26988
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Pack Voltage Measured vs Model": {
-   "sec": 1.87,
+   "sec": 3.0,
    "n": 992,
    "t": 1180.0,
    "last": {
@@ -91,24 +91,24 @@
     "Model: sel 1-3": 9.80543,
     "Model: sel 4-6": 9.79959
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Load Voltage INA226 vs Model": {
-   "sec": 0.79,
+   "sec": 1.59,
    "n": 632,
    "t": 1180.0,
    "last": {
     "Ukur: INA226": 19.66,
     "Model: V setelah shunt": 19.605
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Cell Error Model minus Measured": {
-   "sec": 1.92,
+   "sec": 2.71,
    "n": 983,
    "t": 1106.0,
    "last": {
@@ -119,257 +119,133 @@
     "Sel 5": 6.35258,
     "Sel 6": 33.1839
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Discharge Current": {
-   "sec": 0.85,
+   "sec": 1.07,
    "n": 471,
    "t": 1180.0,
    "last": {
     "Arus acuan (model)": 5.41718e-11,
     "INA226 mentah": 0.01
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Discharged Capacity": {
-   "sec": 0.56,
+   "sec": 0.67,
    "n": 581,
    "t": 1180.0,
    "last": {
     "Ah terpakai": 3.06896
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   },
   "Pack Power": {
-   "sec": 0.56,
+   "sec": 0.78,
    "n": 334,
    "t": 1180.0,
    "last": {
     "P pack (model)": 1.06204e-09
    },
-   "log": "COMPLETE",
+   "log": "SHORT",
    "reached_end": true,
    "warn": []
   }
  },
  "logs": {
   "Cell 1 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3946.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [D7332B1E]",
+   "Loaded netlist 'LISA5871.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3948.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5871.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell 2 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3949.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [E919DC97]",
+   "Loaded netlist 'LISA5875.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3950.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5875.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell 3 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3952.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [9120B341]",
+   "Loaded netlist 'LISA5879.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3953.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5879.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell 4 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3954.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [6338C63B]",
+   "Loaded netlist 'LISA5884.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3955.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5884.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell 5 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3956.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [A8ED27F9]",
+   "Loaded netlist 'LISA5888.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3957.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5889.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell 6 Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3958.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [9D659665]",
+   "Loaded netlist 'LISA5892.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3959.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5893.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Pack Voltage Measured vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 0 contains no physical components.",
-   "Partition 2 contains no physical components.",
-   "Partition 3 contains no physical components.",
-   "Partition 4 contains no physical components.",
-   "Partition 5 contains no physical components.",
-   "Partition 6 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [9D659665]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3960.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [1B01A9E9]",
+   "Loaded netlist 'LISA5898.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3961.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [D7332B1E]",
+   "Loaded netlist 'LISA5899.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3961.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [E919DC97]",
+   "Loaded netlist 'LISA5899.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3961.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [9120B341]",
+   "Loaded netlist 'LISA5900.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3962.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [6338C63B]",
+   "Loaded netlist 'LISA5900.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3962.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [A8ED27F9]",
+   "Loaded netlist 'LISA5900.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3962.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5901.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Load Voltage INA226 vs Model": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 0 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [AF0A44D0]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3964.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [1B01A9E9]",
+   "Loaded netlist 'LISA5905.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3964.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5906.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Cell Error Model minus Measured": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 1 contains no physical components.",
-   "Partition 2 contains no physical components.",
-   "Partition 3 contains no physical components.",
-   "Partition 4 contains no physical components.",
-   "Partition 5 contains no physical components.",
-   "Partition 6 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [2E89186D]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3966.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [7B4228E3]",
+   "Loaded netlist 'LISA5911.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3967.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [A7D34540]",
+   "Loaded netlist 'LISA5911.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3967.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [E13079E1]",
+   "Loaded netlist 'LISA5912.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3967.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [4DB1DE4A]",
+   "Loaded netlist 'LISA5912.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3967.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [52DCF77B]",
+   "Loaded netlist 'LISA5912.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3967.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [0C4525E7]",
+   "Loaded netlist 'LISA5913.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3968.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5913.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Discharge Current": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition 0 contains no physical components.",
-   "Partition analysis completed OK.",
-   "Simulating partition [5640D363]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3969.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulating partition [1B01A9E9]",
+   "Loaded netlist 'LISA5916.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3970.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5916.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Discharged Capacity": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3972.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5919.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ],
   "Pack Power": [
-   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
-   "Compiling design 'Replay_S06_Wirewound.pdsprj'.",
-   "Netlist compilation completed OK.",
-   "Netlist linking completed OK.",
-   "Partition analysis completed OK.",
-   "Simulating partition [1B01A9E9]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA3974.SDF' for design 'Replay_S06_Wirewound.pdsprj'",
-   "Simulation COMPLETE."
+   "Loaded netlist 'LISA5922.SDF' for design 'Replay_S06_Wirewound.pdsprj'"
   ]
  },
  "notes": [],
@@ -393,12 +269,14 @@
   "Pack Power"
  ],
  "reopen": {
-  "sec": 6.6,
+  "sec": 7.3,
   "same_nets": true,
   "same_parts": true,
   "graphs": true,
   "stored_data_equal": true
  },
  "netcheck": [],
+ "all_graphs": true,
+ "inside_sheet": true,
  "native_pass": true
 }

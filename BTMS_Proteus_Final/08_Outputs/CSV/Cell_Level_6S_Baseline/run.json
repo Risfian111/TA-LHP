@@ -1,17 +1,17 @@
 {
  "project": "Cell_Level_6S_Baseline.pdsprj",
  "steps": {
-  "open": 7.6,
+  "open": 6.4,
   "nets": 39,
-  "saved": 32175,
+  "saved": 34736,
   "exit1": 0,
   "exit2": 0,
-  "total_s": 98.8
+  "total_s": 117.5
  },
  "sim": {
   "Cell Voltages": {
-   "sec": 0.46,
-   "n": 82,
+   "sec": 0.66,
+   "n": 86,
    "t": 1600.0,
    "last": {
     "Sel 1": 3.33,
@@ -26,8 +26,8 @@
    "warn": []
   },
   "Cell Minimum and Maximum": {
-   "sec": 0.5,
-   "n": 82,
+   "sec": 0.8,
+   "n": 86,
    "t": 1600.0,
    "last": {
     "Minimum": 3.33,
@@ -38,19 +38,20 @@
    "warn": []
   },
   "Cell Voltage Delta": {
-   "sec": 0.4,
-   "n": 822,
+   "sec": 0.7,
+   "n": 825,
    "t": 1600.0,
    "last": {
-    "Delta": 4.64961e-13
+    "Delta": 4.66294e-13,
+    "Peringatan 50 mV": 0.05
    },
    "log": "COMPLETE",
    "reached_end": true,
    "warn": []
   },
   "Cell State of Charge": {
-   "sec": 0.38,
-   "n": 103,
+   "sec": 0.87,
+   "n": 105,
    "t": 1600.0,
    "last": {
     "Sel 1": 83.3333,
@@ -65,8 +66,8 @@
    "warn": []
   },
   "Pack Terminal Voltage": {
-   "sec": 0.51,
-   "n": 82,
+   "sec": 0.83,
+   "n": 86,
    "t": 1600.0,
    "last": {
     "V pack": 19.98
@@ -76,8 +77,8 @@
    "warn": []
   },
   "Discharge Current": {
-   "sec": 0.56,
-   "n": 112,
+   "sec": 0.71,
+   "n": 101,
    "t": 1600.0,
    "last": {
     "I": -2.00089e-11
@@ -88,7 +89,7 @@
   },
   "Shunt Voltage": {
    "sec": 0.61,
-   "n": 82,
+   "n": 86,
    "t": 1600.0,
    "last": {
     "V shunt": 1.42109e-14
@@ -98,8 +99,8 @@
    "warn": []
   },
   "Pack Power": {
-   "sec": 0.53,
-   "n": 114,
+   "sec": 0.56,
+   "n": 136,
    "t": 1600.0,
    "last": {
     "P pack": -3.99777e-10
@@ -116,9 +117,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8649.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6011.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell Minimum and Maximum": [
@@ -127,9 +128,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8651.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6015.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell Voltage Delta": [
@@ -138,9 +139,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8654.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6019.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Cell State of Charge": [
@@ -149,9 +150,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8656.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6024.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Pack Terminal Voltage": [
@@ -160,9 +161,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8659.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6027.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Discharge Current": [
@@ -171,9 +172,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8662.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6032.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Shunt Voltage": [
@@ -182,9 +183,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8664.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6035.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ],
   "Pack Power": [
@@ -193,9 +194,9 @@
    "Netlist compilation completed OK.",
    "Netlist linking completed OK.",
    "Partition analysis completed OK.",
-   "Simulating partition [C790C474]",
+   "Simulating partition [ED755C4B]",
    "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
-   "Loaded netlist 'LISA8667.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Loaded netlist 'LISA6038.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
    "Simulation COMPLETE."
   ]
  },
@@ -216,12 +217,14 @@
   "Pack Power"
  ],
  "reopen": {
-  "sec": 5.4,
+  "sec": 7.8,
   "same_nets": true,
   "same_parts": true,
   "graphs": true,
   "stored_data_equal": true
  },
  "netcheck": [],
+ "all_graphs": true,
+ "inside_sheet": true,
  "native_pass": true
 }
