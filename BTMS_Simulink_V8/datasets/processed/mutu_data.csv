@@ -1,0 +1,7 @@
+sesi,berkas,format,baris_data,baris_dipakai,baris_ditolak,timestamp_ganda,timestamp_mundur,dt_median_s,dt_maks_s,jumlah_celah,perkiraan_sampel_hilang,tanpa_data_JK,tanpa_data_INA,satuan_waktu,dasar_satuan,tanda_INA,tanda_JK
+CELL2,cell 2 pengujian tanpa CAN(2).csv,DATASTREAMER,1086,1079,7,0,1,2.10899999999992,7.22199999999975,34,35,28,0,ms,selang median 2109; hanya ms yang memberi periode wajar,1,1
+CELL3,cell 3 discharge tanpa CAN(2).csv,DATASTREAMER,1635,1632,3,0,1,2.13299999999981,4.26599999999985,3,3,0,0,ms,selang median 2133; hanya ms yang memberi periode wajar,1,1
+CELL4,CELL4(2).csv,DATASTREAMER,1370,1360,10,0,1,2.14199999999983,4.28600000000006,10,10,0,0,ms,selang median 2142; hanya ms yang memberi periode wajar,1,1
+S04,s04_raw_frames.jsonl.gz,BTMS_JSONL,115,115,0,0,0,1.001,1.00200000000001,0,0,0,0,ms,nama kolom,-1,-1
+S05,s05_raw_frames.jsonl.gz,BTMS_JSONL,3101,3101,0,0,0,1.0010000000002,1.00300000000016,0,0,0,0,ms,nama kolom,-1,-1
+S06,s06_raw_frames.jsonl.gz,BTMS_JSONL,1242,1242,0,0,0,1.0010000000002,1.00300000000016,0,0,38,0,ms,nama kolom,-1,-1

@@ -1,0 +1,11 @@
+﻿sesi;peristiwa;sampel sebelum (s);sampel sesudah (s);I sebelum (A);I sesudah (A);sumber arus;kanal sel 1 (mohm);kanal sel 2 (mohm);kanal sel 3 (mohm);kanal sel 4 (mohm);kanal sel 5 (mohm);kanal sel 6 (mohm);jumlah enam kanal (mohm);"jalur pack ke INA226 termasuk shunt (mohm; kosong bila kedua alat tidak serempak)";selisih JK - INA226 saat arus terkecil (mV)
+M1;beban masuk;278,99;282,02;0;8,8;load tester;6,3636;23,182;30,909;26,591;33,068;30,114;150,23;;
+M1;pemutusan UVP;1083,4;1085,4;8,8;0;load tester;5,5682;20,682;29,205;28,75;32,727;28,75;145,68;;
+M3;pemutusan UVP;4554,1;4558,3;8,8;0;load tester;5,9091;23,295;26,705;28,068;30,795;34,432;149,2;19,318;27
+M4;beban terhenti (3600 s);4188,8;4190,9;8,8;0;load tester;5,1136;23,295;26,25;27,159;30,114;33,977;145,91;16,364;6
+M4;pemutusan UVP;4349,1;4353,3;8,8;0;load tester;5,4545;23,523;26,705;27,159;30,114;33,977;146,93;17,045;-4
+S04;0 ke 1 resistor;19,8;21,8;-0;5,28;JK BMS;11,364;42,992;48,295;-0;-0;-0;102,65;;
+S04;3 resistor ke 0;88,8;90,9;14,03;-0;JK BMS;5,9872;18,959;30,435;31,932;31,005;38,988;157,31;;
+S05;0 ke 1 resistor;2,6;4,7;-0;5,28;JK BMS;6,4394;23,106;25,947;27,462;26,136;33,523;142,61;20,644;84
+S06;0 ke 1 resistor;65,9;70,9;-0;5,43;JK BMS;10,866;7,919;10,129;11,234;10,681;7,5506;58,379;;
+S06;2 resistor ke 0;1165,5;1171,4;9,96;-0;JK BMS;6,7269;7,5301;7,1285;7,7309;7,5301;7,0281;43,675;41,667;-23

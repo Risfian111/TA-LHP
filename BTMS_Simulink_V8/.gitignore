@@ -1,0 +1,7 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.slx.original
+*.slx.r20*
+*.mex*

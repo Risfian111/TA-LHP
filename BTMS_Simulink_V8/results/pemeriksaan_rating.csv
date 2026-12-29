@@ -1,0 +1,64 @@
+skenario,set_parameter,besaran,nilai,batas,satuan,catatan,status
+S01,TEORI,"Daya per resistor",126.036015962974,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S01,TEORI,"Arus pada CAN 0x103, mode kompensasi",12.3600537393641,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S01,TEORI,"Arus pada CAN 0x103, mode mentah",7.82762438925422,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S01,TEORI,"Tegangan shunt",9.27004030452306,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S01,TEORI,"Arus shunt",12.3600537393641,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S01,TEORI,"Batas pemantauan dashboard",12.3600537393641,20,A,"Batas sementara BTMS, bukan setelan JK BMS",DI BAWAH BATAS
+S01,TEORI,"OCP pada model",12.3600537393641,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S02,TEORI,"Daya per resistor",122.391794274158,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S02,TEORI,"Arus pada CAN 0x103, mode kompensasi",24.360105913504,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S02,TEORI,"Arus pada CAN 0x103, mode mentah",15.4272597186272,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S02,TEORI,"Tegangan shunt",18.270079435128,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S02,TEORI,"Arus shunt",24.360105913504,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S02,TEORI,"Batas pemantauan dashboard",24.360105913504,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S02,TEORI,"OCP pada model",24.360105913504,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S03,TEORI,"Daya per resistor",118.903371759305,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S03,TEORI,"Arus pada CAN 0x103, mode kompensasi",36.0156589821662,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",MELEBIHI BATAS
+S03,TEORI,"Arus pada CAN 0x103, mode mentah",22.8087236988317,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S03,TEORI,"Tegangan shunt",27.0117442366246,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S03,TEORI,"Arus shunt",36.0156589821662,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S03,TEORI,"Batas pemantauan dashboard",36.0156589821662,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S03,TEORI,"OCP pada model",36.0156589821662,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",MELEBIHI BATAS
+S01,M4,"Daya per resistor",101.244554592399,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S01,M4,"Arus pada CAN 0x103, mode kompensasi",11.0779362804274,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S01,M4,"Arus pada CAN 0x103, mode mentah",7.01565915810811,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S01,M4,"Tegangan shunt",8.30845221032058,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S01,M4,"Arus shunt",11.0779362804274,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S01,M4,"Batas pemantauan dashboard",11.0779362804274,20,A,"Batas sementara BTMS, bukan setelan JK BMS",DI BAWAH BATAS
+S01,M4,"OCP pada model",11.0779362804274,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S02,M4,"Daya per resistor",85.2074981255199,100,W,"Rating 100 W belum dipastikan dari label",DI BAWAH BATAS
+S02,M4,"Arus pada CAN 0x103, mode kompensasi",20.3255323088692,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S02,M4,"Arus pada CAN 0x103, mode mentah",12.8721634857281,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S02,M4,"Tegangan shunt",15.2441492316519,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S02,M4,"Arus shunt",20.3255323088692,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S02,M4,"Batas pemantauan dashboard",20.3255323088692,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S02,M4,"OCP pada model",20.3255323088692,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S03,M4,"Daya per resistor",72.6996241275013,100,W,"Rating 100 W belum dipastikan dari label",DI BAWAH BATAS
+S03,M4,"Arus pada CAN 0x103, mode kompensasi",28.161796971494,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S03,M4,"Arus pada CAN 0x103, mode mentah",17.8348713903435,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S03,M4,"Tegangan shunt",21.1213477286205,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S03,M4,"Arus shunt",28.161796971494,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S03,M4,"Batas pemantauan dashboard",28.161796971494,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S03,M4,"OCP pada model",28.161796971494,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S01,S06,"Daya per resistor",110.544151940536,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S01,S06,"Arus pada CAN 0x103, mode kompensasi",11.5755307197154,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S01,S06,"Arus pada CAN 0x103, mode mentah",7.33078581136227,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S01,S06,"Tegangan shunt",8.68164803978652,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S01,S06,"Arus shunt",11.5755307197154,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S01,S06,"Batas pemantauan dashboard",11.5755307197154,20,A,"Batas sementara BTMS, bukan setelan JK BMS",DI BAWAH BATAS
+S01,S06,"OCP pada model",11.5755307197154,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S02,S06,"Daya per resistor",100.423871099258,100,W,"Rating 100 W belum dipastikan dari label",MELEBIHI BATAS
+S02,S06,"Arus pada CAN 0x103, mode kompensasi",22.0658926275587,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S02,S06,"Arus pada CAN 0x103, mode mentah",13.9743340073075,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S02,S06,"Tegangan shunt",16.549419470669,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S02,S06,"Arus shunt",22.0658926275587,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S02,S06,"Batas pemantauan dashboard",22.0658926275587,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S02,S06,"OCP pada model",22.0658926275587,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",DI BAWAH BATAS
+S03,S06,"Daya per resistor",91.6323097577886,100,W,"Rating 100 W belum dipastikan dari label",DI BAWAH BATAS
+S03,S06,"Arus pada CAN 0x103, mode kompensasi",31.6168498961818,32.767,A,"int16 mA; di atas batas, penerima harus memakai 0x104",DI BAWAH BATAS
+S03,S06,"Arus pada CAN 0x103, mode mentah",20.022957066162,32.767,A,"Arus mentah INA226 bila R100 masih terpasang",DI BAWAH BATAS
+S03,S06,"Tegangan shunt",23.7126374221364,81.92,mV,"Batas ukur INA226",DI BAWAH BATAS
+S03,S06,"Arus shunt",31.6168498961818,100,A,"Label shunt 100 A",DI BAWAH BATAS
+S03,S06,"Batas pemantauan dashboard",31.6168498961818,20,A,"Batas sementara BTMS, bukan setelan JK BMS",MELEBIHI BATAS
+S03,S06,"OCP pada model",31.6168498961818,30,A,"Nilai peragaan; setelan JK BMS belum diketahui",MELEBIHI BATAS

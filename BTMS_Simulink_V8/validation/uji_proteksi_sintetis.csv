@@ -1,0 +1,11 @@
+kasus_sintetis,kanal,t_aktif_harapan_s,t_aktif_s,t_lepas_harapan_s,t_lepas_s,toleransi_s,hasil
+UVP aktif lalu lepas,UVP,14.2,14.1,33,32.9,0.2,PASS
+Tegangan rendah lebih singkat dari tunda UVP,UVP,NaN,NaN,NaN,NaN,0.2,PASS
+UVP bertahan di antara ambang aktif dan lepas,UVP,14.2,14.1,NaN,NaN,0.2,PASS
+OVP aktif lalu lepas,OVP,13,12.9,26,25.9,0.2,PASS
+OCP aktif lalu lepas,OCP,15,14.9,80,79.9,0.2,PASS
+Arus lebih lebih singkat dari tunda OCP,OCP,NaN,NaN,NaN,NaN,0.2,PASS
+Imbalance aktif lalu lepas,IMB,13,12.9,33,32.9,0.2,PASS
+Sensor tidak valid,SENSOR,10,10,20,20,0.2,PASS
+Tegangan rusak ditandai valid,SENSOR,10,10,20,20,0.2,PASS
+Communication timeout,COMM,15,14,25,25,1.1,PASS
