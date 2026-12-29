@@ -1,0 +1,404 @@
+{
+ "project": "Replay_M4_Identifikasi.pdsprj",
+ "steps": {
+  "open": 5.0,
+  "nets": 17,
+  "saved": 143580,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 73.2
+ },
+ "sim": {
+  "Cell 1 Measured vs Model": {
+   "sec": 0.82,
+   "n": 453,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 3.275,
+    "Model": 3.25543
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell 2 Measured vs Model": {
+   "sec": 0.74,
+   "n": 525,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 2.92,
+    "Model": 2.89609
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell 3 Measured vs Model": {
+   "sec": 0.58,
+   "n": 568,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 3.164,
+    "Model": 3.13569
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell 4 Measured vs Model": {
+   "sec": 0.77,
+   "n": 574,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 2.859,
+    "Model": 2.8304
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell 5 Measured vs Model": {
+   "sec": 0.72,
+   "n": 582,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 3.266,
+    "Model": 3.2409
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell 6 Measured vs Model": {
+   "sec": 0.6,
+   "n": 577,
+   "t": 3830.2,
+   "last": {
+    "Ukur (JK BMS)": 3.242,
+    "Model": 3.21849
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Voltage Measured vs Model": {
+   "sec": 1.69,
+   "n": 1789,
+   "t": 3830.2,
+   "last": {
+    "Ukur: jumlah sel 1-3": 9.359,
+    "Ukur: jumlah sel 4-6": 9.367,
+    "Model: sel 1-3": 9.28721,
+    "Model: sel 4-6": 9.28979
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Voltage INA226 vs Model": {
+   "sec": 0.7,
+   "n": 932,
+   "t": 3830.2,
+   "last": {
+    "Ukur: INA226": 18.702,
+    "Model: V setelah shunt": 18.577
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Error Model minus Measured": {
+   "sec": 1.78,
+   "n": 1739,
+   "t": 3606.9,
+   "last": {
+    "Sel 1": 3.18881,
+    "Sel 2": 4.2639,
+    "Sel 3": 5.93012,
+    "Sel 4": 4.06565,
+    "Sel 5": 5.54687,
+    "Sel 6": 5.22806
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.72,
+   "n": 421,
+   "t": 3830.2,
+   "last": {
+    "Arus acuan (model)": 5.22959e-11,
+    "INA226 mentah": 0.03
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Capacity": {
+   "sec": 0.51,
+   "n": 209,
+   "t": 3830.2,
+   "last": {
+    "Ah terpakai": 9.08331
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Power": {
+   "sec": 0.52,
+   "n": 382,
+   "t": 3830.2,
+   "last": {
+    "P pack (model)": 9.71502e-10
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Cell 1 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4852.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [8EBD3EA8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4852.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell 2 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4854.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [9D953244]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4854.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell 3 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4856.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3AB6D3C4]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4856.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell 4 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4858.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [C41B275E]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4858.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell 5 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4860.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [D7332B53]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4860.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell 6 Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4862.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [9120B32E]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4862.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Voltage Measured vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 0 contains no physical components.",
+   "Partition 2 contains no physical components.",
+   "Partition 3 contains no physical components.",
+   "Partition 4 contains no physical components.",
+   "Partition 5 contains no physical components.",
+   "Partition 6 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B32E]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4864.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4864.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [8EBD3EA8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4864.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [9D953244]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4864.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3AB6D3C4]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4865.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [C41B275E]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4865.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [D7332B53]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4865.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Load Voltage INA226 vs Model": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 0 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3E2AF756]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4867.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4867.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Error Model minus Measured": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 1 contains no physical components.",
+   "Partition 2 contains no physical components.",
+   "Partition 3 contains no physical components.",
+   "Partition 4 contains no physical components.",
+   "Partition 5 contains no physical components.",
+   "Partition 6 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [AFFAE0CB]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4868.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [B3EC8E36]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4869.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [63C86253]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4869.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [689A80D3]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4869.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3A4677AC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4869.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [8DC679CC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4870.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [C8AEA6EF]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4870.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition 0 contains no physical components.",
+   "Partition analysis completed OK.",
+   "Simulating partition [86949B19]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4872.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4872.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4874.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Replay_M4_Identifikasi.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [3AB6D33D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4875.SDF' for design 'Replay_M4_Identifikasi.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 17,
+  "parts": 17
+ },
+ "erc": true,
+ "graphs": [
+  "Cell 1 Measured vs Model",
+  "Cell 2 Measured vs Model",
+  "Cell 3 Measured vs Model",
+  "Cell 4 Measured vs Model",
+  "Cell 5 Measured vs Model",
+  "Cell 6 Measured vs Model",
+  "Pack Voltage Measured vs Model",
+  "Load Voltage INA226 vs Model",
+  "Cell Error Model minus Measured",
+  "Discharge Current",
+  "Discharged Capacity",
+  "Pack Power"
+ ],
+ "reopen": {
+  "sec": 5.1,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

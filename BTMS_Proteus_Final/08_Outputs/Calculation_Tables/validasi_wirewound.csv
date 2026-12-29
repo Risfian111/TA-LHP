@@ -1,0 +1,83 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+Wirewound_2;OCV and Terminal Voltage;OCV;V;112;14;2,38784e-05;2,83059e-05;6,60281e-05;0,0005;19,8855;19,8855;PASS
+Wirewound_2;OCV and Terminal Voltage;V pack;V;112;14;2,56904e-05;3,03874e-05;0,000113139;0,0005;19,8855;19,8855;PASS
+Wirewound_2;Discharge Current;I total;A;89;24;2,26112e-05;2,81264e-05;7,0393e-05;0,002;1,19048e-06;0;PASS
+Wirewound_2;Branch Currents;Cabang 1;A;78;11;2,45893e-06;3,22765e-06;1,51965e-05;0,0005;1,98855e-07;0;PASS
+Wirewound_2;State of Charge;SOC;%;258;22;2,36373e-05;2,76536e-05;4,9612e-05;0,001;77,1261;77,1261;PASS
+Wirewound_2;Discharged, Remaining Capacity;Terpakai;Ah;258;22;1,46957e-06;2,1429e-06;4,95715e-06;0,0005;5,03225;5,03225;PASS
+Wirewound_2;Discharged, Remaining Capacity;Sisa;Ah;258;22;2,44463e-05;2,88421e-05;4,94992e-05;0,0005;16,9678;16,9678;PASS
+Wirewound_2;Shunt Voltage;V shunt;V;78;11;2,82553e-09;4,64923e-09;3,27948e-08;2e-06;8,94854e-10;0;PASS
+Wirewound_2;Load Power;P total;W;89;28;0,000212265;0,000320457;0,00192553;0,05;2,36732e-05;0;PASS
+Wirewound_2;Power per Resistor;P resistor 1;W;78;11;0,000218589;0,000270683;0,00049891;0,01;3,95434e-06;0;PASS
+Wirewound_2;Internal and Shunt Loss;P Rpack;W;122;31;2,06142e-05;2,85377e-05;4,76497e-05;0,005;3,40142e-14;0;PASS
+Wirewound_2;Internal and Shunt Loss;P shunt;W;122;31;1,94868e-07;2,60745e-07;1,11469e-06;0,0002;1,0653e-15;0;PASS
+Wirewound_2;Accumulated Energy;E beban;Wh;328;50;2,21022e-05;3,38376e-05;0,000173162;0,01;100,311;100,311;PASS
+Wirewound_4;OCV and Terminal Voltage;OCV;V;123;9;2,42692e-05;2,76168e-05;5,2053e-05;0,0005;19,7124;19,7124;PASS
+Wirewound_4;OCV and Terminal Voltage;V pack;V;123;9;2,54335e-05;2,90118e-05;5,03463e-05;0,0005;19,7124;19,7124;PASS
+Wirewound_4;Discharge Current;I total;A;103;17;2,41661e-05;2,97778e-05;8,0811e-05;0,002;1,18058e-06;0;PASS
+Wirewound_4;Branch Currents;Cabang 1;A;92;7;2,2821e-06;3,03825e-06;1,52027e-05;0,0005;1,97124e-07;0;PASS
+Wirewound_4;State of Charge;SOC;%;267;18;2,44897e-05;2,83683e-05;5,45361e-05;0,001;55,4046;55,4046;PASS
+Wirewound_4;Discharged, Remaining Capacity;Terpakai;Ah;267;18;1,85075e-06;2,52331e-06;5,93234e-06;0,0005;9,81098;9,81099;PASS
+Wirewound_4;Discharged, Remaining Capacity;Sisa;Ah;267;18;2,48709e-05;2,89213e-05;4,98266e-05;0,0005;12,189;12,189;PASS
+Wirewound_4;Shunt Voltage;V shunt;V;92;7;2,17962e-08;2,62706e-08;5,00475e-08;2e-06;8,87063e-10;0;PASS
+Wirewound_4;Load Power;P total;W;103;17;0,00026475;0,000398082;0,00277377;0,05;2,32722e-05;0;PASS
+Wirewound_4;Power per Resistor;P resistor 1;W;92;7;0,000255513;0,000310702;0,00119344;0,01;3,8858e-06;0;PASS
+Wirewound_4;Internal and Shunt Loss;P Rpack;W;133;19;4,22165e-05;5,49226e-05;0,000129763;0,005;3,34512e-14;0;PASS
+Wirewound_4;Internal and Shunt Loss;P shunt;W;133;19;2,56513e-07;3,89529e-07;2,81937e-06;0,0002;1,04725e-15;0;PASS
+Wirewound_4;Accumulated Energy;E beban;Wh;322;20;7,42425e-05;0,000137791;0,000467908;0,01;190,642;190,642;PASS
+Wirewound_6;OCV and Terminal Voltage;OCV;V;130;13;2,47502e-05;3,15716e-05;0,000175447;0,0005;19,5867;19,5867;PASS
+Wirewound_6;OCV and Terminal Voltage;V pack;V;130;13;2,2375e-05;2,79726e-05;0,000109433;0,0005;19,5867;19,5867;PASS
+Wirewound_6;Discharge Current;I total;A;108;26;2,05969e-05;3,87641e-05;0,000317224;0,002;1,17305e-06;0;PASS
+Wirewound_6;Branch Currents;Cabang 1;A;97;11;2,83245e-06;5,2135e-06;4,28706e-05;0,0005;1,95867e-07;0;PASS
+Wirewound_6;State of Charge;SOC;%;257;23;2,49814e-05;2,89532e-05;5,87177e-05;0,001;34,4506;34,4506;PASS
+Wirewound_6;Discharged, Remaining Capacity;Terpakai;Ah;257;23;4,80693e-06;1,03031e-05;5,17773e-05;0,0005;14,4209;14,4209;PASS
+Wirewound_6;Discharged, Remaining Capacity;Sisa;Ah;257;23;2,27575e-05;2,72761e-05;5,07536e-05;0,0005;7,57914;7,57914;PASS
+Wirewound_6;Shunt Voltage;V shunt;V;97;11;2,63492e-08;3,45835e-08;1,87918e-07;2e-06;8,81407e-10;0;PASS
+Wirewound_6;Load Power;P total;W;108;29;0,000316206;0,00109889;0,0110697;0,05;2,29763e-05;0;PASS
+Wirewound_6;Power per Resistor;P resistor 1;W;97;11;0,000239175;0,000301412;0,00134494;0,01;3,83639e-06;0;PASS
+Wirewound_6;Internal and Shunt Loss;P Rpack;W;140;31;8,01522e-05;0,000115412;0,000445875;0,005;3,30259e-14;0;PASS
+Wirewound_6;Internal and Shunt Loss;P shunt;W;140;31;4,39617e-07;1,31014e-06;1,44336e-05;0,0002;1,03394e-15;0;PASS
+Wirewound_6;Accumulated Energy;E beban;Wh;304;41;0,000126858;0,000201745;0,00053102;0,01;274,587;274,586;PASS
+Load_Switching;OCV and Terminal Voltage;OCV;V;115;17;2,44081e-05;2,86192e-05;5,27436e-05;0,0005;19,8378;19,8378;PASS
+Load_Switching;OCV and Terminal Voltage;V pack;V;115;17;2,29663e-05;2,63602e-05;4,80913e-05;0,0005;19,8378;19,8378;PASS
+Load_Switching;Discharge Current;I total;A;90;58;1,43839e-05;2,20012e-05;4,97442e-05;0,002;1,1922e-06;0;PASS
+Load_Switching;Branch Currents;Cabang 1;A;66;15;2,12354e-06;2,68128e-06;4,92104e-06;0,0005;1,98378e-07;0;PASS
+Load_Switching;State of Charge;SOC;%;268;29;2,4307e-05;2,87602e-05;6,53668e-05;0,001;73,1518;73,1518;PASS
+Load_Switching;Discharged, Remaining Capacity;Terpakai;Ah;268;29;1,61401e-06;2,67072e-06;8,68721e-06;0,0005;5,90661;5,90661;PASS
+Load_Switching;Discharged, Remaining Capacity;Sisa;Ah;268;29;2,26432e-05;2,68406e-05;5,13935e-05;0,0005;16,0934;16,0934;PASS
+Load_Switching;Shunt Voltage;V shunt;V;66;15;1,48163e-08;2,15751e-08;4,98351e-08;2e-06;8,92708e-10;0;PASS
+Load_Switching;Load Power;P total;W;101;58;0,000129764;0,000196677;0,000504008;0,05;2,36506e-05;0;PASS
+Load_Switching;Power per Resistor;P resistor 1;W;66;15;0,000208493;0,000271262;0,000502966;0,01;3,93539e-06;0;PASS
+Load_Switching;Internal and Shunt Loss;P Rpack;W;149;60;3,41042e-05;5,01806e-05;0,000137375;0,005;3,41126e-14;0;PASS
+Load_Switching;Internal and Shunt Loss;P shunt;W;149;60;1,52405e-07;2,40621e-07;6,58368e-07;0,0002;1,06428e-15;0;PASS
+Load_Switching;Accumulated Energy;E beban;Wh;344;58;6,37463e-05;9,51726e-05;0,000438458;0,01;115,217;115,217;PASS
+Wirewound_Comparison;Pack Open Circuit Voltage;2 resistor;V;234;9;2,4761e-05;2,98227e-05;0,000139797;0,0005;19,8855;19,8855;PASS
+Wirewound_Comparison;Pack Open Circuit Voltage;4 resistor;V;234;9;2,54698e-05;2,95496e-05;9,95747e-05;0,0005;19,7124;19,7124;PASS
+Wirewound_Comparison;Pack Open Circuit Voltage;6 resistor;V;234;9;2,50076e-05;2,8922e-05;5,60767e-05;0,0005;19,5867;19,5867;PASS
+Wirewound_Comparison;Pack Terminal Voltage;2 resistor;V;231;11;2,54731e-05;3,14249e-05;0,000190149;0,0005;19,8855;19,8855;PASS
+Wirewound_Comparison;Pack Terminal Voltage;4 resistor;V;231;11;2,50308e-05;2,94549e-05;0,000109916;0,0005;19,7124;19,7124;PASS
+Wirewound_Comparison;Pack Terminal Voltage;6 resistor;V;231;11;2,49762e-05;2,91051e-05;7,95657e-05;0,0005;19,5867;19,5867;PASS
+Wirewound_Comparison;Discharge Current;2 resistor;A;275;60;2,13219e-05;2,78009e-05;0,000135314;0,002;1,99088e-07;0;PASS
+Wirewound_Comparison;Discharge Current;4 resistor;A;275;60;2,00854e-05;2,67883e-05;0,000135778;0,002;1,97543e-07;0;PASS
+Wirewound_Comparison;Discharge Current;6 resistor;A;275;60;2,14414e-05;2,73556e-05;0,000108214;0,002;1,95239e-07;0;PASS
+Wirewound_Comparison;State of Charge;2 resistor;%;458;23;2,5431e-05;2,97006e-05;5,38754e-05;0,001;77,1261;77,1261;PASS
+Wirewound_Comparison;State of Charge;4 resistor;%;458;23;2,45553e-05;2,88159e-05;5,60561e-05;0,001;55,4046;55,4046;PASS
+Wirewound_Comparison;State of Charge;6 resistor;%;458;23;2,55291e-05;2,95202e-05;6,06059e-05;0,001;34,4506;34,4506;PASS
+Wirewound_Comparison;Shunt Voltage;2 resistor;V;231;11;2,86279e-09;6,16223e-09;8,14852e-08;2e-06;1,49154e-10;0;PASS
+Wirewound_Comparison;Shunt Voltage;4 resistor;V;231;11;2,5545e-08;3,03303e-08;1,26834e-07;2e-06;1,47857e-10;0;PASS
+Wirewound_Comparison;Shunt Voltage;6 resistor;V;231;11;2,41803e-08;2,85054e-08;5,64578e-08;2e-06;1,46912e-10;0;PASS
+Wirewound_Comparison;Discharged Capacity;2 resistor;Ah;458;23;1,68365e-06;2,3163e-06;5,80423e-06;0,0005;5,03225;5,03225;PASS
+Wirewound_Comparison;Discharged Capacity;4 resistor;Ah;458;23;2,05013e-06;2,64849e-06;6,01021e-06;0,0005;9,81098;9,81099;PASS
+Wirewound_Comparison;Discharged Capacity;6 resistor;Ah;458;23;6,8792e-06;1,33218e-05;5,11312e-05;0,0005;14,4209;14,4209;PASS
+Wirewound_Comparison;Load Power;2 resistor;W;275;60;0,000245532;0,00041114;0,00462357;0,05;3,95897e-06;0;PASS
+Wirewound_Comparison;Load Power;4 resistor;W;275;60;0,000259823;0,000415409;0,00425351;0,05;3,89406e-06;0;PASS
+Wirewound_Comparison;Load Power;6 resistor;W;275;60;0,000256914;0,000393833;0,00341276;0,05;3,82409e-06;0;PASS
+Wirewound_Comparison;Power per Resistor;2 resistor;W;275;60;0,000219862;0,00029345;0,00181178;0,01;1,97949e-06;0;PASS
+Wirewound_Comparison;Power per Resistor;4 resistor;W;275;60;0,000200047;0,000261279;0,00106338;0,01;9,73514e-07;0;PASS
+Wirewound_Comparison;Power per Resistor;6 resistor;W;275;60;0,000194366;0,000253924;0,00073546;0,01;6,37349e-07;0;PASS
+Wirewound_Comparison;Internal Power Loss;2 resistor;W;335;63;1,44053e-05;2,15437e-05;6,2553e-05;0,005;9,51362e-16;0;PASS
+Wirewound_Comparison;Internal Power Loss;4 resistor;W;335;63;3,40804e-05;4,57953e-05;0,000130278;0,005;9,36655e-16;0;PASS
+Wirewound_Comparison;Internal Power Loss;6 resistor;W;335;63;4,60111e-05;7,26818e-05;0,000224088;0,005;9,14933e-16;0;PASS
+Wirewound_Comparison;Accumulated Energy;2 resistor;Wh;512;44;2,40789e-05;3,94305e-05;0,000471568;0,01;100,311;100,311;PASS
+Wirewound_Comparison;Accumulated Energy;4 resistor;Wh;512;44;0,000107214;0,000174685;0,000522698;0,01;190,642;190,642;PASS
+Wirewound_Comparison;Accumulated Energy;6 resistor;Wh;512;44;0,000152998;0,000218897;0,00057472;0,01;274,587;274,586;PASS

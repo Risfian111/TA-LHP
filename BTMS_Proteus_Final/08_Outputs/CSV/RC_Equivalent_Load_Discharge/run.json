@@ -1,0 +1,54 @@
+{
+ "project": "RC_Equivalent_Load_Discharge.pdsprj",
+ "steps": {
+  "open": 8.1,
+  "nets": 7,
+  "saved": 46735,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 39.5
+ },
+ "sim": {
+  "RC Discharge Normalized": {
+   "sec": 1.95,
+   "n": 928,
+   "t": 0.011,
+   "last": {
+    "N=2": 0.00233347,
+    "N=4": 5.4421e-06,
+    "N=6": 1.26781e-08
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "RC Discharge Normalized": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5439.SDF' for design 'RC_Equivalent_Load_Discharge.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5440.SDF' for design 'RC_Equivalent_Load_Discharge.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5441.SDF' for design 'RC_Equivalent_Load_Discharge.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 7,
+  "parts": 6
+ },
+ "erc": true,
+ "graphs": [
+  "RC Discharge Normalized"
+ ],
+ "reopen": {
+  "sec": 7.1,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

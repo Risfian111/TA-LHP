@@ -1,0 +1,17 @@
+besaran,persamaan,satuan,teori,Proteus,selisih
+Pole,s = -1/tau,1/s,-1,-0.999995,5.22e-06
+Konstanta waktu charging,"tau = R.C; Vc = 0,632 V1",s,1,1.00001,5.22e-06
+Konstanta waktu discharging,"Vc = 0,368 V0",s,1,0.999968,-3.2e-05
+Gain statis,Vc(inf)/V1,V/V,1,1,-5.34e-08
+Rise time 10-90%,tau.ln 9,s,2.19722,2.19723,1.93e-06
+Settling time 2%,tau.ln 50,s,3.91202,3.91209,6.86e-05
+Overshoot,"orde satu, tanpa overshoot",%,0,0,0
+Tegangan pada 5 s,5(1 - e^-5),V,4.96631,4.96631,-2.65e-07
+Muatan yang masuk 0-5 s,Q = C.Vc(5 s),mC,4.96631,4.96628,-2.91e-05
+Muatan kapasitor penuh,Q = C.V,mC,5,4.99491,-0.00509
+Energi kapasitor penuh,W = 1/2 C V^2,mJ,12.5,12.4746,-0.0254
+Arus awal charging,V1/R,mA,5,5,0
+Arus puncak discharging,-V0/R,mA,-5,-4.9924,0.0076
+Konstanta waktu N=2,1.65 ohm x 1000 uF,ms,1.65,1.64996,-3.57e-05
+Konstanta waktu N=4,0.825 ohm x 1000 uF,ms,0.825,0.824945,-5.49e-05
+Konstanta waktu N=6,0.55 ohm x 1000 uF,ms,0.55,0.549924,-7.59e-05

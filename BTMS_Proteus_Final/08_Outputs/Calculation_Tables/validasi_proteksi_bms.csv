@@ -1,0 +1,49 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+BMS_Undervoltage;Cell Voltages;Sel 1;V;476;47;6,23299e-06;1,27312e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 1;%;473;56;9,8862e-05;0,000248459;0,000921078;0,005;1,49596;1,4966;PASS
+BMS_Undervoltage;Cell Voltages;Sel 2;V;476;47;6,23299e-06;1,27312e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 2;%;473;56;9,8862e-05;0,000248459;0,000921078;0,005;1,49596;1,4966;PASS
+BMS_Undervoltage;Cell Voltages;Sel 3;V;476;47;6,23299e-06;1,27312e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 3;%;473;56;9,8862e-05;0,000248459;0,000921078;0,005;1,49596;1,4966;PASS
+BMS_Undervoltage;Cell Voltages;Sel 4;V;476;47;6,94177e-06;1,45524e-05;6,34487e-05;0,002;2,83288;2,83292;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 4;%;473;56;0,000114235;0,000287416;0,00106125;0,005;0,547955;0,548691;PASS
+BMS_Undervoltage;Cell Voltages;Sel 5;V;476;47;6,23299e-06;1,27312e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 5;%;473;56;9,8862e-05;0,000248459;0,000921078;0,005;1,49596;1,4966;PASS
+BMS_Undervoltage;Cell Voltages;Sel 6;V;476;47;6,2726e-06;1,27623e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell State of Charge;Sel 6;%;473;56;9,8862e-05;0,000248459;0,000921078;0,005;1,49596;1,4966;PASS
+BMS_Undervoltage;Cell Minimum and Maximum;Terendah;V;488;57;8,08022e-06;1,6694e-05;6,34487e-05;0,002;2,83288;2,83292;PASS
+BMS_Undervoltage;Cell Minimum and Maximum;Tertinggi;V;488;57;7,23502e-06;1,45992e-05;5,23332e-05;0,002;2,88976;2,8898;PASS
+BMS_Undervoltage;Cell Voltage Delta;Delta;V;476;59;8,64167e-07;2,03988e-06;8,71021e-06;0,002;0,0568804;0,0568743;PASS
+BMS_Undervoltage;Pack Current;Arus pack;A;744;143;1,41734e-05;2,26956e-05;0,00013439;0,005;9,95349e-07;0;PASS
+BMS_Undervoltage;Pack Current;Arus oleh JK;A;744;143;1,41723e-05;2,26956e-05;0,00013439;0,01;9,93691e-07;0;PASS
+BMS_Undervoltage;Pack and Load Voltage;V pack;V;484;49;5,62108e-05;9,17498e-05;0,000380398;0,005;17,2817;17,2819;PASS
+BMS_Undervoltage;MOSFET State;DSG (+2);-;505;60;4,35644e-05;0,000208721;0,001;0,005;3;3;PASS
+BMS_Undervoltage;MOSFET State;CHG;-;505;60;2e-06;2e-06;2e-06;0,005;0,999998;1;PASS
+BMS_Undervoltage;BMS Protection Status;UVP (+8);-;943;84;3,39343e-05;0,000184213;0,001;0,005;8;8;PASS
+BMS_Undervoltage;BMS Protection Status;OVP (+6);-;943;84;0;0;0;0,005;6;6;PASS
+BMS_Undervoltage;BMS Protection Status;OCP discharge (+4);-;943;84;0;0;0;0,005;4;4;PASS
+BMS_Undervoltage;BMS Protection Status;OCP charge (+2);-;943;84;0;0;0;0,005;2;2;PASS
+BMS_Overvoltage;Cell Voltages;Sel 1;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 1;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Voltages;Sel 2;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 2;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Voltages;Sel 3;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 3;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Voltages;Sel 4;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 4;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Voltages;Sel 5;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 5;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Voltages;Sel 6;V;363;20;2,7133e-06;3,10185e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell State of Charge;Sel 6;%;364;20;6,10216e-05;7,16905e-05;0,000135513;0,005;95,4713;95,4712;PASS
+BMS_Overvoltage;Cell Minimum and Maximum;Terendah;V;582;27;2,72048e-06;3,13611e-06;6,24198e-06;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell Minimum and Maximum;Tertinggi;V;582;27;2,69495e-06;3,13858e-06;1,25143e-05;0,002;3,43207;3,43207;PASS
+BMS_Overvoltage;Cell Voltage Delta;Delta;V;2116;39;1,49859e-08;3,65418e-07;1,66667e-05;0,002;4,81393e-13;0;PASS
+BMS_Overvoltage;Pack Current;Arus pack;A;1198;57;1,87514e-06;3,80326e-06;1,57407e-05;0,005;1,22631e-06;0;PASS
+BMS_Overvoltage;Pack Current;Arus oleh JK;A;1198;57;1,87572e-06;3,8032e-06;1,57407e-05;0,01;1,22544e-06;0;PASS
+BMS_Overvoltage;Pack and Load Voltage;V pack;V;567;28;1,9471e-05;2,51632e-05;5,73264e-05;0,005;20,5924;20,5924;PASS
+BMS_Overvoltage;MOSFET State;DSG (+2);-;578;26;0;0;0;0,005;3;3;PASS
+BMS_Overvoltage;MOSFET State;CHG;-;578;26;0,00022946;0,000476933;0,000998001;0,005;0,999998;1;PASS
+BMS_Overvoltage;BMS Protection Status;UVP (+8);-;712;32;0;0;0;0,005;8;8;PASS
+BMS_Overvoltage;BMS Protection Status;OVP (+6);-;712;32;0,00027809;0,000527342;0,001;0,005;6;6;PASS
+BMS_Overvoltage;BMS Protection Status;OCP discharge (+4);-;712;32;0;0;0;0,005;4;4;PASS
+BMS_Overvoltage;BMS Protection Status;OCP charge (+2);-;712;32;0;0;0;0,005;2;2;PASS

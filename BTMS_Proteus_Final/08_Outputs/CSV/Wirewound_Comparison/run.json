@@ -1,0 +1,344 @@
+{
+ "project": "Wirewound_Comparison.pdsprj",
+ "steps": {
+  "open": 7.4,
+  "nets": 26,
+  "saved": 73233,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 112.5
+ },
+ "sim": {
+  "Pack Open Circuit Voltage": {
+   "sec": 1.52,
+   "n": 243,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 19.8855,
+    "4 resistor": 19.7124,
+    "6 resistor": 19.5867
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Terminal Voltage": {
+   "sec": 0.5,
+   "n": 242,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 19.8855,
+    "4 resistor": 19.7124,
+    "6 resistor": 19.5867
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.37,
+   "n": 335,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 1.99088e-07,
+    "4 resistor": 1.97543e-07,
+    "6 resistor": 1.95239e-07
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.56,
+   "n": 481,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 77.1261,
+    "4 resistor": 55.4046,
+    "6 resistor": 34.4506
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.41,
+   "n": 242,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 1.49154e-10,
+    "4 resistor": 1.47857e-10,
+    "6 resistor": 1.46912e-10
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Capacity": {
+   "sec": 0.32,
+   "n": 481,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 5.03225,
+    "4 resistor": 9.81098,
+    "6 resistor": 14.4209
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.43,
+   "n": 335,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 3.95897e-06,
+    "4 resistor": 3.89406e-06,
+    "6 resistor": 3.82409e-06
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Power per Resistor": {
+   "sec": 0.35,
+   "n": 335,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 1.97949e-06,
+    "4 resistor": 9.73514e-07,
+    "6 resistor": 6.37349e-07
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal Power Loss": {
+   "sec": 0.6,
+   "n": 398,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 9.51362e-16,
+    "4 resistor": 9.36655e-16,
+    "6 resistor": 9.14933e-16
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.43,
+   "n": 556,
+   "t": 1600.0,
+   "last": {
+    "2 resistor": 100.311,
+    "4 resistor": 190.642,
+    "6 resistor": 274.587
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Ideal Current at 19.2 V": {
+   "sec": 0.85,
+   "n": 11,
+   "t": 10.0,
+   "last": {
+    "2 resistor": 11.6364,
+    "4 resistor": 23.2727,
+    "6 resistor": 34.9091
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Ideal Power at 19.2 V": {
+   "sec": 0.79,
+   "n": 11,
+   "t": 10.0,
+   "last": {
+    "2 resistor": 223.418,
+    "4 resistor": 446.836,
+    "6 resistor": 670.255
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Pack Open Circuit Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8646.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8648.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8650.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8653.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8655.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8658.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Load Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8660.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Power per Resistor": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8663.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Internal Power Loss": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8665.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Accumulated Energy": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B8BE6C3C]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8667.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Ideal Current at 19.2 V": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [895A5D5A]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8669.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulating partition [0F3E6237]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8669.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulating partition [3D51B05D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8670.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Ideal Power at 19.2 V": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_Comparison.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [895A5D5A]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8672.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulating partition [0F3E6237]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8672.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulating partition [3D51B05D]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8672.SDF' for design 'Wirewound_Comparison.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 26,
+  "parts": 36
+ },
+ "erc": true,
+ "graphs": [
+  "Pack Open Circuit Voltage",
+  "Pack Terminal Voltage",
+  "Discharge Current",
+  "State of Charge",
+  "Shunt Voltage",
+  "Discharged Capacity",
+  "Load Power",
+  "Power per Resistor",
+  "Internal Power Loss",
+  "Accumulated Energy",
+  "Ideal Current at 19.2 V",
+  "Ideal Power at 19.2 V"
+ ],
+ "reopen": {
+  "sec": 7.1,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

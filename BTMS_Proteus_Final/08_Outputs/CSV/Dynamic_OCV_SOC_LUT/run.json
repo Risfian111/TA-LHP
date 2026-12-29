@@ -1,0 +1,219 @@
+{
+ "project": "Dynamic_OCV_SOC_LUT.pdsprj",
+ "steps": {
+  "open": 12.2,
+  "nets": 15,
+  "saved": 69616,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 123.6
+ },
+ "sim": {
+  "OCV and Terminal Voltage": {
+   "sec": 0.45,
+   "n": 132,
+   "t": 1600.0,
+   "last": {
+    "OCV": 19.98,
+    "V pack": 19.98
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.46,
+   "n": 135,
+   "t": 1600.0,
+   "last": {
+    "I": -1.07608e-09
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.65,
+   "n": 106,
+   "t": 1600.0,
+   "last": {
+    "SOC": 83.3333
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.56,
+   "n": 83,
+   "t": 1600.0,
+   "last": {
+    "V shunt": 1.06581e-14
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged, Remaining Capacity": {
+   "sec": 0.4,
+   "n": 106,
+   "t": 1600.0,
+   "last": {
+    "Terpakai": 3.66666,
+    "Sisa": 18.3333
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.46,
+   "n": 283,
+   "t": 1600.0,
+   "last": {
+    "E": 73.8033
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Full Discharge Voltage": {
+   "sec": 1.45,
+   "n": 2095,
+   "t": 9600.0,
+   "last": {
+    "OCV": 16.836,
+    "V pack": 16.836
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Full Discharge SOC": {
+   "sec": 1.05,
+   "n": 928,
+   "t": 9600.0,
+   "last": {
+    "SOC": 0.1
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "OCV and Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9240.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9244.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9247.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9251.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged, Remaining Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9255.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Accumulated Energy": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [ED85F8B5]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9259.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Full Discharge Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [598E1557]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9262.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Full Discharge SOC": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Dynamic_OCV_SOC_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [31E43162]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9267.SDF' for design 'Dynamic_OCV_SOC_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 15,
+  "parts": 18
+ },
+ "erc": true,
+ "graphs": [
+  "OCV and Terminal Voltage",
+  "Discharge Current",
+  "State of Charge",
+  "Shunt Voltage",
+  "Discharged, Remaining Capacity",
+  "Accumulated Energy",
+  "Full Discharge Voltage",
+  "Full Discharge SOC"
+ ],
+ "reopen": {
+  "sec": 11.4,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

@@ -1,0 +1,252 @@
+{
+ "project": "CC_Discharge_Linear.pdsprj",
+ "steps": {
+  "open": 6.9,
+  "nets": 25,
+  "saved": 48827,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 93.3
+ },
+ "sim": {
+  "Pack Open Circuit Voltage": {
+   "sec": 1.0,
+   "n": 224,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 20.0,
+    "0.6C 13.2 A": 19.95,
+    "0.8C 17.6 A": 19.9
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Terminal Voltage": {
+   "sec": 0.88,
+   "n": 221,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 20.0,
+    "0.6C 13.2 A": 19.95,
+    "0.8C 17.6 A": 19.9
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.96,
+   "n": 278,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": -1.08225e-09,
+    "0.6C 13.2 A": -1.0794e-09,
+    "0.8C 17.6 A": -1.07677e-09
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 1.13,
+   "n": 273,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 83.3333,
+    "0.6C 13.2 A": 75.0,
+    "0.8C 17.6 A": 66.6667
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 1.18,
+   "n": 221,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 1.42109e-14,
+    "0.6C 13.2 A": 1.42109e-14,
+    "0.8C 17.6 A": 1.42109e-14
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Capacity": {
+   "sec": 0.62,
+   "n": 273,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 3.66666,
+    "0.6C 13.2 A": 5.5,
+    "0.8C 17.6 A": 7.33333
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Remaining Capacity": {
+   "sec": 0.86,
+   "n": 273,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 18.3333,
+    "0.6C 13.2 A": 16.5,
+    "0.8C 17.6 A": 14.6667
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.74,
+   "n": 278,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": -2.16451e-08,
+    "0.6C 13.2 A": -2.1534e-08,
+    "0.8C 17.6 A": -2.14277e-08
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal Power Loss": {
+   "sec": 0.83,
+   "n": 490,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 2.75913e-20,
+    "0.6C 13.2 A": 2.74456e-20,
+    "0.8C 17.6 A": 2.73099e-20
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.81,
+   "n": 396,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 72.718,
+    "0.6C 13.2 A": 108.341,
+    "0.8C 17.6 A": 143.472
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Pack Open Circuit Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9346.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9346.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9347.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Pack Terminal Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9349.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9349.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9350.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Discharge Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9352.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9352.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9352.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "State of Charge": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9355.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9355.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9356.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Shunt Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9358.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9359.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9359.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Discharged Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9361.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9361.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9362.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Remaining Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9363.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9364.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9364.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Load Power": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Internal Power Loss": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9368.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9368.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9369.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ],
+  "Accumulated Energy": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9370.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9371.SDF' for design 'CC_Discharge_Linear.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9371.SDF' for design 'CC_Discharge_Linear.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 25,
+  "parts": 30
+ },
+ "erc": true,
+ "graphs": [
+  "Pack Open Circuit Voltage",
+  "Pack Terminal Voltage",
+  "Discharge Current",
+  "State of Charge",
+  "Shunt Voltage",
+  "Discharged Capacity",
+  "Remaining Capacity",
+  "Load Power",
+  "Internal Power Loss",
+  "Accumulated Energy"
+ ],
+ "reopen": {
+  "sec": 5.7,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

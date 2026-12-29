@@ -1,0 +1,24 @@
+﻿C-rate;arus (A);besaran;persamaan;satuan;teori;Proteus;selisih;batas;status
+0,4C;8,8;Arus discharge;I;A;8,8;8,8;0;0,0001;PASS
+0,4C;8,8;Tegangan rangkaian terbuka;OCV;V;20,1;20,1;0;0,0001;PASS
+0,4C;8,8;Tegangan jatuh internal;I.Rpack;V;0,2112;0,2112;1,58207e-15;0,0001;PASS
+0,4C;8,8;Tegangan terminal pack;OCV - I.Rpack;V;19,8888;19,8888;0;0,0001;PASS
+0,4C;8,8;Tegangan shunt;I.Rshunt;mV;6,6;6,6;-8,88178e-16;0,0001;PASS
+0,4C;8,8;Daya hilang internal;I^2.Rpack;W;1,85856;1,85856;-4,44089e-16;0,001;PASS
+0,4C;8,8;Residu KVL;OCV - Vpack - I.Rpack;V;0;1,58207e-15;1,58207e-15;1e-06;PASS
+0,6C;13,2;Arus discharge;I;A;13,2;13,2;0;0,0001;PASS
+0,6C;13,2;Tegangan rangkaian terbuka;OCV;V;20,1;20,1;0;0,0001;PASS
+0,6C;13,2;Tegangan jatuh internal;I.Rpack;V;0,3168;0,3168;6,66134e-16;0,0001;PASS
+0,6C;13,2;Tegangan terminal pack;OCV - I.Rpack;V;19,7832;19,7832;0;0,0001;PASS
+0,6C;13,2;Tegangan shunt;I.Rshunt;mV;9,9;9,9;1,77636e-15;0,0001;PASS
+0,6C;13,2;Daya hilang internal;I^2.Rpack;W;4,18176;4,18176;0;0,001;PASS
+0,6C;13,2;Residu KVL;OCV - Vpack - I.Rpack;V;0;6,66134e-16;6,66134e-16;1e-06;PASS
+0,8C;17,6;Arus discharge;I;A;17,6;17,6;0;0,0001;PASS
+0,8C;17,6;Tegangan rangkaian terbuka;OCV;V;20,1;20,1;0;0,0001;PASS
+0,8C;17,6;Tegangan jatuh internal;I.Rpack;V;0,4224;0,4224;-3,88578e-16;0,0001;PASS
+0,8C;17,6;Tegangan terminal pack;OCV - I.Rpack;V;19,6776;19,6776;0;0,0001;PASS
+0,8C;17,6;Tegangan shunt;I.Rshunt;mV;13,2;13,2;-1,77636e-15;0,0001;PASS
+0,8C;17,6;Daya hilang internal;I^2.Rpack;W;7,43424;7,43424;-1,77636e-15;0,001;PASS
+0,8C;17,6;Residu KVL;OCV - Vpack - I.Rpack;V;0;-3,88578e-16;-3,88578e-16;1e-06;PASS
+0,4C;8,8;Tegangan shunt, posisi sisi positif;I.Rshunt;mV;6,6;6,6;0;0,0001;PASS
+semua;;Kerataan tegangan terminal (maks-min selama 10 s);harus nol;V;0;0;0;1e-06;PASS

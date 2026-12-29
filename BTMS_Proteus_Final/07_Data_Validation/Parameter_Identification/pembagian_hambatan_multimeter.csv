@@ -1,0 +1,5 @@
+﻿kanal sel;selisih JK - multimeter saat beban (mV);setara hambatan di luar terminal sel (mohm);hambatan kanal dari M4 (mohm);sisa: sel dan polarisasi cepat (mohm);catatan
+1;4,28;-0,4864;5,455;5,941;"Tabel 4.2 laporan; arus sesi dianggap 8,80 A"
+2;-154,2;17,53;23,52;5,994;"Tabel 4.2 laporan; arus sesi dianggap 8,80 A"
+3;-164;18,64;26,7;8,067;"Tabel 4.2 laporan; arus sesi dianggap 8,80 A"
+4;-186,1;21,15;27,16;6,01;"Tabel 4.2 laporan; arus sesi dianggap 8,80 A; berkas load tester sesi sel 4 tidak ada"

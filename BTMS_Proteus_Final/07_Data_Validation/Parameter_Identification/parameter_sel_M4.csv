@@ -1,0 +1,7 @@
+﻿kanal sel;hambatan kanal (mohm);RMSE tabel terhadap M4 (mV);galat maks (mV);jumlah titik;sumber;status
+1;5,455;1,126;14,55;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3
+2;23,52;1,972;27,49;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3
+3;26,7;1,908;28,87;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3
+4;27,16;4,151;30,3;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3
+5;30,11;3,288;26,2;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3
+6;33,98;2,088;25,93;1657;sesi M4 (identifikasi);IDENTIFIED (M4), VALIDATED ON M3

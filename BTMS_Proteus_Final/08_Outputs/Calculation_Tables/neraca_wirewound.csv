@@ -1,0 +1,14 @@
+﻿skenario (resistor aktif);pemeriksaan;satuan;galat maks;batas;status
+2;KCL: jumlah arus cabang terhadap arus total;A;5,91967e-05;0,002;PASS
+2;Neraca daya: OCV.I - Pbeban - PRpack - Pshunt;W;0,00162632;0,05;PASS
+2;Energi: integral Pbeban terhadap integrator energi;Wh;0,000425745;0,01;PASS
+4;KCL: jumlah arus cabang terhadap arus total;A;6,04074e-05;0,002;PASS
+4;Neraca daya: OCV.I - Pbeban - PRpack - Pshunt;W;0,00264061;0,05;PASS
+4;Energi: integral Pbeban terhadap integrator energi;Wh;0,000193195;0,01;PASS
+6;KCL: jumlah arus cabang terhadap arus total;A;6e-05;0,002;PASS
+6;Neraca daya: OCV.I - Pbeban - PRpack - Pshunt;W;0,00381371;0,05;PASS
+6;Energi: integral Pbeban terhadap integrator energi;Wh;2,78243e-05;0,01;PASS
+0 ke 2;Loncatan ohmik -0,3011 V terhadap -dI.Rpack = -0,3009 V;V;0,000174017;0,002;PASS
+2 ke 4;Loncatan ohmik -0,2866 V terhadap -dI.Rpack = -0,2863 V;V;0,000356506;0,002;PASS
+4 ke 6;Loncatan ohmik -0,2708 V terhadap -dI.Rpack = -0,2707 V;V;7,50345e-05;0,002;PASS
+6 ke 0;Loncatan ohmik 0,8283 V terhadap -dI.Rpack = 0,8283 V;V;6,78825e-05;0,002;PASS

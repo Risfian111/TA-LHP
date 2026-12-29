@@ -1,0 +1,4 @@
+﻿resistor aktif;waktu (s);Vshunt (mV);arus sebenarnya (A);arus INA226 (A);galat arus (mA);Vbeban (V);Vbus INA226 (V);galat Vbus (mV);daya sebenarnya (W);daya INA226 (W);arus pada frame 0x103 (A)
+2;200;9,31581;12,4211;12,42;-1,1;20,4954;20,495;-0,4;254,575;254,548;12,42
+4;500;17,8238;23,7651;23,7667;1,6;19,6068;19,6063;-0,5;465,958;465,975;23,7667
+6;800;25,9963;34,6617;34,6633;1,6;19,0645;19,065;0,5;660,808;660,856;0

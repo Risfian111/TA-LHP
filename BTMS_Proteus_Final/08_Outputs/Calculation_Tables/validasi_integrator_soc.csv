@@ -1,0 +1,7 @@
+﻿C-rate;arus (A);saat;kapasitas terpakai teori (Ah);kapasitas terpakai Proteus (Ah);SOC teori (%);SOC Proteus (%);selisih SOC (%);status
+0,4C;8,8;sesudah discharge 1500 s;3,66669;3,6667;83,3332;83,3332;-2,22222e-05;PASS
+0,4C;8,8;sesudah arus balik 500 s;2,44444;2,44444;88,8889;88,8889;1,11111e-05;PASS
+0,6C;13,2;sesudah discharge 1500 s;5,50004;5,50004;74,9998;74,9998;-3,33333e-05;PASS
+0,6C;13,2;sesudah arus balik 500 s;3,66667;3,66667;83,3333;83,3333;-3,33333e-05;PASS
+0,8C;17,6;sesudah discharge 1500 s;7,33338;7,33339;66,6664;66,6664;-4,44444e-05;PASS
+0,8C;17,6;sesudah arus balik 500 s;4,88889;4,88888;77,7778;77,7778;2,22222e-05;PASS

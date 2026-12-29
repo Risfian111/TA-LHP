@@ -1,0 +1,6 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+INA226_Measurement_Model;Shunt Voltage;V shunt;mV;489;35;1,07218e-05;1,77882e-05;5,19104e-05;0,002;8,92708e-07;0;PASS
+INA226_Measurement_Model;Actual and Measured Current;Arus sebenarnya;A;490;37;1,72432e-05;2,37329e-05;5,28177e-05;0,002;1,18762e-06;0;PASS
+INA226_Measurement_Model;Bus Voltage;V beban;V;240;16;2,57286e-05;2,98303e-05;5,51852e-05;0,0005;19,8378;19,8378;PASS
+INA226_Measurement_Model;Accumulated Capacity;Sebenarnya;Ah;388;33;1,60145e-06;2,63629e-06;8,68715e-06;0,0005;5,90661;5,90661;PASS
+INA226_Measurement_Model;Accumulated Energy;Sebenarnya;Wh;408;49;5,4252e-05;9,54347e-05;0,000524412;0,01;115,217;115,217;PASS

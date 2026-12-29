@@ -1,0 +1,216 @@
+{
+ "project": "BMS_Undervoltage.pdsprj",
+ "steps": {
+  "open": 13.6,
+  "nets": 70,
+  "saved": 206446,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 267.2
+ },
+ "sim": {
+  "Cell Voltages": {
+   "sec": 2.13,
+   "n": 523,
+   "t": 500.0,
+   "last": {
+    "Sel 1": 2.88976,
+    "Sel 2": 2.88976,
+    "Sel 3": 2.88976,
+    "Sel 4": 2.83288,
+    "Sel 5": 2.88976,
+    "Sel 6": 2.88976
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Minimum and Maximum": {
+   "sec": 2.09,
+   "n": 545,
+   "t": 500.0,
+   "last": {
+    "Terendah": 2.83288,
+    "Tertinggi": 2.88976,
+    "Ambang UVP": 2.6,
+    "Ambang OVP": 3.6
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Voltage Delta": {
+   "sec": 1.91,
+   "n": 535,
+   "t": 500.0,
+   "last": {
+    "Delta": 0.0568804,
+    "Peringatan 50 mV": 0.05
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Current": {
+   "sec": 1.93,
+   "n": 887,
+   "t": 500.0,
+   "last": {
+    "Arus pack": 9.95349e-07,
+    "Arus oleh JK": 9.93691e-07
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack and Load Voltage": {
+   "sec": 1.74,
+   "n": 533,
+   "t": 500.0,
+   "last": {
+    "V pack": 17.2817,
+    "V beban": 17.2817
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "BMS Protection Status": {
+   "sec": 2.01,
+   "n": 1027,
+   "t": 500.0,
+   "last": {
+    "UVP (+8)": 8.0,
+    "OVP (+6)": 6.0,
+    "OCP discharge (+4)": 4.0,
+    "OCP charge (+2)": 2.0,
+    "Tidak seimbang": 0.999001
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "MOSFET State": {
+   "sec": 1.98,
+   "n": 565,
+   "t": 500.0,
+   "last": {
+    "DSG (+2)": 3.0,
+    "CHG": 0.999998
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Alarm Word 0x12A0": {
+   "sec": 2.16,
+   "n": 565,
+   "t": 500.0,
+   "last": {
+    "Nilai alarm": 0.01032
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell State of Charge": {
+   "sec": 1.96,
+   "n": 529,
+   "t": 500.0,
+   "last": {
+    "Sel 1": 1.49596,
+    "Sel 2": 1.49596,
+    "Sel 3": 1.49596,
+    "Sel 4": 0.547955,
+    "Sel 5": 1.49596,
+    "Sel 6": 1.49596
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Protection Timers": {
+   "sec": 2.37,
+   "n": 5245,
+   "t": 500.0,
+   "last": {
+    "T UVP": -1.01143e-06,
+    "T OVP": 0.0,
+    "T OCP discharge": 0.0,
+    "T OCP charge": 0.0
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Cell Voltages": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4514.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Cell Minimum and Maximum": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4520.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Cell Voltage Delta": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4526.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Pack Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4531.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Pack and Load Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4536.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "BMS Protection Status": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4541.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "MOSFET State": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4546.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Alarm Word 0x12A0": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4551.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Cell State of Charge": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4558.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ],
+  "Protection Timers": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4564.SDF' for design 'BMS_Undervoltage.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 70,
+  "parts": 88
+ },
+ "erc": true,
+ "graphs": [
+  "Cell Voltages",
+  "Cell Minimum and Maximum",
+  "Cell Voltage Delta",
+  "Pack Current",
+  "Pack and Load Voltage",
+  "BMS Protection Status",
+  "MOSFET State",
+  "Alarm Word 0x12A0",
+  "Cell State of Charge",
+  "Protection Timers"
+ ],
+ "reopen": {
+  "sec": 12.3,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

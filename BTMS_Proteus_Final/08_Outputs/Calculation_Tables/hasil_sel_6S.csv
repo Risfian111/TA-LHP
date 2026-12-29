@@ -1,0 +1,7 @@
+﻿skenario;sel;kapasitas (Ah);Rint (mohm);SOC awal (%);tegangan tanpa beban t = 5 s (V);tegangan berbeban t = 20 s (V);tegangan akhir discharge (V);SOC akhir (%)
+Baseline;1;22;4;100;3,5;3,46314;3,29483;83,3333
+Baseline;2;22;4;100;3,5;3,46314;3,29483;83,3333
+Baseline;3;22;4;100;3,5;3,46314;3,29483;83,3333
+Baseline;4;22;4;100;3,5;3,46314;3,29483;83,3333
+Baseline;5;22;4;100;3,5;3,46314;3,29483;83,3333
+Baseline;6;22;4;100;3,5;3,46314;3,29483;83,3333

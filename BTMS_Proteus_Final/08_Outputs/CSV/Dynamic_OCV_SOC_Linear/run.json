@@ -1,0 +1,162 @@
+{
+ "project": "Dynamic_OCV_SOC_Linear.pdsprj",
+ "steps": {
+  "open": 12.7,
+  "nets": 9,
+  "saved": 26207,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 104.9
+ },
+ "sim": {
+  "OCV and Terminal Voltage": {
+   "sec": 0.57,
+   "n": 156,
+   "t": 1600.0,
+   "last": {
+    "OCV": 20.0,
+    "V pack": 20.0
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.42,
+   "n": 131,
+   "t": 1600.0,
+   "last": {
+    "I": -1.08225e-09
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.62,
+   "n": 104,
+   "t": 1600.0,
+   "last": {
+    "SOC": 83.3333
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.44,
+   "n": 81,
+   "t": 1600.0,
+   "last": {
+    "V shunt": 1.42109e-14
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged, Remaining Capacity": {
+   "sec": 0.3,
+   "n": 104,
+   "t": 1600.0,
+   "last": {
+    "Terpakai": 3.66666,
+    "Sisa": 18.3333
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.42,
+   "n": 132,
+   "t": 1600.0,
+   "last": {
+    "P beban": -2.16451e-08
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal Power Loss": {
+   "sec": 0.28,
+   "n": 204,
+   "t": 1600.0,
+   "last": {
+    "P rugi": 2.75913e-20
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.35,
+   "n": 130,
+   "t": 1600.0,
+   "last": {
+    "E": 72.718
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "OCV and Terminal Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9242.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Discharge Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9246.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "State of Charge": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9249.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Shunt Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9253.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Discharged, Remaining Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9257.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Load Power": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9260.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Internal Power Loss": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9264.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ],
+  "Accumulated Energy": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9268.SDF' for design 'Dynamic_OCV_SOC_Linear.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 9,
+  "parts": 10
+ },
+ "erc": true,
+ "graphs": [
+  "OCV and Terminal Voltage",
+  "Discharge Current",
+  "State of Charge",
+  "Shunt Voltage",
+  "Discharged, Remaining Capacity",
+  "Load Power",
+  "Internal Power Loss",
+  "Accumulated Energy"
+ ],
+ "reopen": {
+  "sec": 11.3,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

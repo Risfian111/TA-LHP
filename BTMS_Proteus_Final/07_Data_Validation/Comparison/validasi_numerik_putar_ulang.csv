@@ -1,0 +1,22 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+Replay_M4_Identifikasi;Discharged Capacity;Ah terpakai;Ah;209;0;2,81006e-06;4,64343e-06;3,01282e-05;0,002;9,08331;9,08331;PASS
+Replay_M4_Identifikasi;Cell 1 Measured vs Model;Model;V;433;20;1,41371e-05;1,71673e-05;7,31302e-05;0,0015;3,25543;3,2554;PASS
+Replay_M4_Identifikasi;Cell 2 Measured vs Model;Model;V;503;22;9,62983e-06;1,09159e-05;4,31122e-05;0,0015;2,89609;2,8961;PASS
+Replay_M4_Identifikasi;Cell 3 Measured vs Model;Model;V;545;23;1,01163e-05;1,11363e-05;2,14392e-05;0,0015;3,13569;3,1357;PASS
+Replay_M4_Identifikasi;Cell 4 Measured vs Model;Model;V;550;24;2,47622e-06;3,26138e-06;3,61556e-05;0,0015;2,8304;2,8304;PASS
+Replay_M4_Identifikasi;Cell 5 Measured vs Model;Model;V;560;22;3,45172e-06;4,28919e-06;8,15507e-06;0,0015;3,2409;3,2409;PASS
+Replay_M4_Identifikasi;Cell 6 Measured vs Model;Model;V;556;21;5,01386e-06;6,09056e-06;1,52976e-05;0,0015;3,21849;3,2185;PASS
+Replay_M3_Validasi;Discharged Capacity;Ah terpakai;Ah;183;0;2,48323e-06;3,68038e-06;2,11111e-05;0,002;8,29155;8,29156;PASS
+Replay_M3_Validasi;Cell 1 Measured vs Model;Model;V;517;12;1,13268e-05;1,40684e-05;3,01747e-05;0,0015;3,26135;3,26132;PASS
+Replay_M3_Validasi;Cell 2 Measured vs Model;Model;V;477;14;8,3797e-06;9,48361e-06;2,17178e-05;0,0015;3,12261;3,12262;PASS
+Replay_M3_Validasi;Cell 3 Measured vs Model;Model;V;486;14;9,86956e-06;1,07788e-05;2,87431e-05;0,0015;3,16236;3,16237;PASS
+Replay_M3_Validasi;Cell 4 Measured vs Model;Model;V;531;14;2,64303e-06;4,02308e-06;5,8501e-05;0,0015;3,10443;3,10443;PASS
+Replay_M3_Validasi;Cell 5 Measured vs Model;Model;V;520;13;3,47081e-06;4,2214e-06;8,21518e-06;0,0015;3,25116;3,25116;PASS
+Replay_M3_Validasi;Cell 6 Measured vs Model;Model;V;514;13;4,81581e-06;5,80935e-06;1,38071e-05;0,0015;3,23129;3,2313;PASS
+Replay_S06_Wirewound;Discharged Capacity;Ah terpakai;Ah;581;0;1,99782e-06;3,09521e-06;1,51077e-05;0,002;3,06896;3,06897;PASS
+Replay_S06_Wirewound;Cell 1 Measured vs Model;Model;V;405;23;5,09939e-06;9,23511e-06;0,000145252;0,0015;3,29046;3,29045;PASS
+Replay_S06_Wirewound;Cell 2 Measured vs Model;Model;V;431;23;2,94721e-06;3,60512e-06;7,96978e-06;0,0015;3,25611;3,25612;PASS
+Replay_S06_Wirewound;Cell 3 Measured vs Model;Model;V;409;25;6,91407e-06;1,26208e-05;0,000209588;0,0015;3,25886;3,25886;PASS
+Replay_S06_Wirewound;Cell 4 Measured vs Model;Model;V;410;25;2,95526e-06;8,75701e-06;0,000165807;0,0015;3,2512;3,2512;PASS
+Replay_S06_Wirewound;Cell 5 Measured vs Model;Model;V;394;24;3,37955e-06;1,2296e-05;0,000235292;0,0015;3,27851;3,27851;PASS
+Replay_S06_Wirewound;Cell 6 Measured vs Model;Model;V;409;24;2,9332e-06;3,52913e-06;8,04212e-06;0,0015;3,26988;3,26989;PASS

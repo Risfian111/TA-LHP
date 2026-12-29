@@ -1,0 +1,16 @@
+﻿proyek;pemeriksaan;satuan;hasil;acuan atau batas;status
+BMS_Undervoltage;UVP: jumlah perpindahan status;-;12;12;PASS
+BMS_Undervoltage;OVP: jumlah perpindahan status;-;0;0;PASS
+BMS_Undervoltage;OCP discharge: jumlah perpindahan status;-;0;0;PASS
+BMS_Undervoltage;OCP charge: jumlah perpindahan status;-;0;0;PASS
+BMS_Undervoltage;DSG terbuka: arus discharge maksimum;A;1,7692e-07;0,001;PASS
+BMS_Undervoltage;Nilai register alarm saat aktif;-;2046;2048;PASS
+BMS_Overvoltage;UVP: jumlah perpindahan status;-;0;0;PASS
+BMS_Overvoltage;OVP: jumlah perpindahan status;-;2;2;PASS
+BMS_Overvoltage;OCP discharge: jumlah perpindahan status;-;0;0;PASS
+BMS_Overvoltage;OCP charge: jumlah perpindahan status;-;0;0;PASS
+BMS_Overvoltage;CHG terbuka: arus pengisian maksimum;A;1,1647e-08;0,001;PASS
+BMS_Overvoltage;Nilai register alarm saat aktif;-;15,994;16;PASS
+BMS_Undervoltage;UVP yang dituju skenario memang terpicu;kali;6;1;PASS
+BMS_Overvoltage;OVP yang dituju skenario memang terpicu;kali;1;1;PASS
+BMS_Overvoltage;Tegangan sel sebenarnya tertinggi (tetap di dalam tabel OCV);V;3,437;3,5;PASS

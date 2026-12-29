@@ -1,0 +1,286 @@
+{
+ "project": "BMS_Overvoltage.pdsprj",
+ "steps": {
+  "open": 14.6,
+  "nets": 70,
+  "saved": 173536,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 265.8
+ },
+ "sim": {
+  "Cell Voltages": {
+   "sec": 1.99,
+   "n": 383,
+   "t": 400.0,
+   "last": {
+    "Sel 1": 3.43207,
+    "Sel 2": 3.43207,
+    "Sel 3": 3.43207,
+    "Sel 4": 3.43207,
+    "Sel 5": 3.43207,
+    "Sel 6": 3.43207
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Minimum and Maximum": {
+   "sec": 1.9,
+   "n": 609,
+   "t": 400.0,
+   "last": {
+    "Terendah": 3.43207,
+    "Tertinggi": 3.43207,
+    "Ambang UVP": 2.6,
+    "Ambang OVP": 3.6
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Voltage Delta": {
+   "sec": 1.8,
+   "n": 2155,
+   "t": 400.0,
+   "last": {
+    "Delta": 4.81393e-13,
+    "Peringatan 50 mV": 0.05
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Current": {
+   "sec": 1.94,
+   "n": 1255,
+   "t": 400.0,
+   "last": {
+    "Arus pack": 1.22631e-06,
+    "Arus oleh JK": 1.22544e-06
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack and Load Voltage": {
+   "sec": 1.65,
+   "n": 595,
+   "t": 400.0,
+   "last": {
+    "V pack": 20.5924,
+    "V beban": 20.5924
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "BMS Protection Status": {
+   "sec": 1.81,
+   "n": 744,
+   "t": 400.0,
+   "last": {
+    "UVP (+8)": 8.0,
+    "OVP (+6)": 6.0,
+    "OCP discharge (+4)": 4.0,
+    "OCP charge (+2)": 2.0,
+    "Tidak seimbang": 9.99999e-07
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "MOSFET State": {
+   "sec": 1.64,
+   "n": 604,
+   "t": 400.0,
+   "last": {
+    "DSG (+2)": 3.0,
+    "CHG": 0.999998
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Alarm Word 0x12A0": {
+   "sec": 2.02,
+   "n": 604,
+   "t": 400.0,
+   "last": {
+    "Nilai alarm": 0.01032
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell State of Charge": {
+   "sec": 1.51,
+   "n": 384,
+   "t": 400.0,
+   "last": {
+    "Sel 1": 95.4713,
+    "Sel 2": 95.4713,
+    "Sel 3": 95.4713,
+    "Sel 4": 95.4713,
+    "Sel 5": 95.4713,
+    "Sel 6": 95.4713
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Protection Timers": {
+   "sec": 1.94,
+   "n": 4144,
+   "t": 400.0,
+   "last": {
+    "T UVP": 0.0,
+    "T OVP": -5.52058e-07,
+    "T OCP discharge": 0.0,
+    "T OCP charge": 0.0
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Cell Voltages": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4515.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Minimum and Maximum": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4521.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Voltage Delta": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4526.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4532.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack and Load Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4537.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "BMS Protection Status": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4542.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "MOSFET State": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4547.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Alarm Word 0x12A0": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4553.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4558.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Protection Timers": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'BMS_Overvoltage.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [A8ED2726]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA4564.SDF' for design 'BMS_Overvoltage.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 70,
+  "parts": 88
+ },
+ "erc": true,
+ "graphs": [
+  "Cell Voltages",
+  "Cell Minimum and Maximum",
+  "Cell Voltage Delta",
+  "Pack Current",
+  "Pack and Load Voltage",
+  "BMS Protection Status",
+  "MOSFET State",
+  "Alarm Word 0x12A0",
+  "Cell State of Charge",
+  "Protection Timers"
+ ],
+ "reopen": {
+  "sec": 12.5,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

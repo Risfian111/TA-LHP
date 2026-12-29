@@ -1,0 +1,15 @@
+﻿proyek;proteksi;kejadian;waktu Proteus (s);waktu acuan (s);selisih (s);besaran 0,3 s sebelumnya;satuan;status
+BMS_Undervoltage;UVP;proteksi aktif;430,041;429,97;0,0708086;2,59671;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;433,04;432,975;0,0645416;2,85262;V;PASS
+BMS_Undervoltage;UVP;proteksi aktif;437,016;436,955;0,0613784;2,59342;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;440,011;439,96;0,0509437;2,84905;V;PASS
+BMS_Undervoltage;UVP;proteksi aktif;443,991;443,94;0,0510329;2,59013;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;446,992;446,945;0,0471409;2,84547;V;PASS
+BMS_Undervoltage;UVP;proteksi aktif;450,969;450,925;0,0436839;2,58684;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;453,967;453,93;0,0367397;2,84191;V;PASS
+BMS_Undervoltage;UVP;proteksi aktif;457,943;457,91;0,0329021;2,58356;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;460,94;460,915;0,0250368;2,83835;V;PASS
+BMS_Undervoltage;UVP;proteksi aktif;464,907;464,895;0,0121507;2,58029;V;PASS
+BMS_Undervoltage;UVP;proteksi lepas;467,891;467,9;-0,00887151;2,83481;V;PASS
+BMS_Overvoltage;OVP;proteksi aktif;162,845;162,805;0,0403182;3,60463;V;PASS
+BMS_Overvoltage;OVP;proteksi lepas;236,775;236,795;-0,0200721;3,54631;V;PASS

@@ -1,0 +1,78 @@
+{
+ "project": "RC_Charging.pdsprj",
+ "steps": {
+  "open": 8.1,
+  "nets": 3,
+  "saved": 29744,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 34.9
+ },
+ "sim": {
+  "Charging Voltage Response": {
+   "sec": 0.23,
+   "n": 399,
+   "t": 5.0,
+   "last": {
+    "C1(1)": 4.96631
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Charging Current Response": {
+   "sec": 0.39,
+   "n": 1000,
+   "t": 5.0,
+   "last": {
+    "R1(2)": 3.36883e-05
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Charging Voltage Response": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'RC_Charging.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B84EC805]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5439.SDF' for design 'RC_Charging.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Charging Current Response": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'RC_Charging.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B84EC805]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5441.SDF' for design 'RC_Charging.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 3,
+  "parts": 3
+ },
+ "erc": true,
+ "graphs": [
+  "Charging Voltage Response",
+  "Charging Current Response"
+ ],
+ "reopen": {
+  "sec": 7.2,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

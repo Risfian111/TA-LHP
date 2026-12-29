@@ -1,0 +1,200 @@
+{
+ "project": "Load_Switching.pdsprj",
+ "steps": {
+  "open": 13.6,
+  "nets": 16,
+  "saved": 42779,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 124.6
+ },
+ "sim": {
+  "OCV and Terminal Voltage": {
+   "sec": 0.6,
+   "n": 132,
+   "t": 1200.0,
+   "last": {
+    "OCV": 19.8378,
+    "V pack": 19.8378
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.46,
+   "n": 148,
+   "t": 1200.0,
+   "last": {
+    "I total": 1.1922e-06
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Branch Currents": {
+   "sec": 0.47,
+   "n": 81,
+   "t": 1200.0,
+   "last": {
+    "Cabang 1": 1.98378e-07,
+    "Cabang 2": 1.98378e-07,
+    "Cabang 3": 1.98378e-07,
+    "Cabang 4": 1.98378e-07,
+    "Cabang 5": 1.98378e-07,
+    "Cabang 6": 1.98378e-07
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.45,
+   "n": 297,
+   "t": 1200.0,
+   "last": {
+    "SOC": 73.1518
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged, Remaining Capacity": {
+   "sec": 0.47,
+   "n": 297,
+   "t": 1200.0,
+   "last": {
+    "Terpakai": 5.90661,
+    "Sisa": 16.0934
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.6,
+   "n": 81,
+   "t": 1200.0,
+   "last": {
+    "V shunt": 8.92708e-10
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.44,
+   "n": 159,
+   "t": 1200.0,
+   "last": {
+    "P total": 2.36506e-05
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Power per Resistor": {
+   "sec": 0.5,
+   "n": 81,
+   "t": 1200.0,
+   "last": {
+    "P resistor 1": 3.93539e-06
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal and Shunt Loss": {
+   "sec": 0.36,
+   "n": 209,
+   "t": 1200.0,
+   "last": {
+    "P Rpack": 3.41126e-14,
+    "P shunt": 1.06428e-15
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.38,
+   "n": 402,
+   "t": 1200.0,
+   "last": {
+    "E beban": 115.217
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "OCV and Terminal Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8531.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Discharge Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8535.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Branch Currents": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8538.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "State of Charge": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8542.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Discharged, Remaining Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8545.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Shunt Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8549.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Load Power": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8553.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Power per Resistor": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8557.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Internal and Shunt Loss": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8561.SDF' for design 'Load_Switching.pdsprj'"
+  ],
+  "Accumulated Energy": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8563.SDF' for design 'Load_Switching.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 16,
+  "parts": 20
+ },
+ "erc": true,
+ "graphs": [
+  "OCV and Terminal Voltage",
+  "Discharge Current",
+  "Branch Currents",
+  "State of Charge",
+  "Discharged, Remaining Capacity",
+  "Shunt Voltage",
+  "Load Power",
+  "Power per Resistor",
+  "Internal and Shunt Loss",
+  "Accumulated Energy"
+ ],
+ "reopen": {
+  "sec": 10.0,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

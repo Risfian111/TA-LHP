@@ -1,0 +1,10 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+SOC_Integrator;Discharged Fraction X;0,4C;V;117;0;1,24857e-07;1,97031e-07;5,03589e-07;1e-05;0,111111;0,111111;PASS
+SOC_Integrator;State of Charge;0,4C;%;117;0;2,24637e-05;2,73904e-05;5,03589e-05;0,001;88,8889;88,8889;PASS
+SOC_Integrator;Discharged Capacity;0,4C;Ah;117;0;1,78869e-06;2,40609e-06;5,30118e-06;0,0005;2,44444;2,44444;PASS
+SOC_Integrator;Discharged Fraction X;0,6C;V;117;0;1,50883e-07;2,14245e-07;4,2205e-07;1e-05;0,166667;0,166667;PASS
+SOC_Integrator;State of Charge;0,6C;%;117;0;2,24566e-05;2,6863e-05;4,2205e-05;0,001;83,3333;83,3333;PASS
+SOC_Integrator;Discharged Capacity;0,6C;Ah;117;0;2,03424e-06;2,59056e-06;5,4e-06;0,0005;3,66667;3,66667;PASS
+SOC_Integrator;Discharged Fraction X;0,8C;V;117;0;1,6915e-07;2,33344e-07;4,97844e-07;1e-05;0,222222;0,222222;PASS
+SOC_Integrator;State of Charge;0,8C;%;117;0;2,24865e-05;2,7444e-05;4,97844e-05;0,001;77,7778;77,7778;PASS
+SOC_Integrator;Discharged Capacity;0,8C;Ah;117;0;1,99156e-06;2,52803e-06;5,2e-06;0,0005;4,88889;4,88889;PASS

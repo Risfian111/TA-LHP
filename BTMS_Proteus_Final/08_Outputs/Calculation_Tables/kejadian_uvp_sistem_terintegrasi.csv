@@ -1,0 +1,9 @@
+﻿proyek;kejadian UVP;waktu Proteus (s);waktu acuan (s);selisih (s);sel terendah 0,3 s sebelumnya (V);muatan terpakai (Ah);status
+Integrated_BTMS_Identified_M4;proteksi aktif;3034,32;3034,28;0,0384594;2,59255;9,01983;PASS
+Integrated_BTMS_Identified_M4;proteksi lepas;3037,32;3037,28;0,0402427;2,87171;9,01986;PASS
+Integrated_BTMS_Identified_M4;proteksi aktif;3041,3;3041,26;0,0373784;2,58502;9,03121;PASS
+Integrated_BTMS_Identified_M4;proteksi lepas;3044,3;3044,26;0,0362331;2,8639;9,03123;PASS
+Integrated_BTMS_Identified_M4;proteksi aktif;3048,28;3048,24;0,0350775;2,57749;9,04259;PASS
+Integrated_BTMS_Identified_M4;proteksi lepas;3051,27;3051,24;0,0333489;2,8561;9,0426;PASS
+Integrated_BTMS_Identified_M4;proteksi aktif;3055,25;3055,22;0,031696;2,56998;9,05392;PASS
+Integrated_BTMS_Identified_M4;proteksi lepas;3058,24;3058,22;0,02379;2,8483;9,05393;PASS

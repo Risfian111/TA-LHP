@@ -1,0 +1,400 @@
+{
+ "project": "Integrated_BTMS_Theoretical.pdsprj",
+ "steps": {
+  "open": 6.9,
+  "nets": 78,
+  "saved": 91827,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 249.2
+ },
+ "sim": {
+  "OCV and Terminal Voltage": {
+   "sec": 0.91,
+   "n": 181,
+   "t": 1600.0,
+   "last": {
+    "OCV pack = V pack + I.R": 19.8857,
+    "V pack": 19.8857,
+    "V beban": 19.8857
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Voltages": {
+   "sec": 1.13,
+   "n": 91,
+   "t": 1600.0,
+   "last": {
+    "Sel 1": 3.31428,
+    "Sel 2": 3.31428,
+    "Sel 3": 3.31428,
+    "Sel 4": 3.31428,
+    "Sel 5": 3.31428,
+    "Sel 6": 3.31428
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Minimum and Maximum": {
+   "sec": 1.17,
+   "n": 91,
+   "t": 1600.0,
+   "last": {
+    "Terendah": 3.31428,
+    "Tertinggi": 3.31428
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Voltage Delta": {
+   "sec": 1.12,
+   "n": 896,
+   "t": 1600.0,
+   "last": {
+    "Delta": 4.57412e-10,
+    "Peringatan 50 mV": 50.0
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 1.44,
+   "n": 565,
+   "t": 1600.0,
+   "last": {
+    "Arus pack": 1.17784e-06,
+    "INA226": 3.74421e-19
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 1.13,
+   "n": 277,
+   "t": 1600.0,
+   "last": {
+    "SOC": 77.1409
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged, Remaining Capacity": {
+   "sec": 0.9,
+   "n": 377,
+   "t": 1600.0,
+   "last": {
+    "Sebenarnya": 5.029,
+    "INA226": 5.02898,
+    "Sisa": 16.971
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 1.11,
+   "n": 352,
+   "t": 1600.0,
+   "last": {
+    "INA226": 100.181
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 1.06,
+   "n": 556,
+   "t": 1600.0,
+   "last": {
+    "V shunt": 8.82e-07,
+    "Hasil ADC": 2.80816e-19
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "INA226 Bus Voltage": {
+   "sec": 0.88,
+   "n": 515,
+   "t": 1600.0,
+   "last": {
+    "V beban": 19.8857,
+    "Hasil ADC": 19.8863
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.92,
+   "n": 811,
+   "t": 1600.0,
+   "last": {
+    "P beban": 2.34223e-05,
+    "P INA226": 7.44584e-18
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Power Loss": {
+   "sec": 0.92,
+   "n": 180,
+   "t": 1600.0,
+   "last": {
+    "Enam sel": 3.32956e-14,
+    "Shunt": 1.04049e-15
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "BMS Protection Status": {
+   "sec": 1.35,
+   "n": 85,
+   "t": 1600.0,
+   "last": {
+    "UVP (+8)": 8.0,
+    "OVP (+6)": 6.0,
+    "OCP discharge (+4)": 4.0,
+    "OCP charge (+2)": 2.0,
+    "Tidak seimbang": 9.99999e-07
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "MOSFET State": {
+   "sec": 1.09,
+   "n": 85,
+   "t": 1600.0,
+   "last": {
+    "DSG (+2)": 3.0,
+    "CHG": 0.999998
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "CAN 0x103 Current": {
+   "sec": 0.96,
+   "n": 522,
+   "t": 1600.0,
+   "last": {
+    "INA226": 3.74421e-19,
+    "Frame 0x103": 3.74421e-19
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "OCV and Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6071.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Voltages": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6074.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Minimum and Maximum": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6078.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Voltage Delta": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6081.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6086.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6090.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged, Remaining Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6094.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Accumulated Energy": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6098.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6101.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "INA226 Bus Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6104.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Load Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6108.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Power Loss": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6111.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "BMS Protection Status": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6115.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "MOSFET State": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6118.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "CAN 0x103 Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Integrated_BTMS_Theoretical.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [9120B3BC]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA6122.SDF' for design 'Integrated_BTMS_Theoretical.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 78,
+  "parts": 98
+ },
+ "erc": true,
+ "graphs": [
+  "OCV and Terminal Voltage",
+  "Cell Voltages",
+  "Cell Minimum and Maximum",
+  "Cell Voltage Delta",
+  "Discharge Current",
+  "State of Charge",
+  "Discharged, Remaining Capacity",
+  "Accumulated Energy",
+  "Shunt Voltage",
+  "INA226 Bus Voltage",
+  "Load Power",
+  "Power Loss",
+  "BMS Protection Status",
+  "MOSFET State",
+  "CAN 0x103 Current"
+ ],
+ "reopen": {
+  "sec": 8.8,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "all_graphs": true,
+ "native_pass": true
+}

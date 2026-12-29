@@ -1,0 +1,16 @@
+﻿proyek;pemeriksaan;satuan;hasil;acuan atau batas;status
+Integrated_BTMS_Theoretical;Proteksi tidak terpicu pada operasi normal;kejadian;0;0;PASS
+Integrated_BTMS_Theoretical;Hambatan loop OCV/I (teori 1,675901 ohm);ohm;1,6759;±0,0002;PASS
+Wirewound_2;Hambatan loop OCV/I (teori 1,674801 ohm);ohm;1,6748;±0,0002;PASS
+Integrated_BTMS_Theoretical;Selisih kapasitas terhadap Wirewound_2 akibat tambahan 1,1 mohm (perkiraan -0,0033 Ah);Ah;-0,00324106;-0,0040 s.d. -0,0025;PASS
+Integrated_BTMS_Theoretical;ADC shunt: jarak dari kelipatan 2,5 uV;LSB;4,54747e-13;0,022;PASS
+Integrated_BTMS_Theoretical;ADC shunt: selisih terhadap masukan (teori paling besar 0,5);LSB;0,5;0,524;PASS
+Integrated_BTMS_Theoretical;Kapasitas INA226 terhadap integrator muatan (batas 1/2 LSB sepanjang uji);mAh;0,03;0,694491;PASS
+Integrated_BTMS_Identified_M4;UVP: jumlah perpindahan status;-;8;8;PASS
+Integrated_BTMS_Identified_M4;UVP pertama terhadap awal jendela grafik rinci (harus 14 s sesudahnya);s;14,0185;14;PASS
+Integrated_BTMS_Identified_M4;Muatan terpakai terbesar masih di dalam tabel OCV semu (9,08 Ah);Ah;9,05393;9,08;PASS
+Integrated_BTMS_Identified_M4;Vbus INA226 saat DSG terbuka dan beban masih tersambung;V;2,1169e-19;0,00125;PASS
+Integrated_BTMS_Identified_M4;Arus saat DSG terbuka;A;1,86789e-07;0,001;PASS
+Integrated_BTMS_Identified_M4;ADC shunt: jarak dari kelipatan 2,5 uV;LSB;4,54747e-13;0,022;PASS
+Integrated_BTMS_Identified_M4;ADC shunt: selisih terhadap masukan (teori paling besar 0,5);LSB;0,5;0,524;PASS
+Integrated_BTMS_Identified_M4;Kapasitas INA226 terhadap integrator muatan (batas 1/2 LSB sepanjang uji);mAh;0,014;1,41116;PASS

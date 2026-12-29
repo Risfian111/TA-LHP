@@ -1,0 +1,120 @@
+{
+ "project": "SOC_Integrator.pdsprj",
+ "steps": {
+  "open": 5.6,
+  "nets": 7,
+  "saved": 20400,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 50.8
+ },
+ "sim": {
+  "Shunt Voltage Input": {
+   "sec": 1.88,
+   "n": 173,
+   "t": 2200.0,
+   "last": {
+    "0.4C 8.8 A": 0.0,
+    "0.6C 13.2 A": 0.0,
+    "0.8C 17.6 A": 0.0
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Fraction X": {
+   "sec": 0.86,
+   "n": 117,
+   "t": 2200.0,
+   "last": {
+    "0.4C 8.8 A": 0.111111,
+    "0.6C 13.2 A": 0.166667,
+    "0.8C 17.6 A": 0.222222
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.83,
+   "n": 117,
+   "t": 2200.0,
+   "last": {
+    "0.4C 8.8 A": 88.8889,
+    "0.6C 13.2 A": 83.3333,
+    "0.8C 17.6 A": 77.7778
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Capacity": {
+   "sec": 0.75,
+   "n": 117,
+   "t": 2200.0,
+   "last": {
+    "0.4C 8.8 A": 2.44444,
+    "0.6C 13.2 A": 3.66667,
+    "0.8C 17.6 A": 4.88889
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Shunt Voltage Input": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5711.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5711.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5711.SDF' for design 'SOC_Integrator.pdsprj'"
+  ],
+  "Discharged Fraction X": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'SOC_Integrator.pdsprj'"
+  ],
+  "State of Charge": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5716.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5716.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5717.SDF' for design 'SOC_Integrator.pdsprj'"
+  ],
+  "Discharged Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'SOC_Integrator.pdsprj'",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'SOC_Integrator.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 7,
+  "parts": 9
+ },
+ "erc": true,
+ "graphs": [
+  "Shunt Voltage Input",
+  "Discharged Fraction X",
+  "State of Charge",
+  "Discharged Capacity"
+ ],
+ "reopen": {
+  "sec": 5.5,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

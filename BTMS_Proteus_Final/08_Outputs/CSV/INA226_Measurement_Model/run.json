@@ -1,0 +1,200 @@
+{
+ "project": "INA226_Measurement_Model.pdsprj",
+ "steps": {
+  "open": 12.5,
+  "nets": 27,
+  "saved": 61950,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 136.4
+ },
+ "sim": {
+  "Shunt Voltage": {
+   "sec": 0.7,
+   "n": 524,
+   "t": 1200.0,
+   "last": {
+    "V shunt": 8.92708e-07,
+    "Hasil ADC": 2.84212e-19
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Actual and Measured Current": {
+   "sec": 0.54,
+   "n": 527,
+   "t": 1200.0,
+   "last": {
+    "Arus sebenarnya": 1.18762e-06,
+    "INA226": 3.78949e-19
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Current Error": {
+   "sec": 0.6,
+   "n": 527,
+   "t": 1200.0,
+   "last": {
+    "INA226 - sebenarnya": -0.00118762
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Bus Voltage": {
+   "sec": 0.53,
+   "n": 256,
+   "t": 1200.0,
+   "last": {
+    "V beban": 19.8378,
+    "Hasil ADC": 19.8375
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Measured Power": {
+   "sec": 0.63,
+   "n": 572,
+   "t": 1200.0,
+   "last": {
+    "P INA226": 7.5174e-18
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Capacity": {
+   "sec": 0.41,
+   "n": 421,
+   "t": 1200.0,
+   "last": {
+    "Sebenarnya": 5.90661,
+    "INA226": 5.90662
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.58,
+   "n": 457,
+   "t": 1200.0,
+   "last": {
+    "Sebenarnya": 115.217,
+    "INA226": 115.217
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "CAN 0x103 Current": {
+   "sec": 0.5,
+   "n": 564,
+   "t": 1200.0,
+   "last": {
+    "INA226": 3.78949e-19,
+    "Frame 0x103": 3.78949e-19
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Resolution Test": {
+   "sec": 0.47,
+   "n": 223,
+   "t": 100.0,
+   "last": {
+    "Arus uji": 50.0,
+    "INA226": 50.0
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  },
+  "Transfer Characteristic": {
+   "sec": 0.3,
+   "n": 188,
+   "t": 1000.0,
+   "last": {
+    "Arus uji": 120.0,
+    "INA226": 109.223
+   },
+   "log": "SHORT",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Shunt Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9243.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Actual and Measured Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9247.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Current Error": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9251.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Bus Voltage": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9254.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Measured Power": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9258.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Accumulated Capacity": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9262.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Accumulated Energy": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9266.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "CAN 0x103 Current": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9270.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Resolution Test": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9273.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ],
+  "Transfer Characteristic": [
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9275.SDF' for design 'INA226_Measurement_Model.pdsprj'"
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 27,
+  "parts": 33
+ },
+ "erc": true,
+ "graphs": [
+  "Shunt Voltage",
+  "Actual and Measured Current",
+  "Current Error",
+  "Bus Voltage",
+  "Measured Power",
+  "Accumulated Capacity",
+  "Accumulated Energy",
+  "CAN 0x103 Current",
+  "Resolution Test",
+  "Transfer Characteristic"
+ ],
+ "reopen": {
+  "sec": 9.3,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

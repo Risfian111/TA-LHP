@@ -1,0 +1,16 @@
+﻿pemeriksaan;satuan;hasil;batas;status
+ADC shunt (register 0x01, 2,5 uV): jarak dari kelipatan LSB;LSB;9,0949e-13;0,04;PASS
+ADC shunt (register 0x01, 2,5 uV): selisih terhadap masukan;LSB;0,492;0,56;PASS
+ADC bus (register 0x02, 1,25 mV): jarak dari kelipatan LSB;LSB;0,04;0,06;PASS
+ADC bus (register 0x02, 1,25 mV): selisih terhadap masukan;LSB;0,56;0,6;PASS
+Galat arus akibat kuantisasi (batas teori 1/2 LSB = 1,667 mA);mA;1,6663;1,7;PASS
+Kapasitas akumulasi INA226 terhadap SOC integrator;mAh;0,02;0,41675;PASS
+Energi akumulasi INA226 terhadap integrator energi;mWh;1;14,469;PASS
+Frame 0x103 saat 6 resistor (arus > 32,767 A): nilai terkirim;A;0;1e-06;PASS
+Frame 0x103 pada arus <= 32,767 A: selisih terhadap INA226;A;0;0,0001;PASS
+Uji resolusi 0-50 mA: jarak dari kelipatan LSB;LSB;1e-05;0,020015;PASS
+Uji resolusi 0-50 mA: selisih terhadap masukan;LSB;0,4992;0,52003;PASS
+Uji resolusi: jumlah tingkat keluaran (teori 16);-;16;16;PASS
+Uji alih: arus jenuh terhadap 32767 x 3,333 mA = 109,223 A;A;0,00033333;0,002;PASS
+Uji alih: gain - 1 pada -20 A sampai 109 A;%;1,7581e-05;0,002;PASS
+Uji alih: offset;mA;0,011637;0,5;PASS

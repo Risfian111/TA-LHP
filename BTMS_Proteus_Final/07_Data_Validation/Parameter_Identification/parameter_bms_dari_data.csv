@@ -1,0 +1,10 @@
+﻿proteksi;besaran;batas bawah data;batas atas data;dipakai pada model;dasar
+OVP;ambang aktif (V);3,603;3,612;3,6;"tercatat 3,6 V pada lembar Data OVP; sel 1 terakhir normal dan pertama aktif"
+OVP;ambang aktif dari pemindaian (V);3,59;3,615;3,6;ambang yang memberi satu jeda bersama untuk semua kejadian
+OVP;jeda aktif sejak 3,600 V (s);2,112;4,22;3;"irisan selang semua kejadian; batas bawah dan atas mencakup satu sampel 2,1 s"
+OVP;ambang lepas (V);3,55;3,551;3,55;"bacaan terendah saat status masih aktif 3,551 V; sampel aktif dengan bacaan 3,550 V atau kurang: 0"
+OVP;jeda lepas sejak 3,550 V (s);0;2,11;1;kurang dari satu sampel
+UVP;ambang aktif (V);2,595;2,605;2,6;ambang yang memberi satu jeda bersama untuk tiga kejadian
+UVP;jeda aktif sejak 2,600 V (s);4,047;6,071;4,2;irisan selang tiga kejadian
+UVP;ambang lepas (V);2,6;2,747;2,7;hanya batas atas yang diketahui: sel terendah saat jalur discharge tertutup lagi
+UVP;jalur discharge terbuka selama (s);2,024;4,047;3;"irisan selang tiga kejadian; V_INA226 kembali ke tegangan pack"

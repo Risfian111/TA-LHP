@@ -1,0 +1,270 @@
+{
+ "project": "Wirewound_4.pdsprj",
+ "steps": {
+  "open": 13.9,
+  "nets": 14,
+  "saved": 41834,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 116.8
+ },
+ "sim": {
+  "OCV and Terminal Voltage": {
+   "sec": 0.46,
+   "n": 132,
+   "t": 1600.0,
+   "last": {
+    "OCV": 19.7124,
+    "V pack": 19.7124
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.46,
+   "n": 120,
+   "t": 1600.0,
+   "last": {
+    "I total": 1.18058e-06
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Branch Currents": {
+   "sec": 0.56,
+   "n": 99,
+   "t": 1600.0,
+   "last": {
+    "Cabang 1": 1.97124e-07,
+    "Cabang 2": 1.97124e-07,
+    "Cabang 3": 1.97124e-07,
+    "Cabang 4": 1.97124e-07,
+    "Cabang 5": 1.97124e-07,
+    "Cabang 6": 1.97124e-07
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.59,
+   "n": 285,
+   "t": 1600.0,
+   "last": {
+    "SOC": 55.4046
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged, Remaining Capacity": {
+   "sec": 0.53,
+   "n": 285,
+   "t": 1600.0,
+   "last": {
+    "Terpakai": 9.81098,
+    "Sisa": 12.189
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.5,
+   "n": 99,
+   "t": 1600.0,
+   "last": {
+    "V shunt": 8.87063e-10
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.29,
+   "n": 120,
+   "t": 1600.0,
+   "last": {
+    "P total": 2.32722e-05
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Power per Resistor": {
+   "sec": 0.5,
+   "n": 99,
+   "t": 1600.0,
+   "last": {
+    "P resistor 1": 3.8858e-06
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal and Shunt Loss": {
+   "sec": 0.56,
+   "n": 152,
+   "t": 1600.0,
+   "last": {
+    "P Rpack": 3.34512e-14,
+    "P shunt": 1.04725e-15
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.48,
+   "n": 342,
+   "t": 1600.0,
+   "last": {
+    "E beban": 190.642
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "OCV and Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8527.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8531.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Branch Currents": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8533.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8537.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged, Remaining Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8540.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8544.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Load Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8547.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Power per Resistor": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8551.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Internal and Shunt Loss": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8554.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Accumulated Energy": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Wirewound_4.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [55CB3000]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8557.SDF' for design 'Wirewound_4.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 14,
+  "parts": 20
+ },
+ "erc": true,
+ "graphs": [
+  "OCV and Terminal Voltage",
+  "Discharge Current",
+  "Branch Currents",
+  "State of Charge",
+  "Discharged, Remaining Capacity",
+  "Shunt Voltage",
+  "Load Power",
+  "Power per Resistor",
+  "Internal and Shunt Loss",
+  "Accumulated Energy"
+ ],
+ "reopen": {
+  "sec": 7.5,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

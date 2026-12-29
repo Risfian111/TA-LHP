@@ -1,0 +1,5 @@
+﻿sesi;kondisi;besaran;jumlah sampel;MAE;RMSE;galat maks;bias (model - ukur);nilai model di akhir;nilai ukur di akhir
+M4;arus konstan 8,80 A, 1500 s pertama;V pack (V);617;1,724;1,745;2,282;1,724;19,77;18,28
+M3;arus konstan 8,80 A, 1500 s pertama;V pack (V);691;1,811;1,831;2,31;1,811;19,77;18,23
+S06;dua resistor wirewound;I (A);859;2,057;2,06;2,292;2,057;11,93;9,96
+S06;dua resistor wirewound;V pack (V);859;0,898;0,9355;1,377;0,898;19,69;19,06

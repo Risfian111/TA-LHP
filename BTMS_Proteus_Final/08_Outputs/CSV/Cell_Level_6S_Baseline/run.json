@@ -1,0 +1,227 @@
+{
+ "project": "Cell_Level_6S_Baseline.pdsprj",
+ "steps": {
+  "open": 7.6,
+  "nets": 39,
+  "saved": 32175,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 98.8
+ },
+ "sim": {
+  "Cell Voltages": {
+   "sec": 0.46,
+   "n": 82,
+   "t": 1600.0,
+   "last": {
+    "Sel 1": 3.33,
+    "Sel 2": 3.33,
+    "Sel 3": 3.33,
+    "Sel 4": 3.33,
+    "Sel 5": 3.33,
+    "Sel 6": 3.33
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Minimum and Maximum": {
+   "sec": 0.5,
+   "n": 82,
+   "t": 1600.0,
+   "last": {
+    "Minimum": 3.33,
+    "Maksimum": 3.33
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell Voltage Delta": {
+   "sec": 0.4,
+   "n": 822,
+   "t": 1600.0,
+   "last": {
+    "Delta": 4.64961e-13
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Cell State of Charge": {
+   "sec": 0.38,
+   "n": 103,
+   "t": 1600.0,
+   "last": {
+    "Sel 1": 83.3333,
+    "Sel 2": 83.3333,
+    "Sel 3": 83.3333,
+    "Sel 4": 83.3333,
+    "Sel 5": 83.3333,
+    "Sel 6": 83.3333
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Terminal Voltage": {
+   "sec": 0.51,
+   "n": 82,
+   "t": 1600.0,
+   "last": {
+    "V pack": 19.98
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.56,
+   "n": 112,
+   "t": 1600.0,
+   "last": {
+    "I": -2.00089e-11
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.61,
+   "n": 82,
+   "t": 1600.0,
+   "last": {
+    "V shunt": 1.42109e-14
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Power": {
+   "sec": 0.53,
+   "n": 114,
+   "t": 1600.0,
+   "last": {
+    "P pack": -3.99777e-10
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Cell Voltages": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8649.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Minimum and Maximum": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8651.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell Voltage Delta": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8654.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Cell State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8656.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8659.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8662.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8664.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Cell_Level_6S_Baseline.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C790C474]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA8667.SDF' for design 'Cell_Level_6S_Baseline.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 39,
+  "parts": 44
+ },
+ "erc": true,
+ "graphs": [
+  "Cell Voltages",
+  "Cell Minimum and Maximum",
+  "Cell Voltage Delta",
+  "Cell State of Charge",
+  "Pack Terminal Voltage",
+  "Discharge Current",
+  "Shunt Voltage",
+  "Pack Power"
+ ],
+ "reopen": {
+  "sec": 5.4,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

@@ -1,0 +1,77 @@
+﻿proyek;grafik;kurva;satuan;jumlah titik;titik di dalam ramp (tidak dibandingkan);MAE;RMSE;galat maks;batas;nilai akhir Proteus;nilai akhir acuan;status
+Integrated_BTMS_Theoretical;OCV and Terminal Voltage;OCV pack = V pack + I.R;V;112;69;1,90016e-05;2,71e-05;0,000156775;0,005;19,8857;19,8857;PASS
+Integrated_BTMS_Theoretical;OCV and Terminal Voltage;V pack;V;112;69;2,1003e-05;2,67518e-05;9,28114e-05;0,005;19,8857;19,8857;PASS
+Integrated_BTMS_Theoretical;OCV and Terminal Voltage;V beban;V;72;109;2,6785e-05;3,07892e-05;9,18282e-05;0,005;19,581;19,581;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 1;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 2;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 3;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 4;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 5;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltages;Sel 6;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Minimum and Maximum;Terendah;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Minimum and Maximum;Tertinggi;V;79;12;2,64444e-06;3,33975e-06;1,54686e-05;0,002;3,31428;3,31428;PASS
+Integrated_BTMS_Theoretical;Cell Voltage Delta;Delta;mV;789;107;4,67742e-10;4,67817e-10;4,94715e-10;2;4,57412e-10;0;PASS
+Integrated_BTMS_Theoretical;Discharge Current;Arus pack;A;494;71;2,19515e-05;2,7181e-05;9,8502e-05;0,005;1,17784e-06;0;PASS
+Integrated_BTMS_Theoretical;Discharge Current;INA226;A;494;71;0,000830801;0,000996482;0,00169745;0,00666667;3,74421e-19;0;PASS
+Integrated_BTMS_Theoretical;Discharged, Remaining Capacity;Sebenarnya;Ah;346;31;1,81356e-06;2,46818e-06;6,35425e-06;0,001;5,029;5,029;PASS
+Integrated_BTMS_Theoretical;Discharged, Remaining Capacity;INA226;Ah;346;31;1,67776e-05;1,94341e-05;3,44104e-05;0,003;5,02898;5,029;PASS
+Integrated_BTMS_Theoretical;Accumulated Energy;INA226;Wh;306;46;0,000305791;0,000365598;0,000653922;0,05;100,181;100,181;PASS
+Integrated_BTMS_Theoretical;Shunt Voltage;V shunt;mV;492;64;2,85384e-06;4,07688e-06;4,88765e-05;0,004;8,82e-07;0;PASS
+Integrated_BTMS_Theoretical;Load Power;P beban;W;682;129;0,000285973;0,000354185;0,00304849;0,12;232,323;232,323;PASS
+Integrated_BTMS_Theoretical;Load Power;P INA226;W;739;72;0,0158164;0,0191712;0,0402911;0,15;7,44584e-18;0;PASS
+Integrated_BTMS_Theoretical;Power Loss;Enam sel;W;111;69;1,95806e-06;4,21056e-06;3,70493e-05;0,02;3,32956e-14;0;PASS
+Integrated_BTMS_Theoretical;Power Loss;Shunt;W;111;69;1,76486e-07;2,81375e-07;1,72029e-06;0,001;1,04049e-15;0;PASS
+Integrated_BTMS_Theoretical;BMS Protection Status;UVP (+8);-;75;10;0;0;0;0,005;8;8;PASS
+Integrated_BTMS_Theoretical;BMS Protection Status;OVP (+6);-;75;10;0;0;0;0,005;6;6;PASS
+Integrated_BTMS_Theoretical;BMS Protection Status;OCP discharge (+4);-;75;10;0;0;0;0,005;4;4;PASS
+Integrated_BTMS_Theoretical;BMS Protection Status;OCP charge (+2);-;75;10;0;0;0;0,005;2;2;PASS
+Integrated_BTMS_Theoretical;BMS Protection Status;Tidak seimbang;-;75;10;9,99999e-07;9,99999e-07;9,99999e-07;0,005;9,99999e-07;0;PASS
+Integrated_BTMS_Theoretical;State of Charge;SOC;%;260;17;2,33687e-05;2,80427e-05;5,14419e-05;0,005;77,1409;77,1409;PASS
+Integrated_BTMS_Theoretical;Discharged, Remaining Capacity;Sisa;Ah;346;31;2,31558e-05;2,76666e-05;5,06572e-05;0,001;16,971;16,971;PASS
+Integrated_BTMS_Theoretical;INA226 Bus Voltage;V beban;V;495;20;2,49671e-05;2,89664e-05;9,18282e-05;0,005;19,5792;19,5792;PASS
+Integrated_BTMS_Theoretical;INA226 Bus Voltage;Hasil ADC;V;495;20;0,000391906;0,000424747;0,000672696;0,005625;19,5788;19,5792;PASS
+Integrated_BTMS_Theoretical;CAN 0x103 Current;Frame 0x103;A;458;64;0,000850275;0,00101543;0,00169745;0,00666667;3,74421e-19;0;PASS
+Integrated_BTMS_Theoretical;MOSFET State;DSG (+2);-;75;10;0;0;0;0,005;3;3;PASS
+Integrated_BTMS_Theoretical;MOSFET State;CHG;-;75;10;2e-06;2e-06;2e-06;0,005;0,999998;1;PASS
+Integrated_BTMS_Identified_M4;OCV and Terminal Voltage;OCV pack = V pack + I.R;V;652;145;3,5698e-05;4,90558e-05;0,000218841;0,005;18,6204;18,6205;PASS
+Integrated_BTMS_Identified_M4;OCV and Terminal Voltage;V pack;V;652;145;3,54307e-05;4,92772e-05;0,000218841;0,005;18,6204;18,6205;PASS
+Integrated_BTMS_Identified_M4;OCV and Terminal Voltage;V beban;V;583;214;2,45344e-05;2,86702e-05;5,27418e-05;0,005;6,79725e-07;0;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 1;V;1240;56;1,53402e-05;1,84728e-05;3,65271e-05;0,002;3,25716;3,25713;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 2;V;1240;56;7,73935e-06;1,20966e-05;7,07079e-05;0,002;2,91042;2,91048;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 3;V;1240;56;6,5542e-06;8,22959e-06;3,26064e-05;0,002;3,13996;3,13998;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 4;V;1240;56;3,65489e-06;8,40109e-06;7,07865e-05;0,002;2,84831;2,84836;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 5;V;1240;56;2,5647e-06;2,96889e-06;1,21447e-05;0,002;3,24333;3,24333;PASS
+Integrated_BTMS_Identified_M4;Cell Voltages;Sel 6;V;1240;56;6,42287e-06;8,15302e-06;3,47625e-05;0,002;3,22119;3,22122;PASS
+Integrated_BTMS_Identified_M4;Cell Minimum and Maximum;Terendah;V;712;52;6,00612e-06;1,15375e-05;7,07865e-05;0,002;2,84831;2,84836;PASS
+Integrated_BTMS_Identified_M4;Cell Minimum and Maximum;Tertinggi;V;712;52;1,82475e-05;2,09483e-05;3,64505e-05;0,002;3,25716;3,25713;PASS
+Integrated_BTMS_Identified_M4;Cell Voltage Delta;Delta;mV;632;44;0,0214721;0,0260367;0,0994682;2;408,851;408,769;PASS
+Integrated_BTMS_Identified_M4;Discharge Current;Arus pack;A;1540;163;2,219e-05;2,72215e-05;5,46073e-05;0,005;1,08746e-06;0;PASS
+Integrated_BTMS_Identified_M4;Discharge Current;INA226;A;1540;163;0,0008651;0,00103936;0,00169964;0,00666667;3,46031e-19;0;PASS
+Integrated_BTMS_Identified_M4;Discharged, Remaining Capacity;Sebenarnya;Ah;1193;61;3,04077e-06;8,67226e-06;7,59613e-05;0,001;9,05393;9,05385;PASS
+Integrated_BTMS_Identified_M4;Discharged, Remaining Capacity;INA226;Ah;1193;61;4,21704e-06;9,30037e-06;7,59613e-05;0,003;9,05393;9,05385;PASS
+Integrated_BTMS_Identified_M4;Accumulated Energy;INA226;Wh;684;46;0,00011167;0,00019796;0,000829191;0,05;160,399;160,398;PASS
+Integrated_BTMS_Identified_M4;Shunt Voltage;V shunt;mV;1535;158;2,44187e-06;2,97628e-06;8,18946e-06;0,004;8,15572e-07;0;PASS
+Integrated_BTMS_Identified_M4;Load Power;P beban;W;2220;340;0,00025729;0,000299736;0,000659518;0,12;1,2783e-13;0;PASS
+Integrated_BTMS_Identified_M4;Load Power;P INA226;W;2379;181;0,0148775;0,0179663;0,0356075;0,15;6,4431e-18;0;PASS
+Integrated_BTMS_Identified_M4;Power Loss;Enam kanal sel;W;631;142;2,24892e-05;2,7781e-05;6,18516e-05;0,02;1,73759e-13;0;PASS
+Integrated_BTMS_Identified_M4;Power Loss;Shunt;W;631;142;2,56319e-08;3,33255e-08;1,23654e-07;0,001;8,8693e-16;0;PASS
+Integrated_BTMS_Identified_M4;BMS Protection Status;UVP (+8);-;586;47;6,82594e-06;8,26192e-05;0,001;0,005;8;8;PASS
+Integrated_BTMS_Identified_M4;BMS Protection Status;OVP (+6);-;586;47;0;0;0;0,005;6;6;PASS
+Integrated_BTMS_Identified_M4;BMS Protection Status;OCP discharge (+4);-;586;47;0;0;0;0,005;4;4;PASS
+Integrated_BTMS_Identified_M4;BMS Protection Status;OCP charge (+2);-;586;47;0;0;0;0,005;2;2;PASS
+Integrated_BTMS_Identified_M4;BMS Protection Status;Tidak seimbang;-;586;47;0,000999;0,000999;0,000999;0,005;0,999001;1;PASS
+Integrated_BTMS_Identified_M4;Power Loss;Jalur (FU1);W;631;142;2,30123e-06;2,8135e-06;5,69475e-06;0,01;1,71639e-14;0;PASS
+Integrated_BTMS_Identified_M4;Discharged, Remaining Capacity;Sisa sampai akhir tabel M4;Ah;1193;61;3,28602e-06;8,73666e-06;7,63613e-05;0,001;0,0260696;0,026146;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 1;V;531;56;3,0518e-05;3,05833e-05;3,7236e-05;0,002;3,25716;3,25713;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 2;V;531;56;4,93503e-05;5,36569e-05;7,07079e-05;0,002;2,91042;2,91048;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 3;V;531;56;2,12699e-05;2,2066e-05;3,26064e-05;0,002;3,13996;3,13998;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 4;V;531;56;4,71437e-05;5,35732e-05;8,07865e-05;0,002;2,8483;2,84836;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 5;V;531;56;1,0577e-05;1,16078e-05;1,35856e-05;0,002;3,24332;3,24333;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Cell Voltages;Sel 6;V;531;56;2,21258e-05;2,28351e-05;2,72857e-05;0,002;3,22119;3,22122;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Pack Current;Arus oleh JK;A;4110;262;2,58786e-06;7,54942e-06;5,50544e-05;0,01;1,0874e-06;0;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Pack Current;INA226;A;4110;262;6,16246e-05;0,000274102;0,0016954;0,00666667;3,46222e-19;0;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Bus Voltage;V pack;V;1290;148;0,000156279;0,000175392;0,000218841;0,005;18,6203;18,6205;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Bus Voltage;INA226;V;590;848;0,000233925;0,000343163;0,000672892;0,005625;2,11419e-19;0;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Timer, UVP, DSG;UVP (+2);-;4673;212;2,16135e-05;0,000147015;0,001;0,005;2;2;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Timer, UVP, DSG;DSG (+4);-;4673;212;2,16135e-05;0,000147015;0,001;0,005;5;5;PASS
+Integrated_BTMS_Identified_M4;UVP Detail: Timer, UVP, DSG;T UVP;V;4673;212;0,000453878;0,00206569;0,0121441;0,03;0;0;PASS

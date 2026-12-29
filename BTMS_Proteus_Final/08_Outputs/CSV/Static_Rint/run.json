@@ -1,0 +1,183 @@
+{
+ "project": "Static_Rint.pdsprj",
+ "steps": {
+  "open": 5.6,
+  "nets": 13,
+  "saved": 15772,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 53.2
+ },
+ "sim": {
+  "Pack Open Circuit Voltage": {
+   "sec": 0.26,
+   "n": 7,
+   "t": 10.0,
+   "last": {
+    "OCV": 20.1
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Terminal Voltage": {
+   "sec": 0.81,
+   "n": 7,
+   "t": 10.0,
+   "last": {
+    "0.4C 8.8 A": 19.8888,
+    "0.6C 13.2 A": 19.7832,
+    "0.8C 17.6 A": 19.6776
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.71,
+   "n": 7,
+   "t": 10.0,
+   "last": {
+    "0.4C 8.8 A": 8.8,
+    "0.6C 13.2 A": 13.2,
+    "0.8C 17.6 A": 17.6
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 1.0,
+   "n": 7,
+   "t": 10.0,
+   "last": {
+    "0.4C 8.8 A": 0.0066,
+    "0.6C 13.2 A": 0.0099,
+    "0.8C 17.6 A": 0.0132,
+    "0.4C sisi positif": 0.0066
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal Power Loss": {
+   "sec": 0.6,
+   "n": 7,
+   "t": 10.0,
+   "last": {
+    "0.4C 8.8 A": 1.85856,
+    "0.6C 13.2 A": 4.18176,
+    "0.8C 17.6 A": 7.43424
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Pack Open Circuit Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Static_Rint.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [B097C9FE]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5712.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Static_Rint.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [CC3282A2]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [B097C9FE]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [00F0A4C0]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5714.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Static_Rint.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [CC3282A2]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5716.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [B097C9FE]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5716.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [00F0A4C0]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5716.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Static_Rint.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [E919DC05]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5717.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [B097C9FE]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [CC3282A2]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [00F0A4C0]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5718.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Internal Power Loss": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'Static_Rint.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [CC3282A2]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5720.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [B097C9FE]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5720.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulating partition [00F0A4C0]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA5720.SDF' for design 'Static_Rint.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 13,
+  "parts": 16
+ },
+ "erc": true,
+ "graphs": [
+  "Pack Open Circuit Voltage",
+  "Pack Terminal Voltage",
+  "Discharge Current",
+  "Shunt Voltage",
+  "Internal Power Loss"
+ ],
+ "reopen": {
+  "sec": 5.7,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}

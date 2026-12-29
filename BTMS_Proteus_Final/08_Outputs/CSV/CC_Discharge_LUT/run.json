@@ -1,0 +1,342 @@
+{
+ "project": "CC_Discharge_LUT.pdsprj",
+ "steps": {
+  "open": 7.0,
+  "nets": 22,
+  "saved": 54588,
+  "exit1": 0,
+  "exit2": 0,
+  "total_s": 88.7
+ },
+ "sim": {
+  "Pack Open Circuit Voltage": {
+   "sec": 0.77,
+   "n": 235,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 19.98,
+    "0.6C 13.2 A": 19.86,
+    "0.8C 17.6 A": 19.78
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Pack Terminal Voltage": {
+   "sec": 0.66,
+   "n": 232,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 19.98,
+    "0.6C 13.2 A": 19.86,
+    "0.8C 17.6 A": 19.78
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharge Current": {
+   "sec": 0.88,
+   "n": 278,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": -1.07608e-09,
+    "0.6C 13.2 A": -1.07438e-09,
+    "0.8C 17.6 A": -1.07024e-09
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "State of Charge": {
+   "sec": 0.81,
+   "n": 275,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 83.3333,
+    "0.6C 13.2 A": 75.0,
+    "0.8C 17.6 A": 66.6667
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Shunt Voltage": {
+   "sec": 0.77,
+   "n": 232,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 1.06581e-14,
+    "0.6C 13.2 A": 1.42109e-14,
+    "0.8C 17.6 A": 1.42109e-14
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Discharged Capacity": {
+   "sec": 0.75,
+   "n": 275,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 3.66666,
+    "0.6C 13.2 A": 5.5,
+    "0.8C 17.6 A": 7.33333
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Remaining Capacity": {
+   "sec": 0.8,
+   "n": 275,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 18.3333,
+    "0.6C 13.2 A": 16.5,
+    "0.8C 17.6 A": 14.6667
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Load Power": {
+   "sec": 0.84,
+   "n": 385,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": -2.15e-08,
+    "0.6C 13.2 A": -2.13372e-08,
+    "0.8C 17.6 A": -2.11693e-08
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Internal Power Loss": {
+   "sec": 0.82,
+   "n": 482,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 2.72694e-20,
+    "0.6C 13.2 A": 2.7192e-20,
+    "0.8C 17.6 A": 2.69807e-20
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  },
+  "Accumulated Energy": {
+   "sec": 0.77,
+   "n": 827,
+   "t": 1600.0,
+   "last": {
+    "0.4C 8.8 A": 73.8033,
+    "0.6C 13.2 A": 109.314,
+    "0.8C 17.6 A": 144.242
+   },
+   "log": "COMPLETE",
+   "reached_end": true,
+   "warn": []
+  }
+ },
+ "logs": {
+  "Pack Open Circuit Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9363.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9364.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9364.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Pack Terminal Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9366.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharge Current": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9368.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9368.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9368.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "State of Charge": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9370.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9370.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9371.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Shunt Voltage": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9372.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9373.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9373.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Discharged Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9375.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9375.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9375.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Remaining Capacity": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9377.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9377.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9377.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Load Power": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9379.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9380.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9380.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Internal Power Loss": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9381.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9382.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9382.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ],
+  "Accumulated Energy": [
+   "ISIS Release 8.10.03 (Build 29560) (C) Labcenter Electronics 1990- 2020.",
+   "Compiling design 'CC_Discharge_LUT.pdsprj'.",
+   "Netlist compilation completed OK.",
+   "Netlist linking completed OK.",
+   "Partition analysis completed OK.",
+   "Simulating partition [C76060F9]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9384.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [96377426]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9384.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulating partition [10A3EFF8]",
+   "PROSPICE 8.08.00 (Build 29194) (C) Labcenter Electronics 1993-2020.",
+   "Loaded netlist 'LISA9384.SDF' for design 'CC_Discharge_LUT.pdsprj'",
+   "Simulation COMPLETE."
+  ]
+ },
+ "notes": [],
+ "netlist": {
+  "nets": 22,
+  "parts": 27
+ },
+ "erc": true,
+ "graphs": [
+  "Pack Open Circuit Voltage",
+  "Pack Terminal Voltage",
+  "Discharge Current",
+  "State of Charge",
+  "Shunt Voltage",
+  "Discharged Capacity",
+  "Remaining Capacity",
+  "Load Power",
+  "Internal Power Loss",
+  "Accumulated Energy"
+ ],
+ "reopen": {
+  "sec": 5.7,
+  "same_nets": true,
+  "same_parts": true,
+  "graphs": true,
+  "stored_data_equal": true
+ },
+ "netcheck": [],
+ "native_pass": true
+}
