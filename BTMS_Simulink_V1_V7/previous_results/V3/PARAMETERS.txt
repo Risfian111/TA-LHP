@@ -1,0 +1,7 @@
+ILLUSTRATIVE OCV - NOT VALIDATED
+OCV source: demo
+Qeff_Ah=22
+SOC_initial=1
+Rpack_ohm=0.024
+Rint model excludes polarization, hysteresis, thermal effects, individual cell and JK BMS dynamics.
+SOC domain stop is not a BMS cutoff. Nominal C-rate uses 22 Ah.

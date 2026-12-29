@@ -1,0 +1,6 @@
+# Local MATLAB/Simulink generated results and caches
+/runs/
+slprj/
+*.slxc
+*.asv
+*.autosave
