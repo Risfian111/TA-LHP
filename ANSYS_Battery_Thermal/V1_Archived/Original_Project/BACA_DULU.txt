@@ -1,0 +1,62 @@
+﻿PAKET ANSYS S01_A
+=================
+
+Isi: simulasi termal S01_A (6 sel LiFePO4, arus terukur 25 Desember 2026) untuk ANSYS
+Workbench. Geometri, material, beban, kontak, mesh, solve, rekap, dan pemeriksaan hasil
+berjalan otomatis.
+
+SYARAT
+- ANSYS berlisensi resmi: komputer lab atau ANSYS Student. Cara A perlu 2024 R1 atau lebih baru.
+- RAM 8 GB atau lebih, ruang kosong minimal 5 GB di luar instalasi ANSYS.
+- Mesh 97.186 node dan 118.208 elemen, di bawah batas struktural ANSYS Student (128.000).
+- Python tidak wajib.
+
+CARA A: WORKBENCH (menghasilkan proyek .wbpj)
+1. Ekstrak zip ini ke folder dengan path pendek, misalnya D:\ANSYS_S01_A.
+   Jangan dijalankan dari dalam zip.
+2. Klik dua kali JALANKAN_ANSYS_S01_A.bat, ketik YA, lalu pilih 1 (uji cepat, 5-10 menit).
+   Mesh 14 mm dan langkah 40 s. Gunanya hanya memastikan skrip jalan di komputer itu.
+3. Kalau muncul LULUS, jalankan lagi dan pilih 2 (run penuh, 25-60 menit).
+   Mesh 6 mm dan langkah 5 s. Angka inilah yang dipakai di laporan.
+4. Kalau run penuh LULUS, buka 06_ANSYS_Workbench\S01_A_<tanggal_jam>.wbpj. Klik dua kali
+   Results, lalu ambil gambar Temperatur_sel dan Fluks_panas_total_sel.
+   Kontur otomatis menampilkan waktu terakhir (1.242,8 s), jadi maksimumnya terbaca sekitar
+   21,42 C. Untuk waktu terpanas, isi Display Time 1185 s, lalu Evaluate All Results. Nilainya
+   menjadi sekitar 21,43 C.
+5. Salin SELURUH folder ini kembali ke laptop.
+
+CARA B: FILE ANSYS LANGSUNG (S01_A_ANSYS.dat)
+File ini berisi model lengkap: mesh 6 mm, material, 20 kontak, beban, dan perintah solve.
+Pakai bila cara A gagal, atau bila ANSYS di lab lebih lama dari 2024 R1 (versi lain belum
+dicoba).
+- Otomatis: klik dua kali JALANKAN_DAT_LANGSUNG.bat, ketik YA, tunggu 20-60 menit. Folder
+  hasil_dat_<tanggal_jam> berisi hasil_S01_A.txt (LULUS atau tidak), lima gambar PNG,
+  rekap.csv, dan S01_A.rth.
+- Lihat model saja: buka Mechanical APDL, menu File > Read Input from, pilih S01_A_ANSYS.dat.
+  Model termuat lalu berhenti sebelum solve. Tampilkan mesh dengan Plot > Elements.
+- Buka hasilnya di Mechanical APDL: File > Resume from S01_A.db, General Postproc > Data & File
+  Opts pilih S01_A.rth, Read Results > Last Set, lalu Plot Results > Contour Plot > Nodal Solu.
+- Lewat Workbench: seret Mechanical APDL dari Component Systems, klik kanan Analysis > Add Input
+  File, pilih S01_A_ANSYS.dat, lalu Update.
+
+LIHAT_HASIL_3D_S01_A.html berisi hasil acuan yang bisa diputar di browser tanpa ANSYS.
+Itu hitungan FEM Python pada mesh yang sama, BUKAN keluaran ANSYS.
+
+ANGKA YANG BENAR
+                                    Run penuh (batas 2%)   Uji cepat (batas 10%)
+  Kenaikan maksimum sel             0,72 K                 0,72 K
+  Kenaikan rata-rata sel, akhir     0,63 K                 0,62 K
+  Kenaikan rata-rata evaporator     0,164 K                0,17 K
+  Sel terpanas                      sel 3, 21,43 C         sel 3 atau 4
+
+Kolom run penuh berlaku untuk cara A pilihan 2 dan cara B. Maksimumnya berasal dari 40 titik
+rekap. Bila semua langkah dibaca, nilainya 0,727 K (21,44 C).
+
+BILA GAGAL ATAU TIDAK LULUS
+- Kirim folder 17_Test_Logs dan 11_Simulation_Results. Untuk cara B, kirim folder hasil_dat_*.
+- "Kontak masih memakai konduktansi otomatis": skrip berhenti sebelum solve. Isi kontak secara
+  manual sesuai 16_Documentation\PANDUAN_ANSYS.md bagian 2 langkah 6.
+
+Kedua cara baru diuji dengan ANSYS tiruan dan belum pernah dijalankan sampai selesai di ANSYS.
+Perintah model pada cara B berasal dari ANSYS sendiri. Yang baru hanya nilai kontak
+udara-lantai, langkah waktu, dan bagian rekap serta gambar di akhir.
