@@ -1,0 +1,4 @@
+﻿Sesi,Terima_awal_WIB,Sampel,Durasi_uptime_s,Durasi_server_s,dt_median_s,dt_maks_s,Duplikat,Mundur,Urutan_putus,CAN_putus,I_JK_kosong,INA_abs_maks_saat_JK_kosong_A,V_sel_rusak,V_sel_rusak_flag_sah,V_INA_rusak,Alarm_tidak_tersedia,Alarm_aktif,JK_mulai_aktif_s,JK_kembali_diam_s,I_puncak_JK_discharge_A,I_akhir_JK_discharge_A,Med_abs_INA_raw_JK_A,Med_abs_INA_est_JK_A,Maks_abs_INA_est_JK_A,Ah_JK,E_JK_pack_4mOhm_per_sel_J
+S04,2026-12-19T14:45:21.935+07:00,115,114.159,114.165,1.001,1.002,0,0,0,0,0,,0,0,1,0,0,21.03,90.126,18.181,0,5.132,0.068872,5.126501,0.250801297,294.414059486
+S05,2026-12-20T20:05:40.561+07:00,3101,3104.401,3104.42,1.001,1.003,0,0,0,0,0,,0,0,0,0,0,4.006,,17.124,13.579,5.038,0.018947,4.875662,11.804594597,14009.00080231
+S06,2026-12-25T17:20:18.248+07:00,1242,1242.782,1242.46,1.001,1.003,0,0,0,0,35,0.013,38,3,38,34,0,68.097,1171.68,10.637,0,3.703,0.03129,5.095527,3.071690679,2670.481481707

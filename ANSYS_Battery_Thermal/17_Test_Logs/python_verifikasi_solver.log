@@ -1,0 +1,13 @@
+LULUS | Pelat bersumber panas, sumbu x | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Pelat bersumber panas, sumbu y | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Pelat bersumber panas, sumbu z | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Dinding berlapis + kontak | galat relatif fluks | 1.283e-12 (batas 1.0e-08) 
+LULUS | Dinding berlapis + kontak | galat suhu setelah kontak | 7.141e-11 (batas 1.0e-06) K
+LULUS | Blok ortotropik 3D transien (dx/2, dt/4) | galat ['6.06e-01', '1.59e-01', '4.03e-02', '1.01e-02'] orde [1.93 1.98 2.  ]
+LULUS | Blok ortotropik 3D transien (dx/2, dt/4) | galat maks grid terhalus, rentang 40 K | 1.011e-02 (batas 5.0e-02) K
+LULUS | Benda lumped dengan daya rekaman S05 | galat suhu maks, dt 5 s | 2.344e-03 (batas 1.0e-02) K
+LULUS | Pack: neraca energi | selisih relatif terbesar | 1.145e-09 (batas 1.0e-06) 
+LULUS | Pack: simetri terhadap z = 0 | beda suhu terbesar | 0.000e+00 (batas 1.0e-04) K
+LULUS | Pack: linearitas (panas x2) | |rasio kenaikan - 2| | 4.441e-16 (batas 1.0e-06) 
+LULUS | Pack: prinsip maksimum tanpa panas | pelanggaran rentang 15-35 C | 0.000e+00 (batas 1.0e-06) K
+LULUS | Pack: batas adiabatik | beda kenaikan rata-rata terhadap E/C | 9.229e-07 (batas 1.0e-04) K

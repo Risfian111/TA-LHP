@@ -1,0 +1,15 @@
+{
+  "A": [
+    {"id": "S01_A", "input": "Eksperimen/S01_2_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "EKSPERIMEN"},
+    {"id": "X05_A", "input": "Eksperimen/X05_3_Wirewound_Thermal_Input.csv", "T0": 15.16, "Tamb": 15.16, "jenis": "EKSPERIMEN TAMBAHAN"},
+    {"id": "T01_A", "input": "Teoritis/TEORI_S01_2_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS"},
+    {"id": "T02_A", "input": "Teoritis/TEORI_S02_4_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS"},
+    {"id": "T03_A", "input": "Teoritis/TEORI_S03_6_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS"}
+  ],
+  "B": [
+    {"id": "S01_B", "input": "Eksperimen/S01_2_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "EKSPERIMEN + PENDINGINAN PARAMETRIK"},
+    {"id": "T01_B", "input": "Teoritis/TEORI_S01_2_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS + PENDINGINAN PARAMETRIK"},
+    {"id": "T02_B", "input": "Teoritis/TEORI_S02_4_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS + PENDINGINAN PARAMETRIK"},
+    {"id": "T03_B", "input": "Teoritis/TEORI_S03_6_Wirewound_Thermal_Input.csv", "T0": 20.71, "Tamb": 20.71, "jenis": "TEORITIS + PENDINGINAN PARAMETRIK"}
+  ]
+}

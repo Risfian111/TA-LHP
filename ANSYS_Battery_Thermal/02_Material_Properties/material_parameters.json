@@ -1,0 +1,16 @@
+{
+  "materials": {
+    "LFP_Cell_Effective": {"rho": 2183.0, "cp": 1106.0, "kx": 0.52, "ky": 26.6, "kz": 26.6},
+    "Copper_Evaporator":  {"rho": 8933.0, "cp": 385.0, "k": 401.0},
+    "Air_Gap_Chamber":    {"rho": 1.1614, "cp": 1007.0, "k": 0.092},
+    "Air_Gap_Top":        {"rho": 1.1614, "cp": 1007.0, "k": 0.22},
+    "Air_Gap_Jacket":     {"rho": 1.1614, "cp": 1007.0, "k": 0.18}
+  },
+  "tcc_cell_floor_W_m2K": 250.0,
+  "tcc_bonded_W_m2K": 100000.0,
+  "h_external_W_m2K": 8.0,
+  "h_lhp_W_m2K": 500.0,
+  "T_initial_C": 20.71,
+  "T_ambient_C": 20.71,
+  "T_fluid_C": 20.71
+}

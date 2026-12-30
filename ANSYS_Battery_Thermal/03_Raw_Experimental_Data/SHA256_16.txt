@@ -1,0 +1,10 @@
+6bb0579aebd1405d, *01_Geometry/BATERAI_EVAPORATOR_CAD_ASLI.STEP
+9ebf7a994bd0303f, *03_Raw_Experimental_Data/CELL4(2).csv
+da3094996b8f477c, *03_Raw_Experimental_Data/V8_TEORI_S01.csv
+7d1c2aab87949747, *03_Raw_Experimental_Data/V8_TEORI_S02.csv
+0adc6f8bbff3624a, *03_Raw_Experimental_Data/V8_TEORI_S03.csv
+9b1779d6c56ebc02, *03_Raw_Experimental_Data/cell 2 pengujian tanpa CAN(2).csv
+3d457396ecf788e1, *03_Raw_Experimental_Data/cell 3 discharge tanpa CAN(2).csv
+476837288141c21f, *03_Raw_Experimental_Data/s04_raw_frames.jsonl.gz
+264250141931b60a, *03_Raw_Experimental_Data/s05_raw_frames.jsonl.gz
+ba8781abe28fc208, *03_Raw_Experimental_Data/s06_raw_frames.jsonl.gz

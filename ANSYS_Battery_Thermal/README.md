@@ -1,0 +1,65 @@
+# Simulasi termal transien battery pack LiFePO₄ 6S1P 22 Ah
+
+Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. Model memakai arus discharge terukur sebagai sumber panas dan geometri dari CAD.
+
+> **Status.** Semua hasil di folder ini berasal dari solver volume hingga (FVM) 3D dalam Python, **bukan ANSYS**. Skrip dan input ANSYS sudah disiapkan, tetapi belum ada hasil ANSYS yang disertakan. Menjalankannya memerlukan lisensi resmi. Model **belum tervalidasi** terhadap pengukuran suhu.
+
+## Hasil utama
+
+| Skenario | Arus | Kenaikan suhu maksimum, tanpa pendinginan aktif | Dengan pendinginan parametrik |
+|---|---|---:|---:|
+| S01, 2 resistor | **Terukur**, 25 Des 2026 | 0,73 K | 0,71 K |
+| X05, 1–3 resistor | **Terukur**, 20 Des 2026 | 2,82 K | tidak dihitung |
+| S02, 4 resistor | **Belum pernah diuji** | – | – |
+| S03, 6 resistor | **Belum pernah diuji** | – | – |
+| T01, 2 resistor | Teoretis, Simulink V8 | 2,88 K | 1,99 K |
+| T02, 4 resistor | Teoretis, Simulink V8 | 8,19 K | 6,72 K |
+| T03, 6 resistor | Teoretis, Simulink V8 | 14,13 K | 12,58 K |
+
+- Semua angka bergantung pada asumsi resistansi internal **4 mΩ/sel**. Bila resistansi dua kali lipat, kenaikan suhu juga dua kali lipat.
+- Pendinginan memakai h = 500 W/m²K yang diasumsikan. Angkanya **bukan** unjuk kerja Loop Heat Pipe.
+- Titik terpanas ada di bagian atas sel 3 pada semua skenario.
+
+## Menjalankan
+
+```
+pip install -r requirements.txt
+python START_THERMAL_SIMULATION.py            # daftar perintah
+python START_THERMAL_SIMULATION.py skenario S01_A
+python START_THERMAL_SIMULATION.py semua      # semua tahap Python, sekitar 1-2 jam
+python START_THERMAL_SIMULATION.py ansys      # perlu ANSYS berlisensi resmi, belum teruji penuh
+```
+
+Input panas dibuat MATLAB R2025b dengan `04_MATLAB_Processing/GENERATE_THERMAL_INPUT.m`.
+
+## Isi folder
+
+| Folder | Isi |
+|---|---|
+| `01_Geometry` | STEP asli, dimensi, skrip geometri dan audit CAD |
+| `02_Material_Properties` | Register material beserta sumber dan status |
+| `03_Raw_Experimental_Data` | Rekaman discharge mentah |
+| `04_MATLAB_Processing`, `05_Thermal_Inputs` | Pengolah data dan CSV panas terhadap waktu |
+| `06_ANSYS_Workbench`, `07_ANSYS_Mechanical` | Skrip Workbench dan Mechanical, input MAPDL |
+| `08_ANSYS_Fluent_Optional` | Alasan Fluent belum dijalankan |
+| `09_Mesh_Independence`, `10_Time_Step_Independence` | Studi grid dan langkah waktu |
+| `11_Simulation_Results` | Riwayat suhu, fluks, energi, dan kontur |
+| `12_Sensitivity_Analysis`, `13_Validation` | Sensitivitas, verifikasi, perbandingan NTC |
+| `14_Figures`, `15_Animations` | Grafik G01–G21 dan animasi MP4 |
+| `16_Documentation` | Panduan, audit, bahan Bab 2–4 |
+| `17_Test_Logs`, `18_Python_Solver` | Log uji dan kode solver |
+
+## Dokumen
+
+- [Bahan Bab 2, 3, dan 4](16_Documentation/BAHAN_BAB_2_3_4.md)
+- [Panduan penggunaan](16_Documentation/PANDUAN_PENGGUNAAN.md) dan [panduan ANSYS](16_Documentation/PANDUAN_ANSYS.md)
+- [Tabel audit data dan geometri](16_Documentation/TABEL_AUDIT.md)
+- [Verifikasi numerik](13_Validation/LAPORAN_VERIFIKASI_NUMERIK.md) dan [sensitivitas](12_Sensitivity_Analysis/LAPORAN_SENSITIVITAS.md)
+
+## Data yang masih diperlukan
+
+1. Resistansi internal tiap sel, diukur dengan metode DC.
+2. Suhu ruang dan suhu dinding evaporator selama uji.
+3. Kalibrasi NTC dan catatan titik tempelnya.
+4. Uji 4 dan 6 resistor, setelah rating resistor, kabel, dan setelan JK BMS diperiksa.
+5. Dimensi dan massa sel terpasang. CAD dan spesifikasi LF22K di naskah laporan berbeda.

@@ -1,0 +1,20 @@
+
+Failed to load OpenH264 library: openh264-2.7.0-win64.dll
+	Please check environment and/or download library: https://github.com/cisco/openh264/releases
+
+[libopenh264 @ 0000018e11917400] Unable to create encoder
+[ERROR:0@0.007] global cap_ffmpeg_impl.hpp:3736 open Could not open codec libopenh264, error: Unspecified error (-1313558101)
+[ERROR:0@0.007] global cap_ffmpeg_impl.hpp:3753 open VIDEOIO/FFMPEG: Failed to initialize VideoWriter
+animasi T02_A 134 bingkai 4524 KB
+[libopenh264 @ 0000018e119fd2c0] Unable to create encoder
+[ERROR:0@73.336] global cap_ffmpeg_impl.hpp:3736 open Could not open codec libopenh264, error: Unspecified error (-1313558101)
+[ERROR:0@73.340] global cap_ffmpeg_impl.hpp:3753 open VIDEOIO/FFMPEG: Failed to initialize VideoWriter
+animasi T03_A 133 bingkai 4490 KB
+[libopenh264 @ 0000018e119fc7c0] Unable to create encoder
+[ERROR:0@138.707] global cap_ffmpeg_impl.hpp:3736 open Could not open codec libopenh264, error: Unspecified error (-1313558101)
+[ERROR:0@138.707] global cap_ffmpeg_impl.hpp:3753 open VIDEOIO/FFMPEG: Failed to initialize VideoWriter
+animasi S01_B 134 bingkai 4524 KB
+[libopenh264 @ 0000018e119fd680] Unable to create encoder
+[ERROR:0@220.998] global cap_ffmpeg_impl.hpp:3736 open Could not open codec libopenh264, error: Unspecified error (-1313558101)
+[ERROR:0@220.998] global cap_ffmpeg_impl.hpp:3753 open VIDEOIO/FFMPEG: Failed to initialize VideoWriter
+animasi T01_B 133 bingkai 4490 KB

@@ -1,0 +1,11 @@
+G15_studi_langkah_waktu
+S01_A OK   2670.4815 J    9 PNG   134 bingkai
+X05_A OK   14009.0008 J    9 PNG   133 bingkai
+T01_A OK   21910.4668 J    9 PNG   133 bingkai
+T02_A OK   43078.2828 J    9 PNG   134 bingkai
+T03_A OK   63535.3549 J    9 PNG   133 bingkai
+S01_B OK   2670.4815 J    9 PNG   134 bingkai
+T01_B OK   21910.4668 J    9 PNG   133 bingkai
+T02_B OK   43078.2828 J    9 PNG   134 bingkai
+T03_B OK   63535.3549 J    9 PNG   133 bingkai
+Lulus pemeriksaan FVM, G01-G20, mesh dan langkah waktu.

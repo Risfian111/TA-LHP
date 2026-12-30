@@ -1,0 +1,4 @@
+﻿Skenario,Resistor,Arus_awal_A,dt_median_s,UVP_ringkasan_s,Akhir_flag_nol_s,Selisih_s
+T01,2,12.3600537393641,5.0,6702.0,6705.0,3.0
+T02,4,24.360105913504,5.0,3387.0,3390.0,3.0
+T03,6,36.0156589821662,5.0,2282.0,2285.0,3.0

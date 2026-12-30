@@ -1,0 +1,37 @@
+Skenario,Parameter,Nilai,Satuan,Dasar_rentang,Tmaks_C,Perubahan_Tmaks_K,Kenaikan_maks_K,Kenaikan_rata_pack_akhir_K,dT_antarsel_maks_K,dT_dalam_sel_maks_K,Kenaikan_evaporator_akhir_K,Fluks_maks_sel_Wm2,Fluks_rata_dasar_sel_maks_Wm2,Perubahan_kenaikan_maks_persen
+T03_A,Baku,0,-,Nilai pada register,34.87942,0,14.16942,12.87788,0.788732,3.21829,4.195067,1286.775,1253.438,0
+T03_A,Resistansi internal,0.43,mOhm/sel,"Pembanding impedansi AC, bukan resistansi DC",22.23321,-12.6462,1.523212,1.384372,0.08478869,0.3459662,0.4509697,138.3283,134.7445,-89.25
+T03_A,Resistansi internal,2,mOhm/sel,Variasi numerik,27.79471,-7.084708,7.084708,6.438938,0.394366,1.609145,2.097533,643.3875,626.7188,-50
+T03_A,Resistansi internal,8,mOhm/sel,Variasi numerik,49.04883,14.16942,28.33883,25.75575,1.577464,6.43658,8.390133,2573.55,2506.875,100
+T03_A,Resistansi internal,24,mOhm/sel,"S05, 142.61 mOhm / 6 dibulatkan, termasuk sambungan",105.7265,70.84708,85.01649,77.26726,4.732392,19.30974,25.1704,7720.65,7520.626,500
+T03_A,Konduktivitas sel arah tebal,0.26,W/mK,"0,5x dan 2x nilai baku",34.93068,0.05125998,14.22068,12.89365,0.7732428,3.390869,4.187654,1290.841,1257.937,0.361765
+T03_A,Konduktivitas sel arah tebal,1.04,W/mK,"0,5x dan 2x nilai baku",34.84872,-0.03069912,14.13872,12.86872,0.7965736,3.119635,4.199358,1289.004,1250.848,-0.2166577
+T03_A,Konduktivitas sel dalam bidang,13.3,W/mK,"0,5x dan 1,5x nilai baku",35.94973,1.07031,15.23973,13.39593,0.8119827,5.132951,3.934412,1128.688,1112.443,7.553662
+T03_A,Konduktivitas sel dalam bidang,39.9,W/mK,"0,5x dan 1,5x nilai baku",34.38559,-0.4938231,13.67559,12.65013,0.780668,2.393465,4.307081,1352.593,1311.998,-3.485134
+T03_A,Kalor jenis sel,900,J/kgK,Rentang numerik di sekitar 1106 J/kgK,36.60336,1.723944,15.89336,14.39931,0.9880394,3.57295,4.761497,1432.399,1392.095,12.16666
+T03_A,Kalor jenis sel,1300,J/kgK,Rentang numerik di sekitar 1106 J/kgK,33.53464,-1.344777,12.82464,11.68709,0.6479571,2.929788,3.76892,1171.743,1143.587,-9.490704
+T03_A,Massa sel sesuai datasheet LF22K,628,g,Datasheet 628 g; CAD setara 456 g,32.24808,-2.631331,11.53808,10.54425,0.5258985,2.64413,3.371617,1060.64,1037.233,-18.5705
+T03_A,Temperatur lingkungan,-5,K terhadap baku,Tidak diukur,33.49522,-1.384195,12.78522,11.2732,0.9495156,3.719462,1.207694,1485.477,1445.803,-9.768891
+T03_A,Temperatur lingkungan,5,K terhadap baku,Tidak diukur,36.26361,1.384195,15.55361,14.48256,0.6279483,2.717118,7.18244,1088.387,1061.356,9.768891
+T03_A,Temperatur lingkungan,10,K terhadap baku,Tidak diukur,37.6478,2.768389,16.9378,16.08724,0.4671647,2.215945,10.16981,890.3312,869.5893,19.53778
+T03_A,Temperatur awal model,-5,K terhadap baku,"Variasi numerik seluruh domain, tanpa nilai ketidakpastian terukur",31.26361,-3.615805,15.55361,14.48256,0.6279483,2.717118,7.18244,1088.387,1061.356,9.768891
+T03_A,Temperatur awal model,5,K terhadap baku,"Variasi numerik seluruh domain, tanpa nilai ketidakpastian terukur",38.49522,3.615805,12.78522,11.2732,0.9495156,3.719462,1.207694,1485.477,1445.803,-9.768891
+T03_A,Konduktansi kontak sel-lantai,50,W/m2K,Kontak kering s.d. pasta termal,36.89078,2.011363,16.18078,15.42256,0.9162011,1.726954,2.9486,642.0913,534.7009,14.1951
+T03_A,Konduktansi kontak sel-lantai,100,W/m2K,Kontak kering s.d. pasta termal,36.09297,1.213558,15.38297,14.41642,0.848508,2.331938,3.453585,889.2931,837.6846,8.56463
+T03_A,Konduktansi kontak sel-lantai,500,W/m2K,Kontak kering s.d. pasta termal,34.09688,-0.7825374,13.38688,11.89536,0.7805927,3.750475,4.644522,1534.715,1488.351,-5.522722
+T03_A,Konduktansi kontak sel-lantai,2000,W/m2K,Kontak kering s.d. pasta termal,33.23687,-1.642542,12.52687,10.82594,0.7957103,4.313931,5.107062,1865.932,1719.322,-11.59216
+T03_A,Koefisien perpindahan panas luar,4,W/m2K,Konveksi alami + radiasi,35.06798,0.1885641,14.35798,13.13114,0.75396,3.035972,5.012285,1212.311,1180.338,1.330783
+T03_A,Koefisien perpindahan panas luar,12,W/m2K,Konveksi alami + radiasi,34.73153,-0.1478865,14.02153,12.68192,0.8152619,3.35177,3.59607,1341.353,1306.833,-1.043703
+T03_A,Koefisien perpindahan panas luar,20,W/m2K,Konveksi alami + radiasi,34.51705,-0.3623694,13.80705,12.40232,0.8524631,3.528879,2.796159,1413.478,1377.227,-2.557406
+T03_A,Batas adiabatik (bukan kondisi alat),0,W/m2K,Skenario batas,35.31363,0.4342186,14.60363,13.46628,0.7072281,2.788944,6.161443,1110.536,1080.988,3.064478
+T03_A,Konveksi pada dasar evaporator,8,W/m2K,Baku: dasar adiabatik,34.71524,-0.1641784,14.00524,12.66971,0.7819606,3.348697,3.785345,1340.025,1307.729,-1.158682
+T03_A,Konduktivitas efektif celah udara,0.5,x baku,Ketidakpastian Nu dan emisivitas,35.6541,0.7746811,14.9441,13.55608,0.6016757,3.621305,3.877888,1416.722,1399.061,5.467277
+T03_A,Konduktivitas efektif celah udara,2,x baku,Ketidakpastian Nu dan emisivitas,33.70433,-1.175086,12.99433,11.85919,0.9698914,2.656639,4.653594,1090.233,1038.867,-8.293118
+T03_A,Arus discharge,0.95,x baku,Galat arus belum diketahui,33.4979,-1.381518,12.7879,11.62228,0.7118306,2.904507,3.786048,1161.314,1131.227,-9.75
+T03_A,Arus discharge,1.05,x baku,Galat arus belum diketahui,36.33178,1.452365,15.62178,14.19786,0.869577,3.548165,4.625061,1418.669,1381.915,10.25
+T03_A,Tebal dinding evaporator,1,mm,"1,5 mm = spesifikasi; 2 mm = CAD",35.8652,0.9857891,15.1552,13.98293,0.9508156,2.8348,5.202899,1132.233,1077.566,6.957161
+T03_A,Tebal dinding evaporator,1.5,mm,"1,5 mm = spesifikasi; 2 mm = CAD",35.28072,0.4013053,14.57072,13.33026,0.8461287,3.056147,4.670538,1221.716,1180.703,2.832194
+T03_A,Tebal dinding evaporator,3,mm,"1,5 mm = spesifikasi; 2 mm = CAD",34.35756,-0.5218572,13.64756,12.28203,0.728669,3.449387,3.44598,1379.138,1354.243,-3.682983
+T03_A,Jarak antarsel,15,mm,19 mm = spesifikasi; 23 mm = CAD,35.33193,0.4525171,14.62193,13.33001,0.6876259,3.353597,3.985912,1350.461,1321.261,3.193618
+T03_A,Jarak antarsel,19,mm,19 mm = spesifikasi; 23 mm = CAD,35.09577,0.2163501,14.38577,13.10265,0.7148181,3.285998,4.091576,1318.275,1287.453,1.526881
+T03_A,Jarak antarsel,27,mm,19 mm = spesifikasi; 23 mm = CAD,34.66663,-0.2127818,13.95663,12.62056,0.9928438,3.156786,4.312442,1253.012,1210.554,-1.501698

@@ -1,0 +1,20 @@
+Komponen,Parameter,Nilai,Satuan,Sumber,Asumsi,Status
+Sel LiFePO4 (efektif),Massa jenis,2183,kg/m3,"Lin dkk. (2022), sel pouch LFP 20 Ah: 489 g / 224 mL","Sel prismatik dianggap setara. Massa sel aktual belum ditimbang",Literatur; bukan sel yang diuji
+Sel LiFePO4 (efektif),Kalor jenis,1106,J/kgK,"Lin dkk. (2022): 541 J/K / 489 g. Lidbeck & Syed (2017): 1100 J/kgK untuk sel pouch dan prismatik (kimia sel belum diperiksa)","Pada SOC 100%; turun sekitar 6% pada SOC 50%",Literatur; bukan sel yang diuji
+Sel LiFePO4 (efektif),Konduktivitas arah tebal (x),0.52,W/mK,"Lin dkk. (2022)","Selubung aluminium sel prismatik tidak dimodelkan terpisah",Literatur; bukan sel yang diuji
+Sel LiFePO4 (efektif),Konduktivitas dalam bidang (y z),26.6,W/mK,"Lin dkk. (2022)","Sama untuk y dan z",Literatur; bukan sel yang diuji
+Sel LiFePO4,Resistansi internal,4,mOhm/sel,"Brief pengguna dan BTMS/config/system.json (status: assumption)","Seragam dan tetap terhadap suhu dan SOC",ASUMSI; belum diukur
+Evaporator (tembaga),Massa jenis,8933,kg/m3,"Incropera dkk., tabel sifat tembaga murni 300 K","Jenis paduan tidak tercatat",Literatur
+Evaporator (tembaga),Kalor jenis,385,J/kgK,"Incropera dkk.",-,Literatur
+Evaporator (tembaga),Konduktivitas,401,W/mK,"Incropera dkk.",-,Literatur
+Udara ruang baterai,Konduktivitas efektif,0.092,W/mK,"Konduksi udara (Nu = 1) ditambah radiasi yang dilinearkan","Emisivitas sel 0.9 dan tembaga 0.6",ASUMSI terhitung
+Udara di atas sel,Konduktivitas efektif,0.22,W/mK,"Nu sekitar 2.5 ditambah radiasi",Idem,ASUMSI terhitung
+Udara jaket evaporator,Konduktivitas efektif,0.18,W/mK,"Nu sekitar 2.26 ditambah radiasi","Jaket kosong tanpa fluida kerja (Kelompok A)",ASUMSI terhitung
+Udara,Massa jenis,1.1614,kg/m3,"Incropera dkk., udara 300 K",-,Literatur
+Udara,Kalor jenis,1007,J/kgK,"Incropera dkk., udara 300 K",-,Literatur
+Kontak sel-lantai,Konduktansi kontak,250,W/m2K,"Perkiraan film isolasi PET dan lapisan udara tipis","Tekanan kontak dan pelapis sel tidak diketahui",ASUMSI
+Sambungan pelat evaporator,Konduktansi kontak,100000,W/m2K,"Dianggap menyatu (las)",-,ASUMSI
+Permukaan luar,Koefisien gabungan h,8,W/m2K,"Konveksi alami sekitar 3 dan radiasi sekitar 5","Dasar evaporator dianggap adiabatik",ASUMSI
+Dinding jaket (Kelompok B),Koefisien h pendingin,500,W/m2K,"Nilai studi parametrik; divariasikan 10-5000","Bukan data LHP",PARAMETRIK
+Busbar dan terminal,-,-,-,"Tidak ada geometri maupun material busbar di CAD","Tidak dimodelkan; panas sambungan tidak dihitung",DATA TIDAK TERSEDIA
+Thermal interface material,-,-,-,"Tidak ditemukan catatan pemakaian","Tidak dimodelkan",DATA TIDAK TERSEDIA

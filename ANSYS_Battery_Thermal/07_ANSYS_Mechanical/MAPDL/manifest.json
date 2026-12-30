@@ -1,0 +1,127 @@
+{
+  "status": "Input MAPDL. Perhitungan solver belum dikonfirmasi.",
+  "mesh": {
+    "A": {
+      "ukuran_mm": 12,
+      "node": 29160,
+      "SOLID278": 24024,
+      "LINK34": 2526,
+      "volume_sel_m3": [
+        0.0002087799999999999,
+        0.00020877999999999996,
+        0.00020878,
+        0.00020878,
+        0.00020877999999999996,
+        0.0002087799999999999
+      ],
+      "luas_konveksi_m2": {
+        "luar": 0.2908839999999994
+      },
+      "luas_kontak_sel_m2": 0.00858,
+      "sha256": "1a50e33d29c1ed9be7c8436f8f5a6eb5121e99d47950d3de46e35121fbf5101b"
+    },
+    "B": {
+      "ukuran_mm": 12,
+      "node": 24732,
+      "SOLID278": 17904,
+      "LINK34": 2034,
+      "volume_sel_m3": [
+        0.0002087799999999999,
+        0.00020877999999999996,
+        0.00020878,
+        0.00020878,
+        0.00020877999999999996,
+        0.0002087799999999999
+      ],
+      "luas_konveksi_m2": {
+        "luar": 0.2908839999999994,
+        "pendingin": 0.40895199999999
+      },
+      "luas_kontak_sel_m2": 0.00858,
+      "sha256": "2bb68ea116c9d8f1875fff0ad26b41d11f612bd8d5ffdcc59205fac0c0bc5edc"
+    }
+  },
+  "skenario": {
+    "S01_A": {
+      "jenis": "EKSPERIMEN",
+      "profil": "Eksperimen/S01_2_Wirewound_Thermal_Input.csv",
+      "sampel": 1242,
+      "durasi_s": 1242.782,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 2670.481481706888,
+      "sha256": "ef5230ada51257ba48946fdb20902e59af83e6f5f067577a6c1e7a63b68f38ce"
+    },
+    "X05_A": {
+      "jenis": "EKSPERIMEN TAMBAHAN",
+      "profil": "Eksperimen/X05_3_Wirewound_Thermal_Input.csv",
+      "sampel": 3101,
+      "durasi_s": 3104.401,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 14009.000802310286,
+      "sha256": "82e4c02e78fc629fceb1daed7d2e9cc590703a1e7735cbdbe3fce72070c207e9"
+    },
+    "T01_A": {
+      "jenis": "TEORITIS",
+      "profil": "Teoritis/TEORI_S01_2_Wirewound_Thermal_Input.csv",
+      "sampel": 1342,
+      "durasi_s": 6705.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 21910.466791177103,
+      "sha256": "346e628758baf1ce424d5a397710b4f89b272700a710cacff788f2326aacc9a7"
+    },
+    "T02_A": {
+      "jenis": "TEORITIS",
+      "profil": "Teoritis/TEORI_S02_4_Wirewound_Thermal_Input.csv",
+      "sampel": 679,
+      "durasi_s": 3390.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 43078.282780281406,
+      "sha256": "ef91c64c05f043c1b4f1dd6e6a6b971e164d2572799eb999b373da30aa7d4817"
+    },
+    "T03_A": {
+      "jenis": "TEORITIS",
+      "profil": "Teoritis/TEORI_S03_6_Wirewound_Thermal_Input.csv",
+      "sampel": 458,
+      "durasi_s": 2285.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 63535.354904477135,
+      "sha256": "8354ba60dee68baca883542d89ac6bfbfc394eca227ff21490399e27adac139d"
+    },
+    "S01_B": {
+      "jenis": "EKSPERIMEN + PENDINGINAN PARAMETRIK",
+      "profil": "Eksperimen/S01_2_Wirewound_Thermal_Input.csv",
+      "sampel": 1242,
+      "durasi_s": 1242.782,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 2670.481481706888,
+      "sha256": "cb7a6357d572ebe229452c7321c05254cdc41031889315cb199b1e14a375e181"
+    },
+    "T01_B": {
+      "jenis": "TEORITIS + PENDINGINAN PARAMETRIK",
+      "profil": "Teoritis/TEORI_S01_2_Wirewound_Thermal_Input.csv",
+      "sampel": 1342,
+      "durasi_s": 6705.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 21910.466791177103,
+      "sha256": "78db3c255b934a50135e9f15b73f6e887ebf2417ebcee42de091fb68848a200e"
+    },
+    "T02_B": {
+      "jenis": "TEORITIS + PENDINGINAN PARAMETRIK",
+      "profil": "Teoritis/TEORI_S02_4_Wirewound_Thermal_Input.csv",
+      "sampel": 679,
+      "durasi_s": 3390.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 43078.282780281406,
+      "sha256": "52444e0f550880725001d24680593d584aa580c3c3a36a5ca955ccc5bb5451cb"
+    },
+    "T03_B": {
+      "jenis": "TEORITIS + PENDINGINAN PARAMETRIK",
+      "profil": "Teoritis/TEORI_S03_6_Wirewound_Thermal_Input.csv",
+      "sampel": 458,
+      "durasi_s": 2285.0,
+      "dt_max_s": 1.0,
+      "panas_trapesium_J": 63535.354904477135,
+      "sha256": "e0ace806c986b1217ab93cb408b1e762739ec8caa9f4e797519348205a6e04be"
+    }
+  }
+}

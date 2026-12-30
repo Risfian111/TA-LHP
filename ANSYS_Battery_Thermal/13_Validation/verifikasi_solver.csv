@@ -1,0 +1,14 @@
+Uji,Besaran,Nilai,Batas,Satuan,Status
+"Pelat bersumber panas, sumbu x",orde konvergensi teramati,2.00,>= 1.95,,LULUS
+"Pelat bersumber panas, sumbu y",orde konvergensi teramati,2.00,>= 1.95,,LULUS
+"Pelat bersumber panas, sumbu z",orde konvergensi teramati,2.00,>= 1.95,,LULUS
+Dinding berlapis + kontak,galat relatif fluks,9.983e-13,1.000e-08,,LULUS
+Dinding berlapis + kontak,galat suhu setelah kontak,5.521e-11,1.000e-06,K,LULUS
+"Blok ortotropik 3D transien (dx/2, dt/4)",orde konvergensi teramati,2.00,>= 1.80,,LULUS
+"Blok ortotropik 3D transien (dx/2, dt/4)","galat maks grid terhalus, rentang 40 K",1.011e-02,5.000e-02,K,LULUS
+Benda lumped dengan daya rekaman S05,"galat suhu maks, dt 5 s",2.344e-03,1.000e-02,K,LULUS
+Pack: neraca energi,selisih relatif terbesar,1.145e-09,1.000e-06,,LULUS
+Pack: simetri terhadap z = 0,beda suhu terbesar,0.000e+00,1.000e-04,K,LULUS
+Pack: linearitas (panas x2),|rasio kenaikan - 2|,4.441e-16,1.000e-06,,LULUS
+Pack: prinsip maksimum tanpa panas,pelanggaran rentang 15-35 C,0.000e+00,1.000e-06,K,LULUS
+Pack: batas adiabatik,beda kenaikan rata-rata terhadap E/C,9.229e-07,1.000e-04,K,LULUS
