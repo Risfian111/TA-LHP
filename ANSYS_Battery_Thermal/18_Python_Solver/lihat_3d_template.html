@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suhu S01-A, FEM Python</title>
+<style>
+:root{--ink:#191919;--ink2:#666;--line:#e1e1e1;--bg:#fff;--view:#e6e9ec;--b1:#257de0;--b2:#f47230;--b3:#00b894}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) 330px;grid-template-rows:auto minmax(0,1fr);height:100vh}
+header{grid-column:1/-1;padding:12px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+h1{font-size:17px;margin:0}header p{margin:0;color:var(--ink2)}header b{color:var(--ink)}
+main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.alat{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:8px 18px;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;border:1px solid #bbb;border-radius:6px;overflow:hidden}.seg button{border:0;border-left:1px solid #bbb;background:#fff;padding:6px 11px;font:inherit;cursor:pointer}.seg button:first-child{border-left:0}.seg button[aria-pressed=true]{background:#191919;color:#fff}
+button:focus-visible,input:focus-visible{outline:2px solid var(--b1);outline-offset:2px}
+label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+#wadah{position:relative;flex:1;min-height:260px;background:var(--view);overflow:hidden}canvas#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas#gl:active{cursor:grabbing}
+#skala{position:absolute;left:16px;top:16px;font-size:12px;pointer-events:none}#skala i{display:block;width:14px;height:190px;border:1px solid #999;float:left;margin-right:8px}#skala div{height:190px;display:flex;flex-direction:column;justify-content:space-between;font-variant-numeric:tabular-nums}
+#tip{position:absolute;display:none;background:#fff;border:1px solid #bbb;border-radius:5px;padding:5px 8px;font-size:12.5px;pointer-events:none;white-space:nowrap}
+#hot{position:absolute;pointer-events:none;width:14px;height:14px;margin:-7px 0 0 -7px;border:2px solid #191919;border-radius:50%;box-shadow:0 0 0 2px #fff}#hot span{position:absolute;left:18px;top:-5px;background:#fff;border:1px solid #bbb;border-radius:4px;padding:1px 6px;font-size:12px;white-space:nowrap}
+.waktu{display:flex;gap:12px;align-items:center;padding:10px 18px;border-top:1px solid var(--line)}.waktu button{font:inherit;border:1px solid #bbb;border-radius:6px;background:#fff;padding:6px 0;width:74px;cursor:pointer}.waktu input{flex:1;min-width:60px;accent-color:#191919}.waktu output{min-width:142px;text-align:right;font-variant-numeric:tabular-nums}
+aside{border-left:1px solid var(--line);padding:14px 18px;overflow:auto}h2{font-size:14px;margin:0 0 6px}aside h2:not(:first-child){margin-top:20px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:3px 0;text-align:right;border-bottom:1px solid #eee;font-weight:normal}th:first-child,td:first-child{text-align:left}thead th{color:var(--ink2);font-size:12px}tr.p td{font-weight:bold}
+#graf{width:100%;height:auto;display:block;touch-action:none;cursor:ew-resize}#graf text{font:11px Arial;fill:var(--ink2)}#graf .n{fill:var(--ink)}.k{color:var(--ink2);font-size:12.5px;margin:6px 0 0}
+#galat{display:none;position:absolute;inset:0;padding:40px;background:#fff}
+@media(max-width:820px){body{grid-template-columns:1fr;height:auto}#wadah{height:58vh;flex:none}aside{border-left:0;border-top:1px solid var(--line)}}
+</style></head><body>
+<header><h1>Suhu sel dan evaporator, skenario S01-A</h1><p>Dihitung dengan <b>FEM Python pada mesh ANSYS</b>, <span id="ns"></span> simpul. <b>Bukan keluaran ANSYS.</b></p></header>
+<main>
+<div class="alat"><span class="seg" id="mode" role="group" aria-label="Bagian yang ditampilkan"><button data-m="0">Sel</button><button data-m="1">Sel di dalam evaporator</button><button data-m="2">Evaporator</button></span>
+<label><input type="checkbox" id="auto">Skala mengikuti waktu ini</label><label><input type="checkbox" id="mesh">Garis mesh</label><label><input type="checkbox" id="hs" checked>Titik terpanas</label><button id="reset" style="font:inherit;border:1px solid #bbb;border-radius:6px;background:#fff;padding:6px 11px;cursor:pointer">Reset sudut</button></div>
+<div id="wadah"><canvas id="gl" aria-label="Model 3D suhu. Seret untuk memutar, gulir untuk memperbesar."></canvas><div id="skala"><i></i><div></div></div><div id="hot"><span></span></div><div id="tip"></div><div id="galat">Browser ini tidak mendukung WebGL2. Buka dengan Edge, Chrome, atau Firefox terbaru.</div></div>
+<div class="waktu"><button id="main">Putar</button><input type="range" id="w" min="0" step="1" aria-label="Waktu"><output id="wt"></output></div>
+</main>
+<aside><h2>Suhu pada waktu ini (°C)</h2><table><thead><tr><th>Bagian</th><th>Rata-rata</th><th>Maksimum</th></tr></thead><tbody id="tb"></tbody></table>
+<h2>Kenaikan suhu (K)</h2><svg id="graf" viewBox="0 0 306 180" role="img" aria-label="Kenaikan suhu terhadap waktu"></svg><p class="k">Seret pada grafik untuk memilih waktu.</p>
+<h2>Angka pembanding untuk ANSYS</h2><table><tbody><tr><td>Kenaikan maksimum sel</td><td id="c1"></td></tr><tr><td>Rata-rata sel, akhir</td><td id="c2"></td></tr><tr><td>Rata-rata evaporator, akhir</td><td id="c3"></td></tr><tr><td>Sel terpanas</td><td id="c4"></td></tr></tbody></table>
+<p class="k">Hasil ANSYS dianggap cocok bila selisihnya paling banyak 2% dari angka ini. Resistansi 4 mΩ/sel, suhu ruang, dan hantaran kontak masih asumsi. Model belum tervalidasi terhadap NTC.</p></aside>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),fmt=(v,n)=>v.toFixed(n).replace('.',',').replace('-','−'),rib=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+$)/g,'.');
+const buf=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
+const pos=new Int16Array(buf(D.pos)),tri=new Uint32Array(buf(D.tri)),tepi=new Uint32Array(buf(D.tepi)),suhu=new Uint16Array(buf(D.suhu)),nT=D.t.length,nv=D.nv;
+const STOP=['#fff4e6','#fdc98a','#f47230','#b5301c','#4a0d12'];$('skala').querySelector('i').style.background='linear-gradient(to top,'+STOP.join(',')+')';$('ns').textContent=rib(D.simpul);
+const H=new URLSearchParams(location.hash.slice(1)),puncak=D.maks.map(r=>Math.max(...r)),iP=puncak.indexOf(Math.max(...puncak));
+let S={k:H.has('k')?+H.get('k'):iP,mode:+(H.get('mode')||0),yaw:.62,pitch:.38,zoom:1},main=null,gl=$('gl').getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+if(!gl)$('galat').style.display='block';
+const VS=`#version 300 es
+in vec3 p;in float T;uniform mat4 M,P;out vec3 q;out float t;void main(){vec4 a=M*vec4(p*.01,1.);q=a.xyz;t=T;gl_Position=P*a;}`,FS=`#version 300 es
+precision highp float;in vec3 q;in float t;uniform float lo,hi,al,ln;out vec4 o;
+vec3 w(float x){vec3 c[5]=vec3[5](vec3(1.,.957,.902),vec3(.992,.788,.541),vec3(.957,.447,.188),vec3(.71,.188,.11),vec3(.29,.051,.071));float f=clamp(x,0.,1.)*4.;int i=int(min(f,3.));return mix(c[i],c[i+1],f-float(i));}
+void main(){vec3 n=normalize(cross(dFdx(q),dFdy(q)));float s=.84+.16*abs(n.z);o=ln>1.5?vec4(.2,.27,.34,al):ln>.5?vec4(0.,0.,0.,al):vec4(w((t-lo)/max(hi-lo,1e-6))*s,al);}`;
+let pr,U={},bT,bE,bL;
+if(gl){pr=gl.createProgram();for(const[a,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,FS]]){const h=gl.createShader(a);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(pr,h)}
+gl.linkProgram(pr);gl.useProgram(pr);for(const n of['M','P','lo','hi','al','ln'])U[n]=gl.getUniformLocation(pr,n);
+const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,pos,gl.STATIC_DRAW);const a=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.SHORT,false,0,0);
+bT=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bT);gl.bufferData(gl.ARRAY_BUFFER,suhu,gl.STATIC_DRAW);bE=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,bE);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,tri,gl.STATIC_DRAW);bL=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,bL);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,tepi,gl.STATIC_DRAW);
+gl.enable(gl.DEPTH_TEST);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}
+const KOTAK=[0,1,2].map(m=>{let a=[1e9,1e9,1e9],b=[-1e9,-1e9,-1e9];for(const g of m?[6]:[0,1,2,3,4,5]){const[s,n]=D.grup[g];for(let i=s;i<s+n;i++)for(let j=0;j<3;j++){const v=pos[tri[i]*3+j]/100;if(v<a[j])a[j]=v;if(v>b[j])b[j]=v}}return{c:a.map((v,j)=>(v+b[j])/2),r:Math.hypot(...a.map((v,j)=>b[j]-v))/2}});
+let M,P;
+function kamera(w,h){const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sp=Math.sin(S.pitch),r=[cy,0,-sy],u=[-sy*sp,cp,-cy*sp],f=[sy*cp,sp,cy*cp],K=KOTAK[S.mode],d=a=>-(a[0]*K.c[0]+a[1]*K.c[1]+a[2]*K.c[2]);
+M=[r[0],u[0],f[0],0,r[1],u[1],f[1],0,r[2],u[2],f[2],0,d(r),d(u),d(f)-K.r*S.zoom/Math.sin(.36)/Math.min(1,w/h),1];const c=1/Math.tan(.36),n=10,z=6000;P=[c*h/w,0,0,0,0,c,0,0,0,0,(z+n)/(n-z),-1,0,0,2*z*n/(n-z),0]}
+const mv=p=>[0,1,2].map(i=>M[i]*p[0]+M[4+i]*p[1]+M[8+i]*p[2]+M[12+i]);
+const tampil=()=>S.mode===2?[6]:S.mode===1?[0,1,2,3,4,5,6]:[0,1,2,3,4,5];
+function batas(){if(!$('auto').checked)return[0,1];let lo=65535,hi=0;const o=S.k*nv;for(const g of tampil().filter(g=>S.mode!==1||g<6)){const[a,n]=D.grup[g];for(let i=a;i<a+n;i++){const v=suhu[o+tri[i]];if(v<lo)lo=v;if(v>hi)hi=v}}return hi>lo?[lo/65535,hi/65535]:[0,1]}
+function gambar(){if(!gl)return;const c=$('gl'),r=c.getBoundingClientRect(),dp=Math.min(devicePixelRatio||1,2),W=Math.round(r.width*dp),Hh=Math.round(r.height*dp);if(c.width!==W||c.height!==Hh){c.width=W;c.height=Hh}
+gl.viewport(0,0,W,Hh);gl.clearColor(.902,.914,.925,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);kamera(W,Hh);gl.uniformMatrix4fv(U.M,false,M);gl.uniformMatrix4fv(U.P,false,P);const[lo,hi]=batas();gl.uniform1f(U.lo,lo);gl.uniform1f(U.hi,hi);
+gl.bindBuffer(gl.ARRAY_BUFFER,bT);const a=gl.getAttribLocation(pr,'T');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,1,gl.UNSIGNED_SHORT,true,0,S.k*nv*2);
+const muka=(g,al,ln=0)=>{gl.uniform1f(U.ln,ln);gl.uniform1f(U.al,al);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,bE);gl.drawElements(gl.TRIANGLES,D.grup[g][1],gl.UNSIGNED_INT,D.grup[g][0]*4)},garis=(g,al=.4)=>{gl.uniform1f(U.ln,1);gl.uniform1f(U.al,al);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,bL);gl.drawElements(gl.LINES,D.grup[g][3],gl.UNSIGNED_INT,D.grup[g][2]*4)};
+const ms=$('mesh').checked;gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(2,4);for(const g of tampil())if(!(S.mode===1&&g===6)){gl.disable(gl.BLEND);muka(g,1);if(ms){gl.enable(gl.BLEND);garis(g)}}
+if(S.mode===1){gl.enable(gl.BLEND);gl.depthMask(false);muka(6,.09,2);if(ms)garis(6,.1);gl.depthMask(true)}
+const s=$('skala').querySelector('div');s.innerHTML=[1,.75,.5,.25,0].map(x=>'<span>'+fmt(D.T0+D.rentang*(lo+(hi-lo)*x),2)+' °C</span>').join('');
+const h=$('hot'),hp=D.panas[S.k],ok=$('hs').checked&&S.mode!==2&&S.k>0&&puncak[S.k]>D.T0+.001;h.style.display=ok?'block':'none';if(ok){const q=mv([hp[1],hp[2],hp[3]]);h.style.left=(P[0]*q[0]/-q[2]*.5+.5)*r.width+'px';h.style.top=(.5-P[5]*q[1]/-q[2]*.5)*r.height+'px';h.firstChild.textContent=fmt(puncak[S.k],2)+' °C, bagian dalam sel '+hp[0]}}
+function panel(){const k=S.k;$('w').value=k;$('wt').textContent=rib(D.t[k])+' s · '+fmt(D.arus[k],2)+' A';const p=D.maks[k].indexOf(puncak[k]),naik=puncak[k]>D.T0+.001;
+$('tb').innerHTML=D.rata[k].map((v,i)=>`<tr class="${naik&&i===p?'p':''}"><td>Sel ${i+1}</td><td>${fmt(v,3)}</td><td>${fmt(D.maks[k][i],3)}</td></tr>`).join('')+`<tr><td>Evaporator</td><td>${fmt(D.evap[k],3)}</td><td></td></tr>`;grafik()}
+const X=t=>30+t/1242.8*196,Y=v=>158-v/.8*146,rs=D.rata.map(r=>r.reduce((a,b)=>a+b)/6-D.T0),SR=[['Maksimum sel',puncak.map(v=>v-D.T0),'--b1'],['Rata-rata sel',rs,'--b2'],['Evaporator',D.evap.map(v=>v-D.T0),'--b3']];
+function grafik(){let h='';for(const v of[0,.2,.4,.6,.8])h+=`<line x1="30" x2="226" y1="${Y(v)}" y2="${Y(v)}" stroke="#e7e7e7"/><text x="25" y="${Y(v)+4}" text-anchor="end">${fmt(v,1)}</text>`;for(const t of[0,400,800,1200])h+=`<text x="${X(t)}" y="173" text-anchor="middle">${rib(t)}${t===1200?' s':''}</text>`;
+const x=X(D.t[S.k]);h+=`<line x1="${x}" x2="${x}" y1="12" y2="158" stroke="#666"/>`;SR.forEach(([n,v,c],i)=>{h+=`<path d="M${v.map((q,j)=>X(D.t[j]).toFixed(1)+' '+Y(q).toFixed(1)).join('L')}" fill="none" stroke="var(${c})" stroke-width="2" stroke-linejoin="round"/>`});
+SR.forEach(([n,v,c],i)=>{h+=`<circle cx="${x}" cy="${Y(v[S.k])}" r="4" fill="var(${c})" stroke="#fff" stroke-width="1.5"/>`;const e=Y(v[nT-1])+[-6,8,0][i];h+=`<text class="n" x="230" y="${e}">${n}</text><text x="230" y="${e+12}">${fmt(v[S.k],3)} K</text>`});$('graf').innerHTML=h}
+const semua=()=>{panel();gambar()},ke=k=>{S.k=Math.max(0,Math.min(nT-1,k));semua()};
+$('w').max=nT-1;$('w').oninput=e=>{henti();ke(+e.target.value)};const henti=()=>{clearInterval(main);main=null;$('main').textContent='Putar'};$('main').onclick=()=>{if(main)return henti();if(S.k===nT-1)S.k=0;$('main').textContent='Jeda';main=setInterval(()=>S.k>=nT-1?henti():ke(S.k+1),140)};
+const setM=m=>{S.mode=m;$('mode').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===m));$('tip').style.display='none';gambar()};$('mode').onclick=e=>{if(e.target.dataset.m)setM(+e.target.dataset.m)};
+for(const i of['auto','mesh','hs']){if(H.get(i))$(i).checked=H.get(i)==='1';$(i).onchange=gambar}$('reset').onclick=()=>{S.yaw=.62;S.pitch=.38;S.zoom=1;gambar()};
+const cv=$('gl');let seret=null;cv.onpointerdown=e=>{seret=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);$('tip').style.display='none'};cv.onpointerup=cv.onpointercancel=()=>seret=null;cv.onpointerleave=()=>$('tip').style.display='none';
+cv.onpointermove=e=>{if(seret){S.yaw-=(e.clientX-seret[0])*.008;S.pitch=Math.max(-1.5,Math.min(1.5,S.pitch+(e.clientY-seret[1])*.008));seret=[e.clientX,e.clientY];requestAnimationFrame(gambar)}else probe(e)};
+cv.addEventListener('wheel',e=>{e.preventDefault();S.zoom=Math.max(.3,Math.min(2.5,S.zoom*Math.exp(e.deltaY*.001)));requestAnimationFrame(gambar)},{passive:false});
+function probe(e){if(!M)return;const r=cv.getBoundingClientRect(),x=((e.clientX-r.left)/r.width*2-1)/P[0],y=(1-(e.clientY-r.top)/r.height*2)/P[5];const dot=(c,v)=>M[c*4]*v[0]+M[c*4+1]*v[1]+M[c*4+2]*v[2],tr=[M[12],M[13],M[14]],o=[0,1,2].map(c=>-dot(c,tr)*100),d=[0,1,2].map(c=>dot(c,[x,y,-1]));let best=1e30,hit=null;
+for(const g of tampil()){if(S.mode===1&&g===6)continue;const[a,n]=D.grup[g];for(let i=a;i<a+n;i+=3){const A=tri[i]*3,B=tri[i+1]*3,C=tri[i+2]*3,ax=pos[A],ay=pos[A+1],az=pos[A+2],ex=pos[B]-ax,ey=pos[B+1]-ay,ez=pos[B+2]-az,fx=pos[C]-ax,fy=pos[C+1]-ay,fz=pos[C+2]-az,px=d[1]*fz-d[2]*fy,py=d[2]*fx-d[0]*fz,pz=d[0]*fy-d[1]*fx,dt=ex*px+ey*py+ez*pz;if(Math.abs(dt)<1e-9)continue;
+const sx=o[0]-ax,sy=o[1]-ay,sz=o[2]-az,u=(sx*px+sy*py+sz*pz)/dt;if(u<0||u>1)continue;const qx=sy*ez-sz*ey,qy=sz*ex-sx*ez,qz=sx*ey-sy*ex,v=(d[0]*qx+d[1]*qy+d[2]*qz)/dt;if(v<0||u+v>1)continue;const t=(fx*qx+fy*qy+fz*qz)/dt;if(t>0&&t<best){best=t;const k=S.k*nv;hit=[g,(1-u-v)*suhu[k+tri[i]]+u*suhu[k+tri[i+1]]+v*suhu[k+tri[i+2]],[0,1,2].map(j=>(o[j]+t*d[j])/100)]}}}
+const T=$('tip');if(!hit){T.style.display='none';return}T.style.display='block';T.innerHTML=`<b>${fmt(D.T0+hit[1]/65535*D.rentang,3)} °C</b> · ${hit[0]<6?'Sel '+(hit[0]+1):'Evaporator'}<br>x ${fmt(hit[2][0],0)}, y ${fmt(hit[2][1],0)}, z ${fmt(hit[2][2],0)} mm`;const l=e.clientX-r.left,tp=e.clientY-r.top;T.style.left=(l+T.offsetWidth+24>r.width?l-T.offsetWidth-12:l+14)+'px';T.style.top=Math.min(tp+14,r.height-T.offsetHeight-6)+'px'}
+const gf=$('graf');let gs=false;const pilih=e=>{const r=gf.getBoundingClientRect(),t=((e.clientX-r.left)/r.width*306-30)/196*1242.8;let b=0;D.t.forEach((v,i)=>{if(Math.abs(v-t)<Math.abs(D.t[b]-t))b=i});henti();ke(b)};gf.onpointerdown=e=>{gs=true;gf.setPointerCapture(e.pointerId);pilih(e)};gf.onpointermove=e=>gs&&pilih(e);gf.onpointerup=gf.onpointercancel=()=>gs=false;
+$('c1').textContent=fmt(Math.max(...puncak)-D.T0,3)+' K';$('c2').textContent=fmt(rs[nT-1],3)+' K';$('c3').textContent=fmt(D.evap[nT-1]-D.T0,3)+' K';$('c4').textContent='Sel '+D.panas[iP][0]+', '+rib(D.t[iP])+' s';
+addEventListener('resize',gambar);setM(S.mode);panel();
+</script></body></html>

@@ -1,6 +1,7 @@
 # encoding: utf-8
 # Membuat proyek Workbench. Dijalankan oleh RunWB2.exe -B -R.
 # BT_ROOT = folder ANSYS_Battery_Thermal, BT_MODE = daftar tahap dipisah koma.
+# BT_ARCHIVE_RESULTS=1 menyertakan berkas hasil pada .wbpz supaya hasil dapat dibuka tanpa solve ulang.
 SetScriptVersion(Version="24.1")
 import os, json, traceback, time
 root = os.environ['BT_ROOT']
@@ -55,7 +56,7 @@ try:
         say('mechanical script selesai')
         Save(FilePath=wb, Overwrite=True)
     if 'archive' in mode:
-        Archive(FilePath=wb[:-5] + '.wbpz', IncludeSkippedFiles=False, IncludeUserFiles=True, IncludeExternalImportedFiles=True)
+        Archive(FilePath=wb[:-5] + '.wbpz', IncludeSkippedFiles=os.environ.get('BT_ARCHIVE_RESULTS', '0') == '1', IncludeUserFiles=True, IncludeExternalImportedFiles=True)
         say('arsip dibuat')
     say('DONE')
 except Exception:
