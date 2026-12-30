@@ -8,7 +8,7 @@ LOG = open(os.path.join(V2, 'logs', 'mechanical_%s.log' % NAME), 'w')
 def say(s):
     LOG.write('%s %s\n' % (time.strftime('%H:%M:%S'), s)); LOG.flush()
 P = json.load(open(os.path.join(V2, 'materials', 'material_parameters_v2.json'))); S = P['skenario'][SKENARIO]
-SIZE = float(os.environ.get('BT_SIZE', '6')); DT = float(os.environ.get('BT_DT', '5')); NOUT = int(os.environ.get('BT_NOUT', '50')); LAPIS = int(os.environ.get('BT_LAPIS', '2')); LIMIT = float(os.environ.get('BT_LIMIT_K', '0.02'))
+SIZE = float(os.environ.get('BT_SIZE', '6')); DT = float(os.environ.get('BT_DT', '5')); NOUT = int(os.environ.get('BT_NOUT', '50')); LAPIS = int(os.environ.get('BT_LAPIS', '2')); LIMIT = float(os.environ.get('BT_LIMIT_K', '0.02')); MAKS_SIMPUL = int(os.environ.get('BT_MAKS_SIMPUL', '400000'))
 TAB = json.load(open(os.path.join(V2, 'geometry', 'simplified', 'BODY_TABLE_V2.json')))['benda']; KON = json.load(open(os.path.join(V2, 'geometry', 'simplified', 'CONTACT_TABLE_V2.json')))['kontak']
 MAT = dict((t['nama'], t['material']) for t in TAB); CELLS = ['Battery_Cell_%02d' % i for i in range(1, 7)]; CU = [n for n in sorted(MAT) if n.startswith('Cu_')]; MATI = [n for n in MAT if n.startswith('Air_Evap')] if S['pendinginan'] == 'B' else []
 B, T, MUKA, ISI = {}, {}, {}, {}; TCC_SET = []
@@ -106,13 +106,18 @@ def set_mesh():
         for n in aktif: ISI[n] = (int(T[n].Nodes), int(T[n].Elements))
         kosong = [n for n in aktif if ISI[n][1] == 0]
         if kosong: say('Benda tanpa elemen: %s' % kosong)
-        return m.Elements > 0 and not kosong
-    ok = False
-    try: ok = buat('MultiZone')
+        return kosong if m.Elements > 0 else list(aktif)
+    kosong = list(aktif)
+    try: kosong = buat('MultiZone')
     except Exception as e: say('MultiZone gagal: %s' % e)
-    if not ok:
-        say('PERINGATAN: MultiZone tidak menutup semua benda. Ganti ke Automatic berorde kuadratik.'); a.Method = MethodType.Automatic; m.ElementOrder = ElementOrder.Quadratic
-        if not buat('Automatic'): raise ValueError('Mesh gagal')
+    if kosong:
+        # Orde tetap linear: tetrahedral kuadratik menghasilkan 735 ribu simpul pada 6 mm dan menghabiskan memori.
+        say('PERINGATAN: MultiZone tidak menutup %d benda. Benda itu memakai Automatic linear, sisanya tetap MultiZone.' % len(kosong))
+        baik = [n for n in aktif if n not in kosong]
+        if baik: a.Location = sel([B[n].Id for n in baik]); c = m.AddAutomaticMethod(); c.Location = sel([B[n].Id for n in kosong]); c.Method = MethodType.Automatic
+        else: a.Method = MethodType.Automatic
+        if buat('campuran' if baik else 'Automatic'): raise ValueError('Mesh gagal: masih ada benda tanpa elemen')
+    if m.Nodes > MAKS_SIMPUL: raise ValueError('Mesh %d simpul melebihi batas %d. Solve dibatalkan supaya memori tidak habis.' % (m.Nodes, MAKS_SIMPUL))
 
 def add_analysis():
     a = Model.Analyses[0]; a.Name = SKENARIO + ' V2'; rows = [r for r in csv.reader(open(os.path.join(V2, 'thermal_inputs', S['masukan'])))]
@@ -164,12 +169,24 @@ def check_result(path):
 
 def messages(): return [(str(m.Severity), str(m.DisplayString)[:300]) for m in ExtAPI.Application.Messages]
 
+def catat_gagal(a, before):
+    """Simpan pesan Mechanical dan akhir solve.out sebelum folder kerja solver dihapus."""
+    try:
+        for x in messages():
+            if x not in before: say('MSG [%s] %s' % x)
+    except Exception as e: say('Pesan Mechanical tidak terbaca: %s' % e)
+    try:
+        for f in ('solve.out', 'file0.err', 'file.err'):
+            p = os.path.join(a.WorkingDir, f)
+            if os.path.isfile(p): h = open(p); L = h.read().splitlines()[-60:]; h.close(); say('--- %s, akhir' % f); [say('  ' + x[:200]) for x in L if x.strip()]
+    except Exception as e: say('solve.out tidak terbaca: %s' % e)
+
 def main():
     setup_model(); set_mesh(); a = add_analysis()
     if 'solve' not in MODE.split(','): say('Model siap, solve tidak diminta'); return
     cek = os.path.join(System.IO.Path.GetTempPath(), 'cek_%s.dat' % NAME); a.WriteInputFile(cek); check_deck(cek); os.remove(cek)
     before = messages(); res = add_results(a); t = time.time(); a.Solution.Solve(True); say('SOLVE %s status %s | %.0f s' % (SKENARIO, a.Solution.Status, time.time() - t))
-    if 'Done' not in str(a.Solution.Status) and 'Solved' not in str(a.Solution.Status): raise RuntimeError('Gagal solve')
+    if 'Done' not in str(a.Solution.Status) and 'Solved' not in str(a.Solution.Status): catat_gagal(a, before); raise RuntimeError('Gagal solve')
     dst = os.path.join(V2, 'results', SKENARIO, 'ANSYS', NAME)
     if not os.path.isdir(dst): os.makedirs(dst)
     rekap = os.path.join(a.WorkingDir, 'rekap.csv')

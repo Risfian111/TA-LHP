@@ -37,11 +37,12 @@ def mechanical(perintah):
             if not c.Suppressed: f.write('rmod,cid,14,%s   ! TCC\n' % ('_maxkxx/_ASMDIAG' if c.AutomaticThermalConductance or UJI == 'otomatis' else c.ThermalConductanceValue.split(' ')[0] + '.'))
         f.close(); pesan.extend(Fake(Severity='Error', DisplayString='') for _ in range(3))
     def buat_mesh():
-        for n in T: k = not T[n].Suppressed and not (UJI == 'multizone' and metode.Method.endswith('MultiZone') and n == 'Air_Tube_02'); T[n].Nodes, T[n].Elements = (500, 300) if k else (0, 0)
-        mesh.Nodes, mesh.Elements = sum(t.Nodes for t in T.values()), sum(t.Elements for t in T.values()); jejak('mesh %s %s %s lapis=%s' % (mesh.ElementSize, metode.Method, mesh.ElementOrder, [(z.NumberOfDivisions, len(z.Location.Ids)) for z in ukur if not z.__dict__.get('hapus')]))
+        for n in T: mt = [c.Method for c in metode if B[n].Id in c.Location.Ids]; assert len(mt) == 1 or T[n].Suppressed, (n, mt); k = not T[n].Suppressed and not (UJI == 'multizone' and mt[0].endswith('MultiZone') and n[:3] in ('Cu_', 'Air')) and not (UJI == 'multizone_total' and mt[0].endswith('MultiZone')); T[n].Nodes, T[n].Elements = (50000 if UJI == 'mesh_besar' else 500, 300) if k else (0, 0)
+        mesh.Nodes, mesh.Elements = sum(t.Nodes for t in T.values()), sum(t.Elements for t in T.values()); jejak('mesh %s %s %s lapis=%s' % (mesh.ElementSize, [(str(c.Method), len(c.Location.Ids)) for c in metode], mesh.ElementOrder, [(z.NumberOfDivisions, len(z.Location.Ids)) for z in ukur if not z.__dict__.get('hapus')]))
     def solve(tunggu):
         q = panas; jejak('solve langkah=%s panas=%d titik=%d konveksi=%s aktif=%d kontak=%s' % (dt['maks'], len(q), len(q[0].Magnitude.Output.DiscreteValues), [(c.Name, len(c.Location.Location.Ids)) for c in konv], sum(not t.Suppressed for t in T.values()), sorted(set((c.ThermalConductanceValue, sum(1 for d in kon if not d.Suppressed and d.ThermalConductanceValue == c.ThermalConductanceValue)) for c in kon if not c.Suppressed))))
         assert len(q) == 6 and len(q[0].Magnitude.Output.DiscreteValues) == len(q[0].Magnitude.Inputs[0].DiscreteValues) == 1242 and q[0].Magnitude.Output.DiscreteValues[600].endswith(' [W m^-1 m^-1 m^-1]')
+        if UJI == 'solve_gagal': open(os.path.join(wd, 'solve.out'), 'w').write('*** ERROR *** memori tidak cukup\n'); pesan.append(Fake(Severity='Error', DisplayString='solver berhenti')); return
         L = open(os.environ['UJI_REKAP']).read().splitlines(); L = L[:len(L) // 14 * 7 + 1] if UJI == 'putus' else L; f = open(os.path.join(wd, 'rekap.csv'), 'w')
         for i, l in enumerate(L):
             if UJI == 'hasil_salah' and i: p = l.split(','); p[2:5] = ['%15.8E' % (20.71 + 1.3 * (float(v) - 20.71)) for v in p[2:5]]; l = ','.join(p)
@@ -52,11 +53,12 @@ def mechanical(perintah):
     def qgen(): h = Fake(); panas.append(h); return h
     def konveksi(): c = Fake(); konv.append(c); return c
     an = Fake(WorkingDir=wd, Solution=sol, WriteInputFile=tulis, AddInternalHeatGeneration=qgen, AddConvection=konveksi, Children=[Fake(Name='Initial Temperature', GetType=lambda: Fake(Name='InitialTemperature'))])
-    an.AnalysisSettings = Fake(SetMaximumTimeStep=lambda i, v: dt.__setitem__('maks', v)); metode = Fake(Method='')
+    an.AnalysisSettings = Fake(SetMaximumTimeStep=lambda i, v: dt.__setitem__('maks', v)); metode = []
+    def tambah_metode(): c = Fake(Method=''); metode.append(c); return c
     def sizing():
         if UJI == 'sizing': raise Exception('AddSizing ditolak')
         z = Fake(); z.Delete = lambda: z.__dict__.__setitem__('hapus', True); ukur.append(z); return z
-    mesh = Fake(Children=[], Nodes=0, Elements=0, Minimum='0.219', Average='0.867', AddAutomaticMethod=lambda: metode, AddSizing=sizing, GenerateMesh=buat_mesh)
+    mesh = Fake(Children=[], Nodes=0, Elements=0, Minimum='0.219', Average='0.867', AddAutomaticMethod=tambah_metode, AddSizing=sizing, GenerateMesh=buat_mesh)
     model = Fake(Analyses=[an], Mesh=mesh, AddNamedSelection=tambah, NamedSelections=Fake(Children=seleksi), Connections=Fake(Children=[Fake(Children=kon)]), Geometry=Fake(GetChildren=lambda *a: list(T.values())))
     ns = dict(Model=model, ExtAPI=Fake(Application=Fake(Messages=pesan), SelectionManager=Fake(CreateSelectionInfo=pilih)), DataModel=Fake(GeoData=Fake(Assemblies=[Fake(Parts=[Fake(Bodies=list(B.values()))])])), Quantity=lambda s: s, __name__='__main__')
     E = dict(DataModelObjectCategory=['Body'], MechanicalUnitSystem=['StandardMKS'], SelectionTypeEnum=['GeometryEntities'], ContactType=['Bonded'], ElementOrder=['Linear', 'Quadratic'], MethodType=['MultiZone', 'Automatic'], MeshMetricType=['ElementQuality'], AutomaticTimeStepping=['On'], TimeStepDefineByType=['Time'], TimePointsOptions=['EquallySpacedPoints'], NormalOrientationType=['XAxis', 'YAxis', 'ZAxis'], SizingType=['ElementSize', 'NumberOfDivisions'])

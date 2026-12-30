@@ -9,10 +9,12 @@ Workbench,Kontak otomatis berlebih,PASS,Contact Region 99 dimatikan; CEK KONTAK 
 Workbench,Nilai kontak tertulis otomatis,PASS,konduktansi otomatis; FAILED,SOLVE
 Workbench,Luas muka tidak terbaca,PASS,PERINGATAN: luas muka; CEK HASIL LULUS,FAILED
 Workbench,Sizing ditolak,PASS,PERINGATAN: pembagian tebal pelat; CEK HASIL LULUS,FAILED
-Workbench,MultiZone tidak lengkap,PASS,Benda tanpa elemen: ['Air_Tube_02']; MESH Automatic; CEK HASIL LULUS,FAILED
+Workbench,MultiZone tidak lengkap,PASS,"Automatic linear, sisanya tetap MultiZone; MESH campuran; CEK HASIL LULUS",FAILED
+Workbench,MultiZone gagal total,PASS,MESH Automatic; CEK HASIL LULUS,FAILED
+Workbench,Mesh terlalu besar,PASS,melebihi batas; FAILED,SOLVE
 Workbench,Rekap terpotong,PASS,CEK HASIL tidak dapat dihitung,CEK HASIL LULUS
 Workbench,Hasil menyimpang 30%,PASS,CEK HASIL TIDAK LULUS,CEK HASIL LULUS
-Workbench,Solve gagal,PASS,Gagal solve; FAILED,CEK HASIL
+Workbench,Solve gagal,PASS,Gagal solve; memori tidak cukup; solver berhenti; FAILED,CEK HASIL
 Workbench,Lisensi tidak aktif,PASS,valid license; FAILED,material terpasang
 Workbench,Kelompok B,PASS,7 benda dimatikan; Pendinginan_parametrik; CEK KONTAK LULUS: 31,FAILED
 Workbench,Skenario tanpa data,PASS,PENDING_DATA; FAILED,material LFP

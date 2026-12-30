@@ -18,7 +18,7 @@ Dua solver Python dengan mesh terpisah memberi kenaikan suhu sel maksimum 0,7329
 | FEM V2 terhadap FVM V2 | PASS | Mesh terpisah, batas 0,02 K |
 | Neraca energi | PASS | 27 dari 27 run |
 | Berkas .dat ANSYS, tanpa ANSYS | PASS | 38 dari 38 pemeriksaan isi, M00 dan M01 |
-| Skrip SpaceClaim, Workbench, Mechanical, tanpa ANSYS | PASS | 18 dari 18 keadaan dengan objek tiruan |
+| Skrip SpaceClaim, Workbench, Mechanical, tanpa ANSYS | PASS | 20 dari 20 keadaan dengan objek tiruan |
 | Run ANSYS V2, S01-A | NOT_RUN | Belum dijalankan |
 | Kebebasan mesh di ANSYS | NOT_RUN | Pilihan 3 pada JALANKAN_ANSYS_V2.bat |
 | S01-B, pendinginan parametrik | REQUIRES_VERIFICATION | Koefisien asumsi, tanpa data LHP |

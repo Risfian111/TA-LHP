@@ -1,5 +1,12 @@
 # Changelog V2
 
+## 2.0.1, 31 Desember 2026
+
+Run ANSYS V2 pertama gagal saat solve, jadi belum ada hasil ANSYS V2.
+- Mesh cadangan tidak lagi kuadratik. Benda yang gagal di MultiZone memakai elemen linear otomatis, sisanya tetap MultiZone.
+- Solve dibatalkan bila mesh melebihi 400.000 simpul.
+- Pesan Mechanical dan akhir `solve.out` disimpan ke log bila solve gagal.
+
 ## 2.0.0, 31 Desember 2026
 
 Geometri:
