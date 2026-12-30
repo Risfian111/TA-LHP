@@ -1,0 +1,23 @@
+﻿Berkas,Judul,Isi
+K01_rakitan_penuh_CAD,Rakitan pack dan evaporator,Geometri presentasi
+K02_isi_pack_CAD,"Isi pack: enam sel, terminal, kabel, dan pipa sumbu",Geometri presentasi
+K03_rakitan_penuh_suhu,"Suhu permukaan luar rakitan, skala global","Rakitan penuh, tampak isometrik"
+K04_pack_tanpa_evaporator,"Enam sel tanpa evaporator, skala global",Pack tanpa evaporator
+K05_tampak_urai,"Tampak urai, skala global",Exploded view
+K06_potongan_isometrik,"Potongan memanjang z = 0, skala global",Cutaway isometrik
+K07_tampak_depan,"Tampak depan (arah z), enam sel",Tampak depan
+K08_tampak_atas,"Tampak atas (arah y), enam sel",Tampak atas
+K09_tampak_samping,"Tampak samping (arah x), sel 6",Tampak samping
+K10_potongan_memanjang,"Potongan memanjang z = 0, skala global",Potongan memanjang
+K11_potongan_melintang,"Potongan melintang di tengah sel 3 (x = −29 mm), skala global",Potongan melintang
+K12_enam_sel_skala_lokal,"Enam sel, skala lokal",Enam baterai
+K13_enam_sel_dengan_mesh,"Enam sel dengan garis mesh, skala lokal",Enam baterai dengan mesh
+K14_tiap_sel,"Bagian dalam tiap sel, potongan z = 0",Masing-masing baterai
+K15_evaporator,"Evaporator tanpa tutup, skala lokal",Evaporator
+K16_dalam_evaporator,"Bagian dalam evaporator, dinding depan dilepas, skala lokal",Bagian dalam evaporator
+K17_fluks_panas,"Fluks panas di dalam sel, potongan z = 0",Heat flux
+K18_titik_terpanas,"Titik terpanas: sel 3, 137 mm di atas dasar",Hotspot
+K19_mesh_potongan,Mesh M03 dipotong di z = 0,Mesh
+K20_mesh_pipa_sumbu,"Mesh di sekitar pipa sumbu, tampak melintang",Close-up mesh
+K21_mutu_mesh,Mutu elemen: Jacobian terskala,Kualitas mesh
+K22_terminal_kabel,"Terminal M4 dan kabel seri AWG 10, skala lokal",Terminal/busbar

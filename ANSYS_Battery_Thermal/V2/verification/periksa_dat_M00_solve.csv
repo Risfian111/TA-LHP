@@ -1,0 +1,5 @@
+﻿Pemeriksaan,Status,Bukti
+POST1: semua perintah dikenali dan rekap lengkap,PASS,350 baris
+POST1: rata-rata sel = hitungan numpy,PASS,selisih maks 4.8e-07 C
+POST1: maksimum sel = hitungan numpy,PASS,21.4342 C
+Hasil dari berkas lolos pemeriksaan 2 persen di POST1,PASS,"Maksimum sel                 0.7242 K, beda dari acuan   -0.06 persen"

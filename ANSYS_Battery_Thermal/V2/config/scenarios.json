@@ -1,0 +1,107 @@
+{
+  "_catatan": "A = tanpa pendinginan aktif (jaket udara). B = evaporator didinginkan dengan koefisien parametrik, bukan unjuk kerja LHP terukur.",
+  "skenario": {
+    "S01_A": {
+      "judul": "2 resistor wirewound, tanpa pendinginan aktif",
+      "R_beban_ohm": 1.65,
+      "masukan": "S01_2WW.csv",
+      "status_data": "TERSEDIA",
+      "sumber_arus": "Sesi BTMS S06, 25 Desember 2026, arus JK BMS",
+      "ubah": {},
+      "catatan": "Beban naik bertahap: 1 resistor pada 68 s, 2 resistor mulai 79 s.",
+      "rekaman": {
+        "sesi": "S06",
+        "berkas": "s06_raw_frames.jsonl.gz",
+        "jumlah_resistor": 2,
+        "ntc_ditolak": [
+          1,
+          4
+        ]
+      }
+    },
+    "S01_B": {
+      "judul": "2 resistor wirewound, pendinginan evaporator parametrik",
+      "R_beban_ohm": 1.65,
+      "masukan": "S01_2WW.csv",
+      "status_data": "TERSEDIA",
+      "sumber_arus": "Sama dengan S01_A",
+      "ubah": {
+        "pendinginan": "B"
+      },
+      "catatan": "h pendingin dan suhu fluida adalah asumsi. Data LHP terukur belum ada.",
+      "rekaman": {
+        "sesi": "S06",
+        "berkas": "s06_raw_frames.jsonl.gz",
+        "jumlah_resistor": 2,
+        "ntc_ditolak": [
+          1,
+          4
+        ]
+      }
+    },
+    "S02_A": {
+      "judul": "4 resistor wirewound, tanpa pendinginan aktif",
+      "R_beban_ohm": 0.825,
+      "masukan": "S02_4WW.csv",
+      "status_data": "PENDING_DATA",
+      "sumber_arus": null,
+      "ubah": {},
+      "catatan": "Rekaman arus uji 4 resistor belum ada. Taruh CSV hasil GENERATE_THERMAL_INPUT.m di V2/thermal_inputs lalu ubah status_data menjadi TERSEDIA.",
+      "rekaman": {
+        "sesi": null,
+        "berkas": null,
+        "jumlah_resistor": 4,
+        "ntc_ditolak": []
+      }
+    },
+    "S02_B": {
+      "judul": "4 resistor wirewound, pendinginan evaporator parametrik",
+      "R_beban_ohm": 0.825,
+      "masukan": "S02_4WW.csv",
+      "status_data": "PENDING_DATA",
+      "sumber_arus": null,
+      "ubah": {
+        "pendinginan": "B"
+      },
+      "catatan": "Sama dengan S02_A.",
+      "rekaman": {
+        "sesi": null,
+        "berkas": null,
+        "jumlah_resistor": 4,
+        "ntc_ditolak": []
+      }
+    },
+    "S03_A": {
+      "judul": "6 resistor wirewound, tanpa pendinginan aktif",
+      "R_beban_ohm": 0.55,
+      "masukan": "S03_6WW.csv",
+      "status_data": "PENDING_DATA",
+      "sumber_arus": null,
+      "ubah": {},
+      "catatan": "Rekaman arus uji 6 resistor belum ada.",
+      "rekaman": {
+        "sesi": null,
+        "berkas": null,
+        "jumlah_resistor": 6,
+        "ntc_ditolak": []
+      }
+    },
+    "S03_B": {
+      "judul": "6 resistor wirewound, pendinginan evaporator parametrik",
+      "R_beban_ohm": 0.55,
+      "masukan": "S03_6WW.csv",
+      "status_data": "PENDING_DATA",
+      "sumber_arus": null,
+      "ubah": {
+        "pendinginan": "B"
+      },
+      "catatan": "Sama dengan S03_A.",
+      "rekaman": {
+        "sesi": null,
+        "berkas": null,
+        "jumlah_resistor": 6,
+        "ntc_ditolak": []
+      }
+    }
+  }
+}

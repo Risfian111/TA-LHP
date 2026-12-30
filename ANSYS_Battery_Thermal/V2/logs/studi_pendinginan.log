@@ -1,0 +1,9 @@
+B, h = 10                                                  maks 0.7313 rata 0.6367 evap 0.1125 (97 s)
+B, h = 50                                                  maks 0.7239 rata 0.6223 evap 0.0569 (56 s)
+B, h = 100                                                 maks 0.7203 rata 0.6156 evap 0.0373 (42 s)
+B, h = 500                                                 maks 0.7138 rata 0.6048 evap 0.0149 (39 s)
+B, h = 1000                                                maks 0.7121 rata 0.6019 evap 0.0112 (38 s)
+B, h = 5000                                                maks 0.7097 rata 0.5981 evap 0.0077 (29 s)
+B, h = 500, T fluida 18.71                                 maks 0.0719 rata -0.4165 evap -1.8744 (34 s)
+B, h = 500, T fluida 22.71                                 maks 1.8158 rata 1.6260 evap 1.9043 (38 s)
+selesai 379 s

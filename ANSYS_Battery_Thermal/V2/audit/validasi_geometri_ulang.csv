@@ -1,0 +1,14 @@
+﻿Pemeriksaan,Status,Bukti
+Nama benda di STEP sama dengan tabel,PASS,49 benda
+Semua solid sah,PASS,49 solid
+Volume tiap benda sama dengan tabel,PASS,selisih relatif terbesar 4.2e-09
+Jumlah volume sama dengan balok luar,PASS,14235408.000 terhadap 14235408.000 mm3
+Tidak ada benda yang tumpang tindih,PASS,"15 pasangan diiris, terbesar 0.0e+00 mm3"
+Celah bersih antarsel,PASS,"19.000, 19.000, 19.000, 19.000, 19.000 mm"
+Ukuran sel,PASS,22 x 146 x 65 mm
+Benda dalam: jumlah bidang sentuh = luas permukaan,PASS,sisa terbesar 0.001 mm2 pada 41 benda
+Benda luar: sisa luas = kulit luar kotak,PASS,362780.0 terhadap 362780.0 mm2
+Evaporator berongga,PASS,"rongga 6928042 mm3, tembaga 1111846 mm3"
+Tebal semua pelat,PASS,2.000 sampai 2.000 mm
+Geometri detail: isi lengkap,PASS,"79 solid: 6 sel, 12 terminal (60 bagian), 5 kabel, kotak dan tutup"
+Posisi sel: detail = termal,PASS,selisih terbesar 7.1e-15 mm

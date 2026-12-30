@@ -1,0 +1,21 @@
+﻿Berkas,Isi,Sumber
+G01_arus,Arus terhadap waktu,Pengukuran JK BMS
+G02_panas,Heat generation,Dihitung dari arus
+G03_energi_panas,Energi panas kumulatif,FEM V2 M04
+G04_suhu_enam_sel,Suhu enam sel,"FEM V2 M04, rata-rata volume"
+G05_suhu_maks_min,Suhu maksimum dan minimum sel,FEM V2 M04
+G06_suhu_evaporator,Suhu rata-rata evaporator,"FEM V2 M04, rata-rata volume"
+G07_keseragaman_suhu,Perbedaan suhu antarsel dan dalam sel,FEM V2 M04
+G08_beda_sel_evaporator,Perbedaan suhu baterai dan evaporator,FEM V2 M04
+G09_puncak_dan_hotspot,Suhu puncak dan lokasi titik terpanas,FEM V2 M04
+G10_fluks_dasar_sel,Heat flux,"FEM V2 M04, rata-rata luas dasar sel"
+G11_neraca_energi,Energy balance,FEM V2 M04
+G12_ANSYS_FEM_FVM,"Perbandingan ANSYS, FEM, dan FVM pada model V1",ANSYS V1 dan solver Python
+G13_V1_ke_V2_bertahap,Perbandingan V1 dan V2,FVM M03
+G14_kebebasan_mesh,Mesh independence study,FVM M01-M05 dan FEM M00-M04
+G15_kebebasan_langkah_waktu,Time-step study,FVM M02
+G16_sensitivitas,Sensitivity analysis,FVM M02
+G17_kelompok_A_dan_B,Perbandingan kelompok A dan B,FVM
+G18_FEM_dan_FVM_V2,Perbandingan FEM dan FVM V2,"FEM M04, FVM M05"
+G19_skenario_discharge,Perbandingan kondisi discharge,FVM M05; S02 dan S03 PENDING_DATA
+G20_jalur_panas,Jalur panas sel ke lingkungan,FVM V2 M05

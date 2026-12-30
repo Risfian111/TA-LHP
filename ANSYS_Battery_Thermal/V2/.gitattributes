@@ -1,0 +1,5 @@
+*.bat text eol=crlf
+*.step -text
+*.docx binary
+*.mp4 binary
+*.npz binary

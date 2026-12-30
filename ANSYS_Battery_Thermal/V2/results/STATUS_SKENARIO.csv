@@ -1,0 +1,7 @@
+﻿Skenario,Judul,R_beban_ohm,Masukan_arus,Data_arus,FEM_Python,FVM_Python,ANSYS_V2,Kenaikan_maks_K,Catatan
+S01_A,"2 resistor wirewound, tanpa pendinginan aktif",1.65,S01_2WW.csv,TERSEDIA,RUN,RUN,NOT_RUN,0.7329 (FEM M04),"Beban naik bertahap: 1 resistor pada 68 s, 2 resistor mulai 79 s."
+S01_B,"2 resistor wirewound, pendinginan evaporator parametrik",1.65,S01_2WW.csv,TERSEDIA,TIDAK_TERSEDIA,RUN,NOT_RUN,0.7138 (FVM h_500),h pendingin dan suhu fluida adalah asumsi. Data LHP terukur belum ada.
+S02_A,"4 resistor wirewound, tanpa pendinginan aktif",0.825,S02_4WW.csv,PENDING_DATA,PENDING_DATA,PENDING_DATA,PENDING_DATA,,Rekaman arus uji 4 resistor belum ada. Taruh CSV hasil GENERATE_THERMAL_INPUT.m di V2/thermal_inputs lalu ubah status_data menjadi TERSEDIA.
+S02_B,"4 resistor wirewound, pendinginan evaporator parametrik",0.825,S02_4WW.csv,PENDING_DATA,PENDING_DATA,PENDING_DATA,PENDING_DATA,,Sama dengan S02_A.
+S03_A,"6 resistor wirewound, tanpa pendinginan aktif",0.55,S03_6WW.csv,PENDING_DATA,PENDING_DATA,PENDING_DATA,PENDING_DATA,,Rekaman arus uji 6 resistor belum ada.
+S03_B,"6 resistor wirewound, pendinginan evaporator parametrik",0.55,S03_6WW.csv,PENDING_DATA,PENDING_DATA,PENDING_DATA,PENDING_DATA,,Sama dengan S03_A.

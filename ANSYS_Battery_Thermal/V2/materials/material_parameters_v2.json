@@ -1,0 +1,121 @@
+{
+ "_catatan": "Dibuat materials/BUAT_MATERIAL.py dari config/thermal_v2.json. Jangan disunting langsung.",
+ "materials": {
+  "LFP_Cell_Effective": {
+   "rho": 2183.0,
+   "cp": 1106.0,
+   "k": [
+    0.52,
+    26.6,
+    26.6
+   ]
+  },
+  "Copper_Evaporator": {
+   "rho": 8933.0,
+   "cp": 385.0,
+   "k": [
+    401.0,
+    401.0,
+    401.0
+   ]
+  },
+  "Air_Gap_Cells": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.11530188,
+    0.11530188,
+    0.11530188
+   ]
+  },
+  "Air_End_Left": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.1229652,
+    0.1229652,
+    0.1229652
+   ]
+  },
+  "Air_End_Right": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.17808214,
+    0.17808214,
+    0.17808214
+   ]
+  },
+  "Air_Side_Cells": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.090543464,
+    0.090543464,
+    0.090543464
+   ]
+  },
+  "Air_Headspace": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.20702431,
+    0.20702431,
+    0.20702431
+   ]
+  },
+  "Air_Jacket_Side": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.15712091,
+    0.15712091,
+    0.15712091
+   ]
+  },
+  "Air_Jacket_End": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.065223635,
+    0.065223635,
+    0.065223635
+   ]
+  },
+  "Air_Tube": {
+   "rho": 1.1614,
+   "cp": 1007.0,
+   "k": [
+    0.094866362,
+    0.094866362,
+    0.094866362
+   ]
+  }
+ },
+ "volume_sel_m3": 0.00020878000000000002,
+ "tinggi_sel_m": 0.146,
+ "tebal_m": 0.002,
+ "luar_x_m": 0.172,
+ "luar_z_m": 0.1045,
+ "atas_y_m": 0.196,
+ "luas_luar_m2": 0.290884,
+ "h_luar_W_m2K": 8.0,
+ "h_lhp_W_m2K": 500.0,
+ "T0_C": 20.71,
+ "T_lingkungan_C": 20.71,
+ "T_fluida_C": 20.71,
+ "skenario": {
+  "S01_A": {
+   "masukan": "S01_2WW.csv",
+   "pendinginan": "A"
+  },
+  "S01_B": {
+   "masukan": "S01_2WW.csv",
+   "pendinginan": "B"
+  }
+ },
+ "acuan": {
+  "S01_A": "results/S01_A/FEM/M04/riwayat_waktu.csv",
+  "S01_B": "results/S01_B/FVM/h_500/riwayat_waktu.csv"
+ }
+}

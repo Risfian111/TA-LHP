@@ -1,0 +1,5 @@
+-r requirements.txt
+cadquery-ocp-novtk>=7.8
+pyvista>=0.44
+ansys-mapdl-reader>=0.54
+imageio-ffmpeg>=0.5

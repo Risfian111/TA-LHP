@@ -1,0 +1,13 @@
+dibaca 2 s
+solve dari berkas: 249 langkah, 29 s, kenaikan puncak semua langkah 0.72925 K
+S01_A V2, dihitung ANSYS Mechanical APDL. Kenaikan suhu dari suhu awal.
+Maksimum sel                 0.7289 K, beda dari acuan   -0.05 persen
+Rata-rata sel, akhir         0.6326 K, beda dari acuan   -0.18 persen
+Rata-rata evaporator, akhir  0.1583 K, beda dari acuan    0.38 persen
+Sel terpanas: sel 3.   21.44 C pada   1167.9 s. Waktu akhir   1242.8 s
+LULUS: semua selisih paling banyak 2 persen
+PASS POST1: semua perintah dikenali dan rekap lengkap     350 baris
+PASS POST1: rata-rata sel = hitungan numpy                selisih maks 4.9e-07 C
+PASS POST1: maksimum sel = hitungan numpy                 21.4389 C
+PASS Hasil dari berkas lolos pemeriksaan 2 persen di POST1 Maksimum sel                 0.7289 K, beda dari acuan   -0.05 persen
+4 pemeriksaan, 0 FAIL, 64 s

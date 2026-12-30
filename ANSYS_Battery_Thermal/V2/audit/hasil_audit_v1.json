@@ -1,0 +1,333 @@
+{
+ "proyek": "S01_A_20261230_234220",
+ "simpul": {
+  "total": 97186,
+  "sel": 9360,
+  "evaporator": 36916,
+  "sel_dan_evaporator_bersama": 0,
+  "udara_semua": 73410,
+  "udara_saja": 50910,
+  "sisa_yang_ditanyakan": 50910
+ },
+ "elemen": {
+  "padat": 86918,
+  "konveksi": 8930,
+  "kontak": 22360
+ },
+ "set_hasil": {
+  "jumlah": 40,
+  "pertama_s": 31.573934208911712,
+  "terakhir_s": 1242.782,
+  "selang_rata_s": 31.05661707156636
+ },
+ "fluks": {
+  "maks_total": 191.73,
+  "min_total": 0.64829,
+  "rata_simpul": 37.58508979807693,
+  "beda_maks_terhadap_komponen": 0.009191010406638611,
+  "maks_abs_komponen": {
+   "X": 7.5339,
+   "Y": 183.02,
+   "Z": 70.865
+  },
+  "simpul_maks": 57464,
+  "posisi_maks_mm": [
+   -100.0,
+   0.0,
+   32.5
+  ],
+  "rasio_maks_terhadap_toleransi_pembulatan": 0.9889577328339989
+ },
+ "rekap": {
+  "beda_maks_rata_volume_K": 4.960701502909615e-07,
+  "beda_maks_rata_simpul_K": 0.005445911114517088,
+  "beda_maks_K": 4.998490794605459e-07,
+  "beda_min_K": 4.988595563304443e-07,
+  "waktu_sama": true
+ },
+ "akhir_per_bagian": {
+  "Battery_Cell_01": {
+   "min": 21.120878037192185,
+   "rata_volume": 21.32146943518164,
+   "rata_simpul": 21.316430163511217,
+   "maks": 21.387993676883486
+  },
+  "Battery_Cell_02": {
+   "min": 21.138655401826597,
+   "rata_volume": 21.34480692722244,
+   "rata_simpul": 21.340511075054085,
+   "maks": 21.408792626707072
+  },
+  "Battery_Cell_03": {
+   "min": 21.184143253294344,
+   "rata_volume": 21.356508076166907,
+   "rata_simpul": 21.3529801217475,
+   "maks": 21.41638246056003
+  },
+  "Battery_Cell_04": {
+   "min": 21.161806810965746,
+   "rata_volume": 21.353877721568,
+   "rata_simpul": 21.350167468296664,
+   "maks": 21.4147501402504
+  },
+  "Battery_Cell_05": {
+   "min": 21.14560345448331,
+   "rata_volume": 21.347878045742174,
+   "rata_simpul": 21.343935373260926,
+   "maks": 21.410511857021195
+  },
+  "Battery_Cell_06": {
+   "min": 21.107897377295416,
+   "rata_volume": 21.316838127920935,
+   "rata_simpul": 21.311638818841303,
+   "maks": 21.384917246949062
+  },
+  "Evaporator": {
+   "min": 20.846566248506615,
+   "rata_volume": 20.87403113015738,
+   "rata_simpul": 20.87292316962798,
+   "maks": 20.979421809306704
+  }
+ },
+ "puncak": {
+  "langkah_solver": 252,
+  "T_semua_langkah_C": 21.43789,
+  "t_semua_langkah_s": 1166.574,
+  "T_set_tersimpan_C": 21.43376349423722,
+  "t_set_tersimpan_s": 1181.5739342089119,
+  "sel": 3,
+  "posisi_mm": [
+   -21.0,
+   134.32,
+   2.95
+  ],
+  "T_akhir_C": 21.41638246056003,
+  "sel_akhir": 3,
+  "posisi_akhir_mm": [
+   -21.0,
+   134.32,
+   2.95
+  ],
+  "T_min_akhir_C": 20.846566248506615
+ },
+ "energi_akhir": {
+  "sumber_eksak_J": 2670.481481706901,
+  "sumber_langkah_J": 2671.146769700196,
+  "sel_J": 1906.109726157985,
+  "evaporator_J": 604.3842424004782,
+  "udara_J": 3.5589765497087975,
+  "keluar_J": 156.26151524628202,
+  "sisa_J": 0.8323093457417201,
+  "sisa_persen": 0.031159251718509532
+ },
+ "arus": {
+  "I_maks_A": 10.637,
+  "I_rms_A": 9.461493775006886,
+  "Q_pack_maks_W": 2.715498456,
+  "durasi_s": 1242.782,
+  "adiabatik_sel_K": 0.8829590337691318
+ },
+ "mutu_mesh": {
+  "heksahedral": 86918,
+  "baji": 0,
+  "mutu_min": 0.21934911224255194,
+  "mutu_rata": 0.8671520652427088,
+  "rasio_aspek_maks": 5.883050986445664
+ },
+ "benda": {
+  "jumlah": 22,
+  "sel": 6,
+  "tembaga": 4,
+  "udara": 12,
+  "massa_sel_kg": 2.7346005037565924,
+  "massa_tembaga_kg": 9.570312656713474
+ },
+ "pembanding": {
+  "FEM_dTmaks": {
+   "RMSE_K": 0.0013082316308666428,
+   "MAE_K": 0.0012634999999999975,
+   "MBE_K": 0.0011739999999999995,
+   "maks_abs_K": 0.0016000000000000458,
+   "t_maks_abs_s": 561.57393,
+   "beda_puncak_K": -0.0005699999999999594,
+   "beda_waktu_puncak_s": 0.0,
+   "galat_akhir_K": -0.0006300000000000194
+  },
+  "FVM_dTmaks": {
+   "RMSE_K": 0.002090674532298126,
+   "MAE_K": 0.0016324999999999964,
+   "MBE_K": 0.00039500000000000055,
+   "maks_abs_K": 0.00537999999999994,
+   "t_maks_abs_s": 1242.782,
+   "beda_puncak_K": 0.0048799999999999955,
+   "beda_waktu_puncak_s": 0.0,
+   "galat_akhir_K": 0.00537999999999994
+  },
+  "FEM_dTrata": {
+   "RMSE_K": 0.001091249284077652,
+   "MAE_K": 0.0010629999999999936,
+   "MBE_K": 0.0009464999999999965,
+   "maks_abs_K": 0.0013199999999999878,
+   "t_maks_abs_s": 561.57393,
+   "beda_puncak_K": -0.0007200000000000539,
+   "beda_waktu_puncak_s": -30.0,
+   "galat_akhir_K": -0.0007599999999999829
+  },
+  "FVM_dTrata": {
+   "RMSE_K": 0.006708189584381177,
+   "MAE_K": 0.005140250000000006,
+   "MBE_K": 0.004714250000000005,
+   "maks_abs_K": 0.014030000000000098,
+   "t_maks_abs_s": 1242.782,
+   "beda_puncak_K": 0.013369999999999993,
+   "beda_waktu_puncak_s": 0.0,
+   "galat_akhir_K": 0.014030000000000098
+  },
+  "FEM_dTevap": {
+   "RMSE_K": 0.00025962472917655455,
+   "MAE_K": 0.000232999999999999,
+   "MBE_K": 0.000232999999999999,
+   "maks_abs_K": 0.00037999999999999146,
+   "t_maks_abs_s": 1121.5739,
+   "beda_puncak_K": 0.0003100000000000047,
+   "beda_waktu_puncak_s": 0.0,
+   "galat_akhir_K": 0.0003100000000000047
+  },
+  "FVM_dTevap": {
+   "RMSE_K": 0.005050473987657002,
+   "MAE_K": 0.004156250000000002,
+   "MBE_K": -0.004156250000000002,
+   "maks_abs_K": 0.008700000000000013,
+   "t_maks_abs_s": 1242.782,
+   "beda_puncak_K": -0.008700000000000013,
+   "beda_waktu_puncak_s": 0.0,
+   "galat_akhir_K": -0.008700000000000013
+  }
+ },
+ "uji": [
+  {
+   "uji": "Simpul tak dikenal = simpul benda udara",
+   "status": "PASS",
+   "bukti": "50910 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_total sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "97186 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_sel sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "9360 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_evaporator sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "36916 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_01 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_02 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_03 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_04 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_05 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Nomor simpul Temperatur_Battery_Cell_06 sama dengan ds.dat",
+   "status": "PASS",
+   "bukti": "1560 simpul"
+  },
+  {
+   "uji": "Temperatur_total = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_sel = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_evaporator = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_01 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_02 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_03 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_04 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_05 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Temperatur_Battery_Cell_06 = file.rth pada waktu akhir",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-04 K (pembulatan 3 desimal)"
+  },
+  {
+   "uji": "Fluks total = akar jumlah kuadrat komponen",
+   "status": "PASS",
+   "bukti": "beda terbesar 9.2e-03 W/m2, 0.99 kali toleransi pembulatan ekspor"
+  },
+  {
+   "uji": "Tavg di rekap.csv = rata-rata volume",
+   "status": "PASS",
+   "bukti": "beda terbesar 5.0e-07 K"
+  },
+  {
+   "uji": "Neraca energi V1 tertutup",
+   "status": "PASS",
+   "bukti": "sisa 0.83 J dari 2671.1 J (0.03%), keluaran diintegralkan dari 40 set"
+  },
+  {
+   "uji": "Semua TCC tertulis manual",
+   "status": "PASS",
+   "bukti": "20 pasangan"
+  }
+ ],
+ "kendali": {
+  "deltim": "5,0.1,5,OFF",
+  "time": "1242.782",
+  "thopt": "quasi,5.e-002",
+  "kbc": "1",
+  "autots": "on",
+  "tunif": "20.71"
+ },
+ "luas_konveksi_m2": 0.2908840005225929
+}

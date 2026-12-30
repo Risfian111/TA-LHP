@@ -1,0 +1,9 @@
+﻿Aspek,ANSYS V1,FEM Python V1,FVM Python V1,FEM Python V2,FVM Python V2
+Geometri,CAD yang disederhanakan (22 benda),Mesh ANSYS V1,Grid sendiri dari ukuran yang sama,Mesh heksahedral sendiri,Grid sendiri
+Mesh,"MultiZone 6 mm, 97.186 simpul",Sama dengan ANSYS,Terpisah,"Terpisah, 1.010.880 elemen","Terpisah, 2.070.600 volume"
+Diskretisasi,"Elemen hingga, SOLID278","Elemen hingga, matriks sendiri",Volume hingga,"Elemen hingga, matriks sendiri",Volume hingga
+Penyelesai linear,ANSYS,SciPy,SciPy,PCG multigrid agregasi,PCG multigrid geometris
+Waktu,"Euler implisit, panas dibaca di akhir langkah",Meniru ANSYS,Euler implisit,"Euler implisit, panas dirata-rata per langkah","Euler implisit, panas dirata-rata per langkah"
+"Material, kontak, beban, syarat batas",Definisi V1,Sama,Sama,config/model_v2.py,config/model_v2.py
+Galat yang bisa terungkap,-,"Perakitan matriks, waktu, kontak. Galat mesh TIDAK terungkap","Mesh, diskretisasi, waktu","Mesh, diskretisasi, waktu","Mesh, diskretisasi, waktu"
+Galat yang tidak terungkap,-,"Asumsi material, R sel, kontak, geometri",Sama,Sama,Sama

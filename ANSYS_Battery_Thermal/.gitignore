@@ -16,3 +16,15 @@ __pycache__/
 *.zip
 17_Test_Logs/native_*.log
 *_files.backup/
+# V2: medan suhu mentah, berkas .dat besar, dan keluaran run
+V2/**/_medan*.npz
+V2/verification/_post_apdl/
+V2/mechanical/*.dat
+V2/hasil_dat_*/
+V2/logs/workbench_*.log
+V2/logs/mechanical_*.log
+V2/logs/spaceclaim_*.log
+V2/logs/tes_tulis.tmp
+06_ANSYS_Workbench/_ProjectScratch/
+17_Test_Logs/ansys_v241_license_check.log
+07_ANSYS_Mechanical/S01_A_ANSYS.dat

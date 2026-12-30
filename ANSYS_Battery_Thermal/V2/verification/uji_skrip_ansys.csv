@@ -1,0 +1,19 @@
+﻿Skrip,Keadaan,Status,Harus_ada,Tidak_boleh_ada
+SpaceClaim,STEP normal,PASS,Komponen KOTAK: 31 benda; Komponen RUANG: 17 benda; Komponen TUTUP: 1 benda; DONE,FAILED
+SpaceClaim,Kotak batas longgar 4 mm,PASS,"49 benda, nama dicocokkan; DONE",FAILED
+SpaceClaim,Satu benda hilang,PASS,Terbaca 48 dari 49; FAILED,DONE
+SpaceClaim,"Satu volume bergeser 0,1%",PASS,cocok dengan []; FAILED,DONE
+Workbench,Normal,PASS,"49 benda, material terpasang; kontak aktif 31 untuk 31; CEK KONTAK LULUS: 31; MESH MultiZone; CEK HASIL LULUS; arsip dibuat; KELUARAN 15 berkas",PERINGATAN; FAILED
+Workbench,Satu kontak tidak terdeteksi,PASS,Kontak belum terdeteksi; FAILED,SOLVE
+Workbench,Kontak otomatis berlebih,PASS,Contact Region 99 dimatikan; CEK KONTAK LULUS: 31; CEK HASIL LULUS,FAILED
+Workbench,Nilai kontak tertulis otomatis,PASS,konduktansi otomatis; FAILED,SOLVE
+Workbench,Luas muka tidak terbaca,PASS,PERINGATAN: luas muka; CEK HASIL LULUS,FAILED
+Workbench,Sizing ditolak,PASS,PERINGATAN: pembagian tebal pelat; CEK HASIL LULUS,FAILED
+Workbench,MultiZone tidak lengkap,PASS,Benda tanpa elemen: ['Air_Tube_02']; MESH Automatic; CEK HASIL LULUS,FAILED
+Workbench,Rekap terpotong,PASS,CEK HASIL tidak dapat dihitung,CEK HASIL LULUS
+Workbench,Hasil menyimpang 30%,PASS,CEK HASIL TIDAK LULUS,CEK HASIL LULUS
+Workbench,Solve gagal,PASS,Gagal solve; FAILED,CEK HASIL
+Workbench,Lisensi tidak aktif,PASS,valid license; FAILED,material terpasang
+Workbench,Kelompok B,PASS,7 benda dimatikan; Pendinginan_parametrik; CEK KONTAK LULUS: 31,FAILED
+Workbench,Skenario tanpa data,PASS,PENDING_DATA; FAILED,material LFP
+Workbench,Geometri belum dibuat,PASS,Jalankan BUILD_SPACECLAIM_V2.py; FAILED,material LFP

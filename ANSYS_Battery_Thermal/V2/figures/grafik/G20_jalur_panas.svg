@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="243.779528pt" viewBox="0 0 453.543307 243.779528" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T02:34:39.559218</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 243.779528 
+L 453.543307 243.779528 
+L 453.543307 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.905512 167.244094 
+L 98.645669 167.244094 
+Q 102.047244 167.244094 102.047244 163.84252 
+L 102.047244 65.76378 
+Q 102.047244 62.362205 98.645669 62.362205 
+L 11.905512 62.362205 
+Q 8.503937 62.362205 8.503937 65.76378 
+L 8.503937 163.84252 
+Q 8.503937 167.244094 11.905512 167.244094 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #fde0b5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 244.346457 167.244094 
+L 325.417323 167.244094 
+Q 328.818898 167.244094 328.818898 163.84252 
+L 328.818898 65.76378 
+Q 328.818898 62.362205 325.417323 62.362205 
+L 244.346457 62.362205 
+Q 240.944882 62.362205 240.944882 65.76378 
+L 240.944882 163.84252 
+Q 240.944882 167.244094 244.346457 167.244094 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #f0d3bf"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 386.07874 144.566929 
+L 441.637795 144.566929 
+Q 445.03937 144.566929 445.03937 141.165354 
+L 445.03937 88.440945 
+Q 445.03937 85.03937 441.637795 85.03937 
+L 386.07874 85.03937 
+Q 382.677165 85.03937 382.677165 88.440945 
+L 382.677165 141.165354 
+Q 382.677165 144.566929 386.07874 144.566929 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #eef2f6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 238.110236 89.291339 
+L 228.472441 100.849333 
+L 228.472441 96.030436 
+L 104.88189 96.030436 
+L 104.88189 82.552241 
+L 228.472441 82.552241 
+L 228.472441 77.733344 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 238.110236 145.984252 
+L 228.472441 163.594213 
+L 228.472441 158.775315 
+L 104.88189 158.775315 
+L 104.88189 133.193189 
+L 228.472441 133.193189 
+L 228.472441 128.374291 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 379.84252 114.80315 
+L 370.204724 123.434494 
+L 370.204724 118.615596 
+L 331.653543 118.615596 
+L 331.653543 110.990703 
+L 370.204724 110.990703 
+L 370.204724 106.171805 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #666666"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 244.346457 211.181102 
+L 325.417323 211.181102 
+Q 328.818898 211.181102 328.818898 207.779528 
+L 328.818898 183.401575 
+Q 328.818898 180 325.417323 180 
+L 244.346457 180 
+Q 240.944882 180 240.944882 183.401575 
+L 240.944882 207.779528 
+Q 240.944882 211.181102 244.346457 211.181102 
+z
+" clip-path="url(#p3816838f6b)" style="fill: #ffffff; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #666666; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 284.88189 180 
+L 284.88189 167.244094 
+" clip-path="url(#p3816838f6b)" style="fill: none; stroke-dasharray: 4,3; stroke-dashoffset: 0; stroke: #666666"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="55.275591" y="87.501948" transform="rotate(-0 55.275591 87.501948)">Enam sel</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #191919" transform="translate(21.258989 111.573814)">Panas I²R 2.670 J</text>
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #191919" transform="translate(20.553755 122.427251)">Tersimpan 1.943 J</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="284.88189" y="87.501948" transform="rotate(-0 284.88189 87.501948)">Evaporator</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #191919" transform="translate(255.596734 111.536626)">Tembaga 2 mm</text>
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #191919" transform="translate(253.704155 122.489673)">Tersimpan 583 J</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="413.858268" y="107.282124" transform="rotate(-0 413.858268 107.282124)">Lingkungan</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="413.858268" y="126.921792" transform="rotate(-0 413.858268 126.921792)">142 J</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="171.496063" y="71.596397" transform="rotate(-0 171.496063 71.596397)">Udara ruang baterai</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="170.07874" y="107.516944" transform="rotate(-0 170.07874 107.516944)">sisi 211 J, atas 39 J</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: middle; fill: #191919" x="171.496063" y="125.504469" transform="rotate(-0 171.496063 125.504469)">Kontak dasar, 250 W/m²K</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: middle; fill: #666666" x="170.07874" y="169.879149" transform="rotate(-0 170.07874 169.879149)">475 J</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #191919" transform="translate(344.325709 92.798005)">h luar</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #191919" transform="translate(338.776334 101.259505)">8 W/m²K</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #191919" transform="translate(247.531265 193.324426)">Jaket: udara (A) atau</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #191919" transform="translate(247.761265 201.996676)">fluida, parametrik (B)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #191919" x="8.503937" y="15.343406" transform="rotate(-0 8.503937 15.343406)">Jalur panas S01-A sampai akhir uji, 1243 s</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.6px; font-family: 'Arial'; text-anchor: start; fill: #666666" x="8.503937" y="232.990122" transform="rotate(-0 8.503937 232.990122)">Selubung sel menyatu dalam sifat efektif sel. TIM tidak ada pada CAD maupun foto, jadi tidak dimodelkan. Dasar kotak adiabatik.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3816838f6b">
+   <rect x="0" y="0" width="453.543307" height="243.779528"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,52 @@
+{
+ "uji": [
+  {
+   "uji": "Semua solid sah (BRepCheck)",
+   "status": "PASS",
+   "bukti": "49 benda"
+  },
+  {
+   "uji": "Jumlah volume benda = amplop",
+   "status": "PASS",
+   "bukti": "14235408.000 terhadap 14235408.000 mm3"
+  },
+  {
+   "uji": "Tidak ada tumpang tindih",
+   "status": "PASS",
+   "bukti": "15 pasangan diperiksa, irisan terbesar 0.00e+00 mm3"
+  },
+  {
+   "uji": "STEP terbaca ulang dengan nama yang sama",
+   "status": "PASS",
+   "bukti": "49 benda"
+  },
+  {
+   "uji": "Celah antarsel CAD 19 mm",
+   "status": "PASS",
+   "bukti": "19.000, 19.000, 19.000, 19.000, 19.000"
+  },
+  {
+   "uji": "Posisi sel termal = CAD",
+   "status": "PASS",
+   "bukti": "x awal -122.0, -81.0, -40.0, 1.0, 42.0, 83.0"
+  },
+  {
+   "uji": "Selisih tembaga hanya port yang ditutup",
+   "status": "PASS",
+   "bukti": "termal 1051046.5, CAD 1044456.5, selisih 6590.0 mm3"
+  },
+  {
+   "uji": "Rongga evaporator dan ruang baterai kosong pada CAD",
+   "status": "PASS",
+   "bukti": "irisan CAD dengan ruang baterai 0.0e+00 mm3, rongga jaket CAD 6928042 mm3"
+  }
+ ],
+ "celah_cad_mm": [
+  19.0,
+  18.999999999999993,
+  18.999999999999993,
+  18.999999999999993,
+  19.0
+ ],
+ "volume_port_mm3": 6590.018817733857
+}

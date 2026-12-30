@@ -1,0 +1,17 @@
+﻿Bagian,Status,Bukti,Berkas
+Audit berkas V1,PASS,23 dari 23 pemeriksaan,audit/hasil_audit_v1.json
+Geometri V2 terhadap CAD,PASS,8 dari 8,audit/hasil_validasi_geometri.json
+"Geometri V2, pembacaan ulang STEP",PASS,13 dari 13,audit/validasi_geometri_ulang.csv
+Arus dan panas masukan (MATLAB),PASS,11 dari 11,verification/uji_masukan_termal.csv
+Uji kode FEM dan FVM,PASS,15 dari 15 terhadap solusi eksak,verification/uji_kode.csv
+Kebebasan mesh Python,PASS,"Perubahan antarlevel terbesar 0,0047 K",mesh_study/kebebasan_mesh.csv
+Kebebasan langkah waktu Python,PASS,"5 s terhadap 1 s: 0,0004 K",timestep_study/studi_waktu_FVM.csv
+FEM V2 terhadap FVM V2,PASS,"Mesh terpisah, batas 0,02 K",verification/metrik_lintas_solver.csv
+Neraca energi,PASS,27 dari 27 run,verification/neraca_energi.csv
+"Berkas .dat ANSYS, tanpa ANSYS",PASS,"38 dari 38 pemeriksaan isi, M00 dan M01",verification/periksa_dat_*.csv
+"Skrip SpaceClaim, Workbench, Mechanical, tanpa ANSYS",PASS,18 dari 18 keadaan dengan objek tiruan,verification/uji_skrip_ansys.csv
+"Run ANSYS V2, S01-A",NOT_RUN,Belum dijalankan,results/S01_A/ANSYS
+Kebebasan mesh di ANSYS,NOT_RUN,Pilihan 3 pada JALANKAN_ANSYS_V2.bat,-
+"S01-B, pendinginan parametrik",REQUIRES_VERIFICATION,"Koefisien asumsi, tanpa data LHP",sensitivity/pendinginan_parametrik_S01_B.csv
+"S02 dan S03, grup A dan B",PENDING_DATA,Rekaman arus 4 dan 6 resistor belum ada,results/STATUS_SKENARIO.csv
+Validasi terhadap suhu terukur,REQUIRES_VERIFICATION,"NTC belum dikalibrasi, titik tempel tidak tercatat",-

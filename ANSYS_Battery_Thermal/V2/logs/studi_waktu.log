@@ -1,0 +1,7 @@
+dt 40 s                                                    maks 0.7287 rata 0.6418 evap 0.1510 (15 s)
+dt 20 s                                                    maks 0.7308 rata 0.6434 evap 0.1510 (29 s)
+dt 10 s                                                    maks 0.7336 rata 0.6441 evap 0.1510 (42 s)
+dt 5 s                                                     maks 0.7348 rata 0.6445 evap 0.1510 (90 s)
+dt 2.5 s                                                   maks 0.7351 rata 0.6447 evap 0.1510 (160 s)
+dt 1 s                                                     maks 0.7352 rata 0.6448 evap 0.1510 (175 s)
+selesai 526 s

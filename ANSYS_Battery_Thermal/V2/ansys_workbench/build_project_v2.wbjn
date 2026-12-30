@@ -1,0 +1,49 @@
+# encoding: utf-8
+# Membuat proyek Workbench V2. Dijalankan oleh RunWB2.exe -B -R. Berbasis build_project.wbjn V1 yang sudah jalan di 2024 R1.
+# BT_V2 = folder V2, BT_NAME = nama proyek, BT_SKENARIO = S01_A atau S01_B, BT_MODE = solve,archive
+SetScriptVersion(Version="24.1")
+import os, json, traceback, time
+V2 = os.environ['BT_V2']; name = os.environ['BT_NAME']; sk = os.environ.get('BT_SKENARIO', 'S01_A'); mode = os.environ.get('BT_MODE', 'solve,archive')
+logf = open(os.path.join(V2, 'logs', 'workbench_%s.log' % name), 'w')
+def say(s):
+    logf.write('%s %s\n' % (time.strftime('%H:%M:%S'), s)); logf.flush()
+try:
+    P = json.load(open(os.path.join(V2, 'materials', 'material_parameters_v2.json'))); M = P['materials']
+    if sk not in P['skenario']: raise ValueError('Skenario %s belum punya data (PENDING_DATA)' % sk)
+    wb = os.path.join(V2, 'ansys_workbench', name + '.wbpj')
+    if os.path.exists(wb): raise ValueError('Nama proyek sudah ada')
+    geo = os.path.join(V2, 'geometry', 'simplified', 'BTMS_LHP_Thermal_Geometry_V2.scdoc')
+    if not os.path.exists(geo): raise ValueError('Geometri .scdoc belum dibuat. Jalankan BUILD_SPACECLAIM_V2.py')
+    s = GetTemplate(TemplateName="Transient Thermal", Solver="ANSYS").CreateSystem()
+    s.DisplayText = 'V2 ' + sk
+    s.GetContainer(ComponentName="Geometry").SetFile(FilePath=geo)
+    ed = s.GetContainer(ComponentName="Engineering Data")
+    for n in sorted(M):
+        p = M[n]; m = ed.CreateMaterial(Name=n)
+        d = m.CreateProperty(Name="Density"); d.SetData(Variables="Density", Values="%g [kg m^-3]" % p['rho'])
+        c = m.CreateProperty(Name="Specific Heat", Definition="", Behavior="", Qualifiers={"Definition": "Constant Pressure"})
+        c.SetData(Variables="Specific Heat", Values="%g [J kg^-1 C^-1]" % p['cp'])
+        if len(set(p['k'])) == 1:
+            k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Isotropic"})
+            k.SetData(Variables="Thermal Conductivity", Values="%.8g [W m^-1 C^-1]" % p['k'][0])
+        else:
+            k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Orthotropic"})
+            for ax, v in zip("XYZ", p['k']): k.SetData(Variables="Thermal Conductivity %s direction" % ax, Values="%.8g [W m^-1 C^-1]" % v)
+        say('material ' + n)
+    Save(FilePath=wb, Overwrite=True)
+    s.GetComponent(Name="Model").Refresh(); say('model refreshed')
+    model = s.GetContainer(ComponentName="Model"); model.Edit(Interactive=False)
+    code = open(os.path.join(V2, 'mechanical', 'mechanical_setup_v2.py')).read()
+    head = 'V2=r"""%s"""\nMODE="%s"\nSKENARIO="%s"\nNAME="%s"\n' % (V2, mode, sk, name)
+    log_path = os.path.join(V2, 'logs', 'mechanical_%s.log' % name)
+    try: model.SendCommand(Language="Python", Command=head + code)
+    finally: model.Exit()
+    if not os.path.isfile(log_path) or not open(log_path).read().rstrip().endswith(' DONE'): raise RuntimeError('Periksa log Mechanical')
+    say('mechanical script selesai')
+    Save(FilePath=wb, Overwrite=True)
+    if 'archive' in mode:
+        Archive(FilePath=wb[:-5] + '.wbpz', IncludeSkippedFiles=True, IncludeUserFiles=True, IncludeExternalImportedFiles=True); say('arsip dibuat')
+    say('DONE')
+except Exception:
+    say(traceback.format_exc()); say('FAILED')
+logf.close()
