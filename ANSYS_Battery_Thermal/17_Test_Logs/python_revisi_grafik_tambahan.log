@@ -1,0 +1,6 @@
+S01_A 36
+T03_A 36
+G16_sensitivitas_S01_A
+G16_sensitivitas_T03_A
+G17_simulasi_terhadap_NTC
+G20_parametrik_pendinginan

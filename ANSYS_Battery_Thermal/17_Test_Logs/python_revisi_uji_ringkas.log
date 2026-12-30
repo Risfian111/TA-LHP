@@ -1,0 +1,6 @@
+LULUS | Pelat bersumber panas, sumbu x | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Pelat bersumber panas, sumbu y | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Pelat bersumber panas, sumbu z | galat ['1.16e-01', '2.91e-02', '7.27e-03'] orde [2. 2.]
+LULUS | Dinding berlapis + kontak | galat relatif fluks | 1.271e-12 (batas 1.0e-08) 
+LULUS | Dinding berlapis + kontak | galat suhu setelah kontak | 7.138e-11 (batas 1.0e-06) K
+LULUS | Benda lumped dengan daya rekaman S05 | galat suhu maks, dt 5 s | 2.344e-03 (batas 1.0e-02) K

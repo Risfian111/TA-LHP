@@ -1,0 +1,44 @@
+# encoding: utf-8
+# Workbench 2024 R1. Validasi pembukaan pada Project Schematic.
+SetScriptVersion(Version="24.1")
+import os, traceback
+D = os.environ["BT_ROOT"]
+name = os.environ.get("BT_VERIFY_NAME","S01_A_Setup")
+folder = os.path.join(D,"06_ANSYS_Workbench","Native")
+work = os.environ["BT_WORK"]
+if not os.path.isdir(folder): os.makedirs(folder)
+wb = os.path.join(folder,name+".wbpj")
+arch = os.path.join(folder,name+".wbpz")
+log = open(os.path.join(D,"17_Test_Logs","native_"+name+".log"),"w")
+def record(msg):
+    log.write(msg+"\n")
+    log.flush()
+def inspect_system(tag):
+    systems = GetAllSystems()
+    if len(systems)<1: raise ValueError("Sistem kosong")
+    for sys in systems:
+        for c in ["Engineering Data","Geometry","Model","Setup","Solution","Results"]:
+            if sys.GetComponent(Name=c) is None: raise ValueError(c)
+        record(tag + " | " + str(sys.DisplayText) + " | 6 komponen terdeteksi")
+try:
+    if os.environ.get("BT_SOURCE"):
+        if os.path.exists(wb): raise ValueError("Pilih nama baru")
+        Open(FilePath=os.environ["BT_SOURCE"])
+        inspect_system("Sumber")
+        Save(FilePath=wb,Overwrite=False)
+        Reset()
+    Open(FilePath=wb)
+    inspect_system("Open WBPJ")
+    if not os.path.isfile(arch):
+        Archive(FilePath=arch,IncludeUserFiles=True,IncludeSkippedFiles=False,IncludeExternalImportedFiles=True)
+        record("Archive WBPZ")
+    Reset()
+    target=os.path.join(work,name+"_restore.wbpj")
+    Unarchive(ArchivePath=arch,ProjectPath=target,Overwrite=False)
+    inspect_system("Unarchive WBPZ")
+    if not os.path.isfile(target): raise ValueError("Gagal restore")
+    record("DONE")
+except Exception:
+    record(traceback.format_exc())
+    record("FAILED")
+log.close()

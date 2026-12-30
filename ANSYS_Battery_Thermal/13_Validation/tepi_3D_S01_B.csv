@@ -1,0 +1,3 @@
+Skenario,Ukuran_mm,Varian,Hantaran_tepi_x_WmK,Hantaran_tepi_z_WmK,Kenaikan_maks_K,Kenaikan_rata_akhir_K,Kenaikan_evaporator_K,Selisih_energi_relatif,Waktu_hitung_s
+S01_B,8,tanpa koreksi,0,0,0.7105692,0.6068786,0.01084159,9.937727e-09,2.8
+S01_B,8,koreksi tepi,0.3079101,0.4145368,0.702878,0.5922533,0.01137478,9.231155e-09,2.1

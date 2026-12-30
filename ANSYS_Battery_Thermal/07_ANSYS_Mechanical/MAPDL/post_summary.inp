@@ -1,0 +1,52 @@
+! POST1, SI. Satu baris per bagian per waktu tersimpan. Bagian 7 = Cu.
+! Probe pusat dan sisi memakai simpul terdekat yang berada pada bagian dipilih.
+FINISH
+/POST1
+ALLSEL,ALL
+SET,LAST
+*GET,BTSETS,ACTIVE,0,SET,NSET
+*CFOPEN,rekap,csv
+*VWRITE
+('Time_s,Body,Tavg_C,Tmax_C,Tmin_C,Probe1_C,Probe2_C,FluxMax_Wm2')
+*DO,BTI,1,BTSETS
+  SET,,,,,,,BTI
+  *GET,BTT,ACTIVE,0,SET,TIME
+  *DO,BTC,1,7
+    ALLSEL,ALL
+    *IF,BTC,EQ,7,THEN
+      CMSEL,S,Evaporator_01,ELEM
+    *ELSE
+      CMSEL,S,Battery_Cell_0%BTC%,ELEM
+    *ENDIF
+    NSLE,S
+    ETABLE,ERAS
+    ETABLE,BTVOL,VOLU
+    ETABLE,BTTMP,TEMP
+    SMULT,BTTV,BTVOL,BTTMP
+    SSUM
+    *GET,BTV,SSUM,0,ITEM,BTVOL
+    *GET,BTS,SSUM,0,ITEM,BTTV
+    BTAVG=BTS/BTV
+    NSORT,TEMP
+    *GET,BTHI,SORT,0,MAX
+    *GET,BTLO,SORT,0,MIN
+    NUSORT
+    NSORT,TF,SUM
+    *GET,BTFL,SORT,0,MAX
+    NUSORT
+    *IF,BTC,EQ,7,THEN
+      BTN1=NODE(0,0,0)
+      BTN2=NODE(0,0.073,0.0525)
+    *ELSE
+      BTX=-0.111+0.045*(BTC-1)
+      BTN1=NODE(BTX,0.073,0)
+      BTN2=NODE(BTX,0.073,0.0325)
+    *ENDIF
+    BTP1=TEMP(BTN1)
+    BTP2=TEMP(BTN2)
+    *VWRITE,BTT,BTC,BTAVG,BTHI,BTLO,BTP1,BTP2,BTFL
+(E15.8,',',F2.0,6(',',E15.8))
+  *ENDDO
+*ENDDO
+*CFCLOS
+ALLSEL,ALL

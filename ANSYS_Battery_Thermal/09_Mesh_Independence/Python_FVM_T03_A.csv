@@ -1,0 +1,4 @@
+Skenario,Ukuran_mm,Ukuran_efektif_mm,Elemen,Node,Mutu_min,Mutu_rata,Rasio_aspek_maks,Kenaikan_maks_K,Kenaikan_rata_pack_akhir_K,dT_antarsel_maks_K,dT_dalam_sel_maks_K,Kenaikan_evaporator_akhir_K,Fluks_maks_sel_Wm2,Fluks_rata_dasar_sel_maks_Wm2,Waktu_hitung_s
+T03_A,12,8.39927,24024,26730,0.03534546,0.4998476,12,14.19325,12.94885,0.7902183,3.070206,4.167427,1267.709,1269.013,8.1
+T03_A,8,6.303358,56840,61560,0.0775275,0.6377995,8,14.17582,12.88343,0.7892391,3.220224,4.197452,1287.261,1253.866,12.5
+T03_A,5,4.266785,183260,193500,0.1851851,0.7832104,5,14.13007,12.83293,0.791401,3.388265,4.220633,1304.613,1239.469,112.7

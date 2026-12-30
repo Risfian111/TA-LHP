@@ -1,0 +1,119 @@
+{
+  "R_cell_ohm": [
+    0.004,
+    0.004,
+    0.004,
+    0.004,
+    0.004,
+    0.004
+  ],
+  "R_status": "ASUMSI 4 mOhm/sel, belum divalidasi",
+  "dimensi_mm": [
+    22,
+    146,
+    65
+  ],
+  "V_cell_m3": 0.00020878,
+  "V_status": "SpaceClaim V2, badan disederhanakan, terminal tidak dipanaskan",
+  "integrasi": "Trapesium P(t) linear per interval, waktu asli perangkat, tanpa smoothing",
+  "uncertainty": "JK dan INA226 belum dikalibrasi independen. Ketidakpastian absolut belum diketahui.",
+  "currentSource": "JK",
+  "ina": {
+    "gain": 1.57903,
+    "offsetA": -0.0054175,
+    "status": "R100-REV4 UNVERIFIED, pembanding terhadap JK, dilarang untuk sumber panas",
+    "shunt_mOhm": 0.75,
+    "deadbandAudit_A": 0.1
+  },
+  "excludedNTC": {
+    "S06": [
+      1,
+      4
+    ],
+    "S05": 1,
+    "S04": [
+      1,
+      4
+    ]
+  },
+  "missingJK": "Hanya pra-beban S06. Syarat batas I=0 jika |INA| < 0,05 A. Data JK tetap NaN.",
+  "restMaxA": 0.05,
+  "evidence": "TA-LHP/BTMS_Proteus_Final/09_Documentation/Audit_PHASE00.md dan BTMS/docs/RESEARCH_DATA_INTEGRITY.md",
+  "maxGap_s": 5,
+  "inaJkWarn_A": 1,
+  "activeCurrent_A": 0.5,
+  "tempRange_C": [
+    0,
+    60
+  ],
+  "sessions": [
+    {
+      "id": "S06",
+      "file": "s06_raw_frames.jsonl.gz",
+      "format": "JSONL",
+      "nRes": 2,
+      "out": "S01_2_Wirewound_Thermal_Input",
+      "note": "Skenario S01. Satu lalu dua resistor, 25 Des 2026"
+    },
+    {
+      "id": "S05",
+      "file": "s05_raw_frames.jsonl.gz",
+      "format": "JSONL",
+      "nRes": 3,
+      "out": "X05_3_Wirewound_Thermal_Input",
+      "note": "Satu hingga tiga resistor, 20 Des 2026. Sampel akhir masih berbeban"
+    },
+    {
+      "id": "S04",
+      "file": "s04_raw_frames.jsonl.gz",
+      "format": "JSONL",
+      "nRes": 3,
+      "out": "X04_3_Wirewound_Thermal_Input",
+      "note": "Uji singkat 114 s, satu sampai tiga resistor, 19 Des 2026"
+    },
+    {
+      "id": "CELL2",
+      "file": "cell 2 pengujian tanpa CAN(2).csv",
+      "format": "DATASTREAMER",
+      "nRes": null,
+      "out": "XC2_LoadTester_Thermal_Input",
+      "note": "Load tester EBD-A20H, bukan wirewound"
+    },
+    {
+      "id": "CELL3",
+      "file": "cell 3 discharge tanpa CAN(2).csv",
+      "format": "DATASTREAMER",
+      "nRes": null,
+      "out": "XC3_LoadTester_Thermal_Input",
+      "note": "Load tester EBD-A20H, bukan wirewound"
+    },
+    {
+      "id": "CELL4",
+      "file": "CELL4(2).csv",
+      "format": "DATASTREAMER",
+      "nRes": null,
+      "out": "XC4_BebanBelumPasti_Thermal_Input",
+      "note": "Identitas alat beban belum terverifikasi. Di luar matriks S01-S03"
+    }
+  ],
+  "theory": [
+    {
+      "id": "T01",
+      "file": "V8_TEORI_S01.csv",
+      "nRes": 2,
+      "out": "TEORI_S01_2_Wirewound_Thermal_Input"
+    },
+    {
+      "id": "T02",
+      "file": "V8_TEORI_S02.csv",
+      "nRes": 4,
+      "out": "TEORI_S02_4_Wirewound_Thermal_Input"
+    },
+    {
+      "id": "T03",
+      "file": "V8_TEORI_S03.csv",
+      "nRes": 6,
+      "out": "TEORI_S03_6_Wirewound_Thermal_Input"
+    }
+  ]
+}

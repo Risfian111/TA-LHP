@@ -1,0 +1,3 @@
+# Pertahankan byte rekaman dan checksum lintas sistem operasi.
+*.csv -text
+*.gz binary

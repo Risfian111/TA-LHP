@@ -1,0 +1,6 @@
+  50/249  34 s
+  100/249  78 s
+  150/249  118 s
+  200/249  163 s
+{'solver': 'Solver FVM Python mandiri, BUKAN ANSYS', 'volume_aktif': 183260, 'titik_grid': 193500, 'ukuran_mm': 5.0, 'dt_s': np.float64(4.9910923694779115), 'langkah': 249, 'waktu_hitung_s': 193.6, 'iterasi_total': 38828, 'mutu_min': 0.18518509884257003, 'mutu_rata': 0.7832103885570548, 'rasio_aspek_maks': 5.000000000000069, 'T0_C': 20.71, 'T_lingkungan_C': 20.71, 'durasi_s': 1242.782, 'Tmaks_sel_C': 21.44172170088743, 'kenaikan_maks_K': 0.7317217008874302, 'Tavg_pack_akhir_C': 21.354256234983087, 'kenaikan_rata_akhir_K': 0.6442562349830858, 'dT_antarsel_maks_K': 0.029512918773014207, 'dT_dalam_sel_maks_K': 0.20101788402117138, 'Tavg_evaporator_akhir_C': 20.865331943125764, 'fluks_maks_sel_Wm2': 80.27155826425613, 'E_bangkit_J': 2670.48148170689, 'selisih_energi_maks_J': 5.775992207190939e-06, 'selisih_energi_relatif': 2.162902924718692e-09, 'hotspot': {'waktu_s': 1167.9156144578312, 'sel': 3, 'x_mm': -20.999999999999996, 'y_mm': 133.83333333333337, 'z_mm': 0.0}}
+Perbedaan terhadap ringkasan awal (K) = 2.1262991367620998e-11

@@ -1,0 +1,36 @@
+Baku                                            0 -                Tmaks 34.879 (+0.000) naik 14.169 antarsel 0.7887
+Resistansi internal                          0.43 mOhm/sel         Tmaks 22.233 (-12.646) naik 1.523 antarsel 0.0848
+Resistansi internal                             2 mOhm/sel         Tmaks 27.795 (-7.085) naik 7.085 antarsel 0.3944
+Resistansi internal                             8 mOhm/sel         Tmaks 49.049 (+14.169) naik 28.339 antarsel 1.5775
+Resistansi internal                            24 mOhm/sel         Tmaks 105.726 (+70.847) naik 85.016 antarsel 4.7324
+Konduktivitas sel arah tebal                 0.26 W/mK             Tmaks 34.931 (+0.051) naik 14.221 antarsel 0.7732
+Konduktivitas sel arah tebal                 1.04 W/mK             Tmaks 34.849 (-0.031) naik 14.139 antarsel 0.7966
+Konduktivitas sel dalam bidang               13.3 W/mK             Tmaks 35.950 (+1.070) naik 15.240 antarsel 0.8120
+Konduktivitas sel dalam bidang               39.9 W/mK             Tmaks 34.386 (-0.494) naik 13.676 antarsel 0.7807
+Kalor jenis sel                               900 J/kgK            Tmaks 36.603 (+1.724) naik 15.893 antarsel 0.9880
+Kalor jenis sel                              1300 J/kgK            Tmaks 33.535 (-1.345) naik 12.825 antarsel 0.6480
+Massa sel sesuai datasheet LF22K              628 g                Tmaks 32.248 (-2.631) naik 11.538 antarsel 0.5259
+Temperatur lingkungan                          -5 K terhadap baku  Tmaks 33.495 (-1.384) naik 12.785 antarsel 0.9495
+Temperatur lingkungan                           5 K terhadap baku  Tmaks 36.264 (+1.384) naik 15.554 antarsel 0.6279
+Temperatur lingkungan                          10 K terhadap baku  Tmaks 37.648 (+2.768) naik 16.938 antarsel 0.4672
+Temperatur awal sel                            -5 K terhadap baku  Tmaks 31.264 (-3.616) naik 15.554 antarsel 0.6279
+Temperatur awal sel                             5 K terhadap baku  Tmaks 38.495 (+3.616) naik 12.785 antarsel 0.9495
+Konduktansi kontak sel-lantai                  50 W/m2K            Tmaks 36.891 (+2.011) naik 16.181 antarsel 0.9162
+Konduktansi kontak sel-lantai                 100 W/m2K            Tmaks 36.093 (+1.214) naik 15.383 antarsel 0.8485
+Konduktansi kontak sel-lantai                 500 W/m2K            Tmaks 34.097 (-0.783) naik 13.387 antarsel 0.7806
+Konduktansi kontak sel-lantai                2000 W/m2K            Tmaks 33.237 (-1.643) naik 12.527 antarsel 0.7957
+Koefisien perpindahan panas luar                4 W/m2K            Tmaks 35.068 (+0.189) naik 14.358 antarsel 0.7540
+Koefisien perpindahan panas luar               12 W/m2K            Tmaks 34.732 (-0.148) naik 14.022 antarsel 0.8153
+Koefisien perpindahan panas luar               20 W/m2K            Tmaks 34.517 (-0.362) naik 13.807 antarsel 0.8525
+Batas adiabatik (bukan kondisi alat)            0 W/m2K            Tmaks 35.314 (+0.434) naik 14.604 antarsel 0.7072
+Konveksi pada dasar evaporator                  8 W/m2K            Tmaks 34.715 (-0.164) naik 14.005 antarsel 0.7820
+Konduktivitas efektif celah udara             0.5 x baku           Tmaks 35.654 (+0.775) naik 14.944 antarsel 0.6017
+Konduktivitas efektif celah udara               2 x baku           Tmaks 33.704 (-1.175) naik 12.994 antarsel 0.9699
+Arus discharge                               0.95 x baku           Tmaks 33.498 (-1.382) naik 12.788 antarsel 0.7118
+Arus discharge                               1.05 x baku           Tmaks 36.332 (+1.452) naik 15.622 antarsel 0.8696
+Tebal dinding evaporator                        1 mm               Tmaks 35.865 (+0.986) naik 15.155 antarsel 0.9508
+Tebal dinding evaporator                      1.5 mm               Tmaks 35.281 (+0.401) naik 14.571 antarsel 0.8461
+Tebal dinding evaporator                        3 mm               Tmaks 34.358 (-0.522) naik 13.648 antarsel 0.7287
+Jarak antarsel                                 15 mm               Tmaks 35.332 (+0.453) naik 14.622 antarsel 0.6876
+Jarak antarsel                                 19 mm               Tmaks 35.096 (+0.216) naik 14.386 antarsel 0.7148
+Jarak antarsel                                 27 mm               Tmaks 34.667 (-0.213) naik 13.957 antarsel 0.9928

@@ -1,0 +1,63 @@
+# encoding: utf-8
+# Membuat proyek Workbench. Dijalankan oleh RunWB2.exe -B -R.
+# BT_ROOT = folder ANSYS_Battery_Thermal, BT_MODE = daftar tahap dipisah koma.
+SetScriptVersion(Version="24.1")
+import os, json, traceback, time
+root = os.environ['BT_ROOT']
+mode = os.environ.get('BT_MODE', 'mesh')
+size = os.environ.get('BT_SIZE', '6')
+name = os.environ.get('BT_NAME', 'Battery_Pack_Thermal')
+logf = open(os.path.join(root, '17_Test_Logs', 'workbench_%s.log' % name), 'w')
+def say(s):
+    logf.write('%s %s\n' % (time.strftime('%H:%M:%S'), s)); logf.flush()
+try:
+    M = json.load(open(os.path.join(root, '02_Material_Properties', 'material_parameters.json')))['materials']
+    def add_materials(sys):
+        ed = sys.GetContainer(ComponentName="Engineering Data")
+        for n in sorted(M):
+            p = M[n]
+            m = ed.CreateMaterial(Name=n)
+            d = m.CreateProperty(Name="Density"); d.SetData(Variables="Density", Values="%g [kg m^-3]" % p['rho'])
+            c = m.CreateProperty(Name="Specific Heat", Definition="", Behavior="", Qualifiers={"Definition": "Constant Pressure"})
+            c.SetData(Variables="Specific Heat", Values="%g [J kg^-1 C^-1]" % p['cp'])
+            if 'k' in p:
+                k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Isotropic"})
+                k.SetData(Variables="Thermal Conductivity", Values="%g [W m^-1 C^-1]" % p['k'])
+            else:
+                k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Orthotropic"})
+                for ax, key in (("X", "kx"), ("Y", "ky"), ("Z", "kz")):
+                    k.SetData(Variables="Thermal Conductivity %s direction" % ax, Values="%g [W m^-1 C^-1]" % p[key])
+            say('material ' + n)
+    wb = os.path.join(root, '06_ANSYS_Workbench', name + '.wbpj')
+    if os.path.exists(wb): raise ValueError('Nama proyek sudah ada')
+    groups = os.environ.get('BT_GROUPS', 'A').split(',')
+    for g in groups:
+        s = GetTemplate(TemplateName="Transient Thermal", Solver="ANSYS").CreateSystem()
+        s.DisplayText = {"A": "Kelompok A - tanpa pendinginan aktif", "B": "Kelompok B - pendinginan parametrik"}[g]
+        s.GetContainer(ComponentName="Geometry").SetFile(FilePath=os.path.join(root, '01_Geometry', 'BATTERY_PACK_THERMAL.scdoc'))
+        add_materials(s)
+        Save(FilePath=wb, Overwrite=True)
+        say('sistem %s dibuat' % g)
+        mc = s.GetComponent(Name="Model")
+        mc.Refresh(); say('model refreshed')
+        model = s.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=False)
+        code = open(os.path.join(root, '07_ANSYS_Mechanical', 'mechanical_setup.py')).read()
+        head = 'ROOT=r"""%s"""\nMODE="%s"\nSIZE=%s\nGROUP="%s"\nNAME="%s"\n' % (root, mode, size, g, name)
+        log_path = os.path.join(root, '17_Test_Logs', 'mechanical_%s_%s.log' % (name, g))
+        try:
+            if os.path.isfile(log_path): raise ValueError('Nama log sudah ada')
+            model.SendCommand(Language="Python", Command=head + code)
+        finally:
+            model.Exit()
+        if not os.path.isfile(log_path) or not open(log_path).read().rstrip().endswith(' DONE'):
+            raise RuntimeError('Periksa log Mechanical untuk grup ' + g)
+        say('mechanical script selesai')
+        Save(FilePath=wb, Overwrite=True)
+    if 'archive' in mode:
+        Archive(FilePath=wb[:-5] + '.wbpz', IncludeSkippedFiles=False, IncludeUserFiles=True, IncludeExternalImportedFiles=True)
+        say('arsip dibuat')
+    say('DONE')
+except Exception:
+    say(traceback.format_exc()); say('FAILED')
+logf.close()

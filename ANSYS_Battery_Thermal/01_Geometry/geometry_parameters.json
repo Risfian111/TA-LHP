@@ -1,0 +1,15 @@
+{
+  "satuan": "mm, koordinat rakitan SolidWorks V2, y tegak",
+  "cell_x": 22.0,
+  "cell_y": 146.0,
+  "cell_z": 65.0,
+  "cell_x0": -122.0,
+  "pitch": 45.0,
+  "chamber_x": 304.0,
+  "chamber_y": 194.0,
+  "chamber_z": 105.0,
+  "outer_x": 344.0,
+  "outer_z": 209.0,
+  "wall": 2.0,
+  "partition_x": 88.3194
+}

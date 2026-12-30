@@ -1,0 +1,18 @@
+__pycache__/
+*.nbi
+*.nbc
+18_Python_Solver/_cache/
+# Keluaran ANSYS dibuat ulang dari skrip pada instalasi berlisensi resmi.
+# Berkas uji coba lama tidak disertakan karena belum lolos pemeriksaan.
+*.wbpj
+*.wbpz
+*_files/
+*.scdoc
+*.rth
+*.mechdb
+17_Test_Logs/mechanical_*.log
+17_Test_Logs/workbench_*.log
+17_Test_Logs/spaceclaim_*.log
+*.zip
+17_Test_Logs/native_*.log
+*_files.backup/

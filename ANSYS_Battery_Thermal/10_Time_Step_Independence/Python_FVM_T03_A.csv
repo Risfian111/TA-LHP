@@ -1,0 +1,5 @@
+Skenario,dt_s,Langkah,Kenaikan_maks_K,Kenaikan_rata_pack_akhir_K,dT_antarsel_maks_K,dT_dalam_sel_maks_K,Kenaikan_evaporator_akhir_K,Fluks_maks_sel_Wm2,Fluks_rata_dasar_sel_maks_Wm2,Selisih_energi_relatif,Waktu_hitung_s
+T03_A,40,57,14.08569,12.79444,0.7878035,3.37456,4.203856,1301.016,1235.89,9.74331e-11,50.3
+T03_A,20,114,14.11098,12.81638,0.7898497,3.382361,4.213403,1303.139,1238.195,1.379326e-10,83.5
+T03_A,10,228,14.12368,12.8274,0.7908817,3.38629,4.218214,1304.107,1239.033,1.071749e-09,193.6
+T03_A,5,457,14.13007,12.83293,0.791401,3.388265,4.220633,1304.613,1239.469,6.150404e-09,45.7

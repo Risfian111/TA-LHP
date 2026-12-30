@@ -1,0 +1,19 @@
+﻿Sesi,Kanal,Sampel,Flag_sah,Min_flag_sah_C,Median_flag_sah_C,Maks_flag_sah_C,Di_luar_19p5_29_C,Status
+S04,TT01,115,99,-20.37,29.74,72.18,95,Keluarkan
+S04,TT02,115,115,21.94,22.12,22.67,0,Diagnostik saja
+S04,TT03,115,115,21.25,21.62,22.38,0,Diagnostik saja
+S04,TT04,115,3,-31.91,-31.41,-30.54,3,Keluarkan
+S04,TT05,115,115,20.22,20.43,21.06,0,Diagnostik saja
+S04,TT06,115,115,19.79,20.04,20.76,0,Diagnostik saja
+S05,TT01,3101,3101,54,55.57,56.4,3101,Keluarkan
+S05,TT02,3101,3101,17.29,27.41,33.42,1459,Diagnostik saja
+S05,TT03,3101,3101,17.39,26.14,33.3,1135,Diagnostik saja
+S05,TT04,3101,3101,13.21,26.59,36.22,1667,Diagnostik saja
+S05,TT05,3101,3101,15.21,23.77,29.52,680,Diagnostik saja
+S05,TT06,3101,3101,11.62,25.21,32.54,1427,Diagnostik saja
+S06,TT01,1242,606,-21.11,30.8,73.01,536,Keluarkan
+S06,TT02,1242,1242,21.67,22.21,22.76,0,Diagnostik saja
+S06,TT03,1242,1242,21.62,22.19,22.66,0,Diagnostik saja
+S06,TT04,1242,1242,-21.16,-8.91,-0.41,1242,Keluarkan
+S06,TT05,1242,1242,19.49,20.22,20.96,2,Diagnostik saja
+S06,TT06,1242,1242,16.19,17.27,17.99,1242,Diagnostik saja
