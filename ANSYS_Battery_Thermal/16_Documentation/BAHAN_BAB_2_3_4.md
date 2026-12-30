@@ -124,9 +124,9 @@ Pada S01, panas pack mencapai paling tinggi 2,72 W dengan energi total 2.670 J a
 | Skenario | Suhu maksimum (°C) | Kenaikan maksimum (K) | Selisih antarsel (K) | Selisih di dalam sel (K) |
 |---|---:|---:|---:|---:|
 | S01-A, terukur | 21,44 | 0,73 | 0,03 | 0,20 |
-| X05-A, terukur | 17,98 | 2,82 | 0,17 | 0,64 |
+| X05-A, terukur | 17,98 | 2,82 | 0,17 | 0,63 |
 | T01-A, teoretis | 23,59 | 2,88 | 0,21 | 0,58 |
-| T02-A, teoretis | 28,91 | 8,20 | 0,52 | 1,81 |
+| T02-A, teoretis | 28,90 | 8,19 | 0,52 | 1,81 |
 | T03-A, teoretis | 34,84 | 14,13 | 0,79 | 3,39 |
 
 ![Gambar 4.3 Kontur suhu akhir S01-A](../11_Simulation_Results/Python_FVM/S01_A/kontur/S01_A_akhir_isometrik.png)

@@ -13,7 +13,7 @@ Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. 
 | S02, 4 resistor | **Belum pernah diuji** | – | – |
 | S03, 6 resistor | **Belum pernah diuji** | – | – |
 | T01, 2 resistor | Teoretis, Simulink V8 | 2,88 K | 1,99 K |
-| T02, 4 resistor | Teoretis, Simulink V8 | 8,20 K | 6,72 K |
+| T02, 4 resistor | Teoretis, Simulink V8 | 8,19 K | 6,72 K |
 | T03, 6 resistor | Teoretis, Simulink V8 | 14,13 K | 12,58 K |
 
 - Semua angka bergantung pada asumsi resistansi internal **4 mΩ/sel**. Bila resistansi dua kali lipat, kenaikan suhu juga dua kali lipat.
