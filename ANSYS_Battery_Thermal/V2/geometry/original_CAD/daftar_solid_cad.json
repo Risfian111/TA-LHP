@@ -1,0 +1,1507 @@
+{
+ "sumber": "TA_CAHYO_AS_BUILT_V2_TANPA_KABEL.STEP",
+ "sha256": "de7a1c1d869b693b158c09924e6661d507c53485dc57a526105bf24852702b25",
+ "subrakitan": "BATERAI + EVAPORATOR",
+ "transformasi_subrakitan": [
+  [
+   -1.0,
+   -3.7948730397977776e-19,
+   -3.6834579926164564e-16,
+   436.6693306012758
+  ],
+  [
+   -3.794873039900662e-19,
+   1.0,
+   2.7931471223441224e-14,
+   477.0930593799635
+  ],
+  [
+   3.6834579926164564e-16,
+   2.7931471223441224e-14,
+   -1.0,
+   998.6064480140484
+  ]
+ ],
+ "solid": [
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999086,
+   "kotak_mm": [
+    -112.8793,
+    146.0,
+    -25.7663,
+    -109.1207,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    -111.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_01"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.3023690335628295,
+   "kotak_mm": [
+    -112.2107,
+    147.5,
+    19.7975,
+    -109.7893,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    -111.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_02"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    -122.0,
+    -0.0,
+    -32.5,
+    -100.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    -111.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_01"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.19156114432162,
+   "kotak_mm": [
+    -112.8793,
+    147.5,
+    -18.4271,
+    -109.1207,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    -111.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_03"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.19156114432167,
+   "kotak_mm": [
+    -112.8793,
+    147.5,
+    14.5157,
+    -109.1207,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    -111.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_04"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.7581611899891,
+   "kotak_mm": [
+    -112.8793,
+    146.0,
+    6.7337,
+    -109.1207,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    -111.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_05"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322533,
+   "kotak_mm": [
+    -120.321,
+    146.0,
+    -4.5271,
+    -117.9954,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -119.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_06"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322718,
+   "kotak_mm": [
+    -104.0046,
+    146.0,
+    -4.5271,
+    -101.679,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -102.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_07"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.302369033564241,
+   "kotak_mm": [
+    -112.2107,
+    147.5,
+    -22.2188,
+    -109.7893,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    -111.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_08"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.302369033562826,
+   "kotak_mm": [
+    -112.2107,
+    147.5,
+    -12.7025,
+    -109.7893,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    -111.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_09"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.3023690335628224,
+   "kotak_mm": [
+    -112.2107,
+    147.5,
+    10.2812,
+    -109.7893,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    -111.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_10"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999089,
+   "kotak_mm": [
+    -71.8793,
+    146.0,
+    -25.7663,
+    -68.1207,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    -70.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_11"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.3023690335628295,
+   "kotak_mm": [
+    -71.2107,
+    147.5,
+    19.7975,
+    -68.7893,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    -70.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_12"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    -81.0,
+    -0.0,
+    -32.5,
+    -59.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    -70.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_02"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.19156114432162,
+   "kotak_mm": [
+    -71.8793,
+    147.5,
+    -18.4271,
+    -68.1207,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    -70.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_13"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.191561144321675,
+   "kotak_mm": [
+    -71.8793,
+    147.5,
+    14.5157,
+    -68.1207,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    -70.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_14"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.7581611899891,
+   "kotak_mm": [
+    -71.8793,
+    146.0,
+    6.7337,
+    -68.1207,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    -70.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_15"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322536,
+   "kotak_mm": [
+    -79.321,
+    146.0,
+    -4.5271,
+    -76.9954,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -78.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_16"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322725,
+   "kotak_mm": [
+    -63.0046,
+    146.0,
+    -4.5271,
+    -60.679,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -61.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_17"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.302369033564241,
+   "kotak_mm": [
+    -71.2107,
+    147.5,
+    -22.2188,
+    -68.7893,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    -70.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_18"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.302369033562826,
+   "kotak_mm": [
+    -71.2107,
+    147.5,
+    -12.7025,
+    -68.7893,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    -70.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_19"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.3023690335628224,
+   "kotak_mm": [
+    -71.2107,
+    147.5,
+    10.2812,
+    -68.7893,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    -70.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_20"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999089,
+   "kotak_mm": [
+    -30.8793,
+    146.0,
+    -25.7663,
+    -27.1207,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    -29.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_21"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.302369033562828,
+   "kotak_mm": [
+    -30.2107,
+    147.5,
+    19.7975,
+    -27.7893,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    -29.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_22"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    -40.0,
+    -0.0,
+    -32.5,
+    -18.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    -29.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_03"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.191561144321625,
+   "kotak_mm": [
+    -30.8793,
+    147.5,
+    -18.4271,
+    -27.1207,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    -29.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_23"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.191561144321664,
+   "kotak_mm": [
+    -30.8793,
+    147.5,
+    14.5157,
+    -27.1207,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    -29.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_24"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.75816118998912,
+   "kotak_mm": [
+    -30.8793,
+    146.0,
+    6.7337,
+    -27.1207,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    -29.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_25"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322533,
+   "kotak_mm": [
+    -38.321,
+    146.0,
+    -4.5271,
+    -35.9954,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -37.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_26"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322725,
+   "kotak_mm": [
+    -22.0046,
+    146.0,
+    -4.5271,
+    -19.679,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    -20.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_27"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.302369033564239,
+   "kotak_mm": [
+    -30.2107,
+    147.5,
+    -22.2188,
+    -27.7893,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    -29.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_28"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.302369033562826,
+   "kotak_mm": [
+    -30.2107,
+    147.5,
+    -12.7025,
+    -27.7893,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    -29.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_29"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.302369033562822,
+   "kotak_mm": [
+    -30.2107,
+    147.5,
+    10.2812,
+    -27.7893,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    -29.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_30"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999091,
+   "kotak_mm": [
+    10.1207,
+    146.0,
+    -25.7663,
+    13.8793,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    12.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_31"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.3023690335628286,
+   "kotak_mm": [
+    10.7893,
+    147.5,
+    19.7975,
+    13.2107,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    12.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_32"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    1.0,
+    -0.0,
+    -32.5,
+    23.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    12.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_04"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.191561144321625,
+   "kotak_mm": [
+    10.1207,
+    147.5,
+    -18.4271,
+    13.8793,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    12.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_33"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.191561144321664,
+   "kotak_mm": [
+    10.1207,
+    147.5,
+    14.5157,
+    13.8793,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    12.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_34"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.75816118998915,
+   "kotak_mm": [
+    10.1207,
+    146.0,
+    6.7337,
+    13.8793,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    12.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_35"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322533,
+   "kotak_mm": [
+    2.679,
+    146.0,
+    -4.5271,
+    5.0046,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    3.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_36"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322718,
+   "kotak_mm": [
+    18.9954,
+    146.0,
+    -4.5271,
+    21.321,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    20.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_37"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.3023690335642395,
+   "kotak_mm": [
+    10.7893,
+    147.5,
+    -22.2188,
+    13.2107,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    12.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_38"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.302369033562826,
+   "kotak_mm": [
+    10.7893,
+    147.5,
+    -12.7025,
+    13.2107,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    12.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_39"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.3023690335628215,
+   "kotak_mm": [
+    10.7893,
+    147.5,
+    10.2812,
+    13.2107,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    12.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_40"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999091,
+   "kotak_mm": [
+    51.1207,
+    146.0,
+    -25.7663,
+    54.8793,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    53.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_41"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.3023690335628286,
+   "kotak_mm": [
+    51.7893,
+    147.5,
+    19.7975,
+    54.2107,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    53.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_42"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    42.0,
+    -0.0,
+    -32.5,
+    64.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    53.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_05"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.19156114432162,
+   "kotak_mm": [
+    51.1207,
+    147.5,
+    -18.4271,
+    54.8793,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    53.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_43"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.191561144321664,
+   "kotak_mm": [
+    51.1207,
+    147.5,
+    14.5157,
+    54.8793,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    53.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_44"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.75816118998915,
+   "kotak_mm": [
+    51.1207,
+    146.0,
+    6.7337,
+    54.8793,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    53.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_45"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322533,
+   "kotak_mm": [
+    43.679,
+    146.0,
+    -4.5271,
+    46.0046,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    44.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_46"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322718,
+   "kotak_mm": [
+    59.9954,
+    146.0,
+    -4.5271,
+    62.321,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    61.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_47"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.302369033564239,
+   "kotak_mm": [
+    51.7893,
+    147.5,
+    -22.2188,
+    54.2107,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    53.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_48"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.302369033562827,
+   "kotak_mm": [
+    51.7893,
+    147.5,
+    -12.7025,
+    54.2107,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    53.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_49"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.3023690335628215,
+   "kotak_mm": [
+    51.7893,
+    147.5,
+    10.2812,
+    54.2107,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    53.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_50"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 1,
+   "volume_mm3": 102.75816118999086,
+   "kotak_mm": [
+    92.1207,
+    146.0,
+    -25.7663,
+    95.8793,
+    147.5,
+    -6.7337
+   ],
+   "pusat_mm": [
+    94.0,
+    146.75,
+    -16.25
+   ],
+   "nama": "CAD_batrai_51"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 2,
+   "volume_mm3": 2.3023690335628295,
+   "kotak_mm": [
+    92.7893,
+    147.5,
+    19.7975,
+    95.2107,
+    148.0,
+    22.2188
+   ],
+   "pusat_mm": [
+    94.0,
+    147.75,
+    21.0082
+   ],
+   "nama": "CAD_batrai_52"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 3,
+   "volume_mm3": 208823.57915136596,
+   "kotak_mm": [
+    83.0,
+    -0.0,
+    -32.5,
+    105.0,
+    147.5,
+    32.5
+   ],
+   "pusat_mm": [
+    94.0,
+    73.0154,
+    0.0
+   ],
+   "nama": "CAD_Battery_Cell_06"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 4,
+   "volume_mm3": 22.19156114432162,
+   "kotak_mm": [
+    92.1207,
+    147.5,
+    -18.4271,
+    95.8793,
+    149.5,
+    -14.6684
+   ],
+   "pusat_mm": [
+    94.0,
+    148.5,
+    -16.5477
+   ],
+   "nama": "CAD_batrai_53"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 5,
+   "volume_mm3": 22.191561144321668,
+   "kotak_mm": [
+    92.1207,
+    147.5,
+    14.5157,
+    95.8793,
+    149.5,
+    18.2744
+   ],
+   "pusat_mm": [
+    94.0,
+    148.5,
+    16.395
+   ],
+   "nama": "CAD_batrai_54"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 6,
+   "volume_mm3": 102.7581611899891,
+   "kotak_mm": [
+    92.1207,
+    146.0,
+    6.7337,
+    95.8793,
+    147.5,
+    25.7663
+   ],
+   "pusat_mm": [
+    94.0,
+    146.75,
+    16.25
+   ],
+   "nama": "CAD_batrai_55"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 7,
+   "volume_mm3": 29.842793509322533,
+   "kotak_mm": [
+    84.679,
+    146.0,
+    -4.5271,
+    87.0046,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    85.8418,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_56"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 8,
+   "volume_mm3": 29.842793509322725,
+   "kotak_mm": [
+    100.9954,
+    146.0,
+    -4.5271,
+    103.321,
+    147.5,
+    4.5271
+   ],
+   "pusat_mm": [
+    102.1582,
+    146.75,
+    0.0
+   ],
+   "nama": "CAD_batrai_57"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 9,
+   "volume_mm3": 2.302369033564241,
+   "kotak_mm": [
+    92.7893,
+    147.5,
+    -22.2188,
+    95.2107,
+    148.0,
+    -19.7975
+   ],
+   "pusat_mm": [
+    94.0,
+    147.75,
+    -21.0082
+   ],
+   "nama": "CAD_batrai_58"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 10,
+   "volume_mm3": 2.3023690335628255,
+   "kotak_mm": [
+    92.7893,
+    147.5,
+    -12.7025,
+    95.2107,
+    148.0,
+    -10.2812
+   ],
+   "pusat_mm": [
+    94.0,
+    147.75,
+    -11.4918
+   ],
+   "nama": "CAD_batrai_59"
+  },
+  {
+   "komponen": "batrai",
+   "jalur": "batrai",
+   "solid": 11,
+   "volume_mm3": 2.3023690335628233,
+   "kotak_mm": [
+    92.7893,
+    147.5,
+    10.2812,
+    95.2107,
+    148.0,
+    12.7025
+   ],
+   "pusat_mm": [
+    94.0,
+    147.75,
+    11.4918
+   ],
+   "nama": "CAD_batrai_60"
+  },
+  {
+   "komponen": "BOX BATERAI",
+   "jalur": "BOX BATERAI",
+   "solid": 1,
+   "volume_mm3": 1044456.4554861303,
+   "kotak_mm": [
+    -172.0,
+    -2.0,
+    -104.5,
+    172.0,
+    196.0,
+    104.5
+   ],
+   "pusat_mm": [
+    2.765,
+    89.9389,
+    -0.8708
+   ],
+   "nama": "CAD_BOX_BATERAI_01"
+  },
+  {
+   "komponen": "BOX BATERAI-Boss-Extrude26",
+   "jalur": "BOX BATERAI-Boss-Extrude26",
+   "solid": 1,
+   "volume_mm3": 60630.3539967079,
+   "kotak_mm": [
+    -152.0,
+    194.0129,
+    -52.5247,
+    152.0,
+    196.5178,
+    47.4841
+   ],
+   "pusat_mm": [
+    0.0,
+    195.2659,
+    -2.6241
+   ],
+   "nama": "CAD_BOX_BATERAI_Boss_Extrude26_01"
+  },
+  {
+   "komponen": "Sok drat luar PVC ts 1 In",
+   "jalur": "Sok drat luar PVC ts 1 In",
+   "solid": 1,
+   "volume_mm3": 7246.244059151125,
+   "kotak_mm": [
+    -14.6647,
+    171.0,
+    -91.2,
+    14.6647,
+    211.0,
+    -65.8
+   ],
+   "pusat_mm": [
+    -0.0034,
+    189.4409,
+    -78.4998
+   ],
+   "nama": "CAD_Sok_drat_luar_PVC_ts_1_In_01"
+  },
+  {
+   "komponen": "Sok drat luar PVC ts 1 In",
+   "jalur": "Sok drat luar PVC ts 1 In",
+   "solid": 1,
+   "volume_mm3": 7246.244059151128,
+   "kotak_mm": [
+    -143.7209,
+    171.0,
+    -92.3543,
+    -114.9171,
+    211.0,
+    -64.6457
+   ],
+   "pusat_mm": [
+    -129.3223,
+    189.4409,
+    -78.4992
+   ],
+   "nama": "CAD_Sok_drat_luar_PVC_ts_1_In_02"
+  },
+  {
+   "komponen": "karet 1 in",
+   "jalur": "karet 1 in",
+   "solid": 1,
+   "volume_mm3": 200.8655802888983,
+   "kotak_mm": [
+    -142.319,
+    201.0,
+    -91.5,
+    -116.319,
+    202.0,
+    -65.5
+   ],
+   "pusat_mm": [
+    -129.319,
+    201.5,
+    -78.5
+   ],
+   "nama": "CAD_karet_1_in_01"
+  },
+  {
+   "komponen": "Dop Drat dalam 1 in",
+   "jalur": "Dop Drat dalam 1 in",
+   "solid": 1,
+   "volume_mm3": 3842.833581629018,
+   "kotak_mm": [
+    -142.019,
+    202.0,
+    -91.2,
+    -116.619,
+    216.0,
+    -65.8
+   ],
+   "pusat_mm": [
+    -129.3243,
+    210.0266,
+    -78.5009
+   ],
+   "nama": "CAD_Dop_Drat_dalam_1_in_01"
+  },
+  {
+   "komponen": "karet 1 in",
+   "jalur": "karet 1 in",
+   "solid": 1,
+   "volume_mm3": 200.8655802888984,
+   "kotak_mm": [
+    -13.0,
+    201.0,
+    -91.5,
+    13.0,
+    202.0,
+    -65.5
+   ],
+   "pusat_mm": [
+    -0.0,
+    201.5,
+    -78.5
+   ],
+   "nama": "CAD_karet_1_in_02"
+  },
+  {
+   "komponen": "Dop Drat dalam 1 in",
+   "jalur": "Dop Drat dalam 1 in",
+   "solid": 1,
+   "volume_mm3": 3842.833581629018,
+   "kotak_mm": [
+    -12.7,
+    202.0,
+    -91.2,
+    12.7,
+    216.0,
+    -65.8
+   ],
+   "pusat_mm": [
+    -0.0054,
+    210.0266,
+    -78.4999
+   ],
+   "nama": "CAD_Dop_Drat_dalam_1_in_02"
+  }
+ ]
+}

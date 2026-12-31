@@ -1,0 +1,371 @@
+{
+ "jumlah_sentuhan": 207,
+ "jumlah_kontak": 31,
+ "bagian": {
+  "Battery_Cell_01": "RUANG",
+  "Battery_Cell_02": "RUANG",
+  "Battery_Cell_03": "RUANG",
+  "Battery_Cell_04": "RUANG",
+  "Battery_Cell_05": "RUANG",
+  "Battery_Cell_06": "RUANG",
+  "Cu_Floor": "KOTAK",
+  "Cu_Outer_Left": "KOTAK",
+  "Cu_Outer_Right": "KOTAK",
+  "Cu_Outer_Front": "KOTAK",
+  "Cu_Outer_Rear": "KOTAK",
+  "Cu_Inner_Left": "KOTAK",
+  "Cu_Inner_Right": "KOTAK",
+  "Cu_Inner_Front": "KOTAK",
+  "Cu_Inner_Rear": "KOTAK",
+  "Cu_Partition_Front": "KOTAK",
+  "Cu_Partition_Rear": "KOTAK",
+  "Cu_Ring_Top": "KOTAK",
+  "Cu_Wick_Tube_01": "KOTAK",
+  "Cu_Wick_Tube_02": "KOTAK",
+  "Cu_Wick_Tube_03": "KOTAK",
+  "Cu_Lid": "TUTUP",
+  "Air_Gap_12": "RUANG",
+  "Air_Gap_23": "RUANG",
+  "Air_Gap_34": "RUANG",
+  "Air_Gap_45": "RUANG",
+  "Air_Gap_56": "RUANG",
+  "Air_End_Left": "RUANG",
+  "Air_End_Right": "RUANG",
+  "Air_Side_Front": "RUANG",
+  "Air_Side_Rear": "RUANG",
+  "Air_Headspace": "RUANG",
+  "Air_Lid_Slot": "RUANG",
+  "Air_Evap_Front_A": "KOTAK",
+  "Air_Evap_Front_B": "KOTAK",
+  "Air_Evap_Front_C": "KOTAK",
+  "Air_Comp_Front_A": "KOTAK",
+  "Air_Comp_Front_B": "KOTAK",
+  "Air_Evap_Rear_A": "KOTAK",
+  "Air_Evap_Rear_B": "KOTAK",
+  "Air_Evap_Rear_C": "KOTAK",
+  "Air_Comp_Rear_A": "KOTAK",
+  "Air_Comp_Rear_B": "KOTAK",
+  "Air_Evap_End": "KOTAK",
+  "Air_Comp_End": "KOTAK",
+  "Air_Tube_01": "KOTAK",
+  "Air_Tube_02": "KOTAK",
+  "Air_Tube_03": "KOTAK",
+  "Air_Partition_Hole": "KOTAK"
+ },
+ "kontak": [
+  {
+   "a": "Battery_Cell_01",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Battery_Cell_02",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Battery_Cell_03",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Battery_Cell_04",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Battery_Cell_05",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Battery_Cell_06",
+   "b": "Cu_Floor",
+   "luas_mm2": 1430.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Gap_12",
+   "luas_mm2": 1235.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Gap_23",
+   "luas_mm2": 1235.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Gap_34",
+   "luas_mm2": 1235.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Gap_45",
+   "luas_mm2": 1235.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Gap_56",
+   "luas_mm2": 1235.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_End_Left",
+   "luas_mm2": 1950.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_End_Right",
+   "luas_mm2": 3055.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Side_Front",
+   "luas_mm2": 6080.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Floor",
+   "b": "Air_Side_Rear",
+   "luas_mm2": 6080.0,
+   "bidang": [
+    "y=0"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Inner_Left",
+   "b": "Air_End_Left",
+   "luas_mm2": 9490.0,
+   "bidang": [
+    "x=-152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Left",
+   "b": "Air_Side_Front",
+   "luas_mm2": 2920.0,
+   "bidang": [
+    "x=-152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Left",
+   "b": "Air_Side_Rear",
+   "luas_mm2": 2920.0,
+   "bidang": [
+    "x=-152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Left",
+   "b": "Air_Headspace",
+   "luas_mm2": 5040.0,
+   "bidang": [
+    "x=-152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Right",
+   "b": "Air_End_Right",
+   "luas_mm2": 9490.0,
+   "bidang": [
+    "x=152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Right",
+   "b": "Air_Side_Front",
+   "luas_mm2": 2920.0,
+   "bidang": [
+    "x=152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Right",
+   "b": "Air_Side_Rear",
+   "luas_mm2": 2920.0,
+   "bidang": [
+    "x=152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Right",
+   "b": "Air_Headspace",
+   "luas_mm2": 5040.0,
+   "bidang": [
+    "x=152"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Front",
+   "b": "Air_Side_Front",
+   "luas_mm2": 44384.0,
+   "bidang": [
+    "z=-52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Front",
+   "b": "Air_Headspace",
+   "luas_mm2": 14592.0,
+   "bidang": [
+    "z=-52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Rear",
+   "b": "Air_Side_Rear",
+   "luas_mm2": 44384.0,
+   "bidang": [
+    "z=52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Inner_Rear",
+   "b": "Air_Headspace",
+   "luas_mm2": 14592.0,
+   "bidang": [
+    "z=52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Ring_Top",
+   "b": "Cu_Lid",
+   "luas_mm2": 1008.0,
+   "bidang": [
+    "x=-152",
+    "x=152",
+    "z=-52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 250.0
+  },
+  {
+   "a": "Cu_Ring_Top",
+   "b": "Air_Lid_Slot",
+   "luas_mm2": 628.0,
+   "bidang": [
+    "x=-152",
+    "x=152",
+    "z=52.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Lid",
+   "b": "Air_Headspace",
+   "luas_mm2": 30400.0,
+   "bidang": [
+    "y=194"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  },
+  {
+   "a": "Cu_Lid",
+   "b": "Air_Lid_Slot",
+   "luas_mm2": 608.0,
+   "bidang": [
+    "z=47.5"
+   ],
+   "cara": "kontak",
+   "tcc_W_m2K": 100000.0
+  }
+ ]
+}

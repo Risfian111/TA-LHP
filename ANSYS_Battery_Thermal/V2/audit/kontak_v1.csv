@@ -1,0 +1,21 @@
+﻿Pasangan,Benda_kontak,Benda_target,y_mm,Luas_mm2,TCC_W_m2K,Otomatis
+Contact Region,Battery_Cell_01,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 2,Battery_Cell_02,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 3,Battery_Cell_03,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 4,Battery_Cell_04,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 5,Battery_Cell_05,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 6,Battery_Cell_06,Evaporator_Floor,0.0,1430.0,250,False
+Contact Region 7,Evaporator_Wall_Lower,Evaporator_Floor,-0.0,4040.0,100000,False
+Contact Region 8,Evaporator_Wall_Upper,Evaporator_Top,194.0,4040.0,100000,False
+Contact Region 9,Evaporator_Floor,Air_Chamber_Lower,0.0,23862.0,250,False
+Contact Region 10,Air_Above_Cell_01,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 11,Air_Above_Cell_02,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 12,Air_Above_Cell_03,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 13,Air_Above_Cell_04,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 14,Air_Above_Cell_05,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 15,Air_Above_Cell_06,Evaporator_Top,194.0,1430.0,100000,False
+Contact Region 16,Evaporator_Top,Air_Chamber_Upper,194.0,23862.0,100000,False
+Contact Region 17,Jacket_L_Lower,Evaporator_Floor,-0.0,26446.7,100000,False
+Contact Region 18,Jacket_L_Upper,Evaporator_Top,194.0,26446.7,100000,False
+Contact Region 19,Jacket_R_Lower,Evaporator_Floor,0.0,9489.3,100000,False
+Contact Region 20,Jacket_R_Upper,Evaporator_Top,194.0,9489.3,100000,False

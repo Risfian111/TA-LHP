@@ -1,0 +1,12 @@
+Uji,Status,Nilai
+Kolom dan baris sama dengan masukan V1,PASS,1242
+Selisih terbesar terhadap masukan V1 (relatif),PASS,4.54747350886464e-12
+CSV yang dipakai solver sama dengan hasil hitung,PASS,4.54747350886464e-12
+Panas sama di enam sel (seri),PASS,0
+P = I^2 R,PASS,0.452583076
+q V = P,PASS,2167.75110642782
+Panas bukan V x I (energi panas / energi keluaran),PASS,0.0126037004756363
+Panas = 6 R I_rms^2 t,PASS,2670.48148170689
+Resistor teramati dari V/I = metadata (2),PASS,1.90232233629024
+S02_A ditolak sebagai PENDING_DATA,PASS,NaN
+S03_A ditolak sebagai PENDING_DATA,PASS,NaN

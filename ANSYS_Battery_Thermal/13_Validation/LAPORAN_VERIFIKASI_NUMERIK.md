@@ -86,6 +86,29 @@ Dua pemeriksaan 3D mendukung penjelasan ini:
 1. Hantaran tepi setara FEM 8 mm yang disuntikkan ke FVM memberi kenaikan rata-rata S01_A 0,566 K, mendekati hasil FEM 3D 0,560 K. Tanpa suntikan, FVM memberi 0,646 K. Efek tepi menjelaskan sekitar 93% selisih.
 2. Dengan [koreksi tepi yang konvergen](tepi_2D_koreksi.csv), kenaikan puncak S01_A pada grid 12, 8 dan 5 mm menjadi 0,725, 0,726 dan 0,727 K.
 
+### FEM Python pada mesh ANSYS
+
+`fem_mesh_ansys.py` membaca simpul, elemen, pasangan kontak, dan permukaan konveksi dari `ds.dat`, lalu menyelesaikannya tanpa ANSYS. Kode ini diperiksa terhadap dua run ANSYS S01_A yang ada, dengan langkah waktu yang sama.
+
+| Run ANSYS | Hantaran kontak yang dipakai | Titik waktu | Beda terbesar suhu maksimum (K) |
+|---|---|---:|---:|
+| `study2`, selesai | 8,94 × 10⁶ W/m²K pada semua kontak | 252 | 0,0015 |
+| `Battery_Pack_Thermal`, berhenti pada 176 s | 250 dan 100.000 W/m²K | 177 | 0,0010 |
+
+**`study2` tidak sah sebagai hasil S01_A.** Nilai kontak manual tidak tertulis pada input solvernya. Setelah kodenya terperiksa, kontak yang benar dihitung pada mesh yang sama, 97.186 simpul dan langkah 5 s.
+
+| Kasus | Kontak udara–lantai (W/m²K) | Puncak ΔT (K) | ΔT rata-rata akhir (K) | ΔT evaporator akhir (K) |
+|---|---:|---:|---:|---:|
+| FEM, kontak acuan | 100.000 | 0,687 | 0,563 | 0,205 |
+| FEM, udara–lantai disamakan dengan sel–lantai | 250 | 0,727 | 0,629 | 0,164 |
+| FVM 5 mm | 100.000 | 0,732 | 0,644 | 0,155 |
+| FVM 5 mm | 250 | 0,732 | 0,645 | 0,155 |
+| FVM 5 mm, koreksi tepi | 100.000 | 0,727 | 0,635 | 0,161 |
+
+Kontak acuan pada mesh 6 mm mengulang efek tepi yang dijelaskan di atas. Pada [FEM terstruktur](../17_Test_Logs/python_fem_udara_lantai_250.log) 12 dan 8 mm dengan langkah 10 s, puncaknya 0,6804 dan 0,6818 K. Nilai yang hampir sama antarmesh itu tetap terlalu rendah, jadi studi mesh kasar tidak menampakkan biasnya. Dengan 250 W/m²K, puncaknya 0,7209 dan 0,7206 K. Kontak udara–lantai 250 W/m²K menghilangkannya. Hasil FEM kemudian berbeda 0,1% pada puncak dan 0,8% pada rata-rata akhir terhadap FVM dengan koreksi tepi. Pada FVM, perubahan kontak itu menggeser suhu sel kurang dari 0,05%. Karena itu skrip ANSYS memakai 250 W/m²K. Hasil produksi FVM tidak diubah.
+
+Data: [riwayat FEM](../11_Simulation_Results/Python_FEM_mesh_ANSYS), [log `study2`](../17_Test_Logs/python_fem_mesh_ansys_study2.log), dan [log kontak manual](../17_Test_Logs/python_fem_mesh_ansys_kontak_manual.log).
+
 ### Bias hasil produksi akibat tepi
 
 | Skenario | Grid (mm) | Puncak tanpa / dengan koreksi (K) | Rata-rata akhir tanpa / dengan koreksi (K) |

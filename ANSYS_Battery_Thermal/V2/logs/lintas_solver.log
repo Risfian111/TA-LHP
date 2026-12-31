@@ -1,0 +1,16 @@
+FEM Python V1 terhadap ANSYS V1                Maksimum sel          RMSE 0.00131 MAE 0.00126 MBE 0.00117 maks 0.00160 puncak -0.00057 (0.0 s) PASS
+FEM Python V1 terhadap ANSYS V1                Rata-rata sel         RMSE 0.00109 MAE 0.00106 MBE 0.00095 maks 0.00132 puncak -0.00072 (-30.0 s) PASS
+FEM Python V1 terhadap ANSYS V1                Rata-rata evaporator  RMSE 0.00026 MAE 0.00023 MBE 0.00023 maks 0.00038 puncak 0.00031 (0.0 s) PASS
+FVM Python V1 terhadap ANSYS V1                Maksimum sel          RMSE 0.00209 MAE 0.00163 MBE 0.00039 maks 0.00538 puncak 0.00488 (0.0 s) PASS
+FVM Python V1 terhadap ANSYS V1                Rata-rata sel         RMSE 0.00671 MAE 0.00514 MBE 0.00471 maks 0.01403 puncak 0.01337 (0.0 s) PASS
+FVM Python V1 terhadap ANSYS V1                Rata-rata evaporator  RMSE 0.00505 MAE 0.00416 MBE -0.00416 maks 0.00870 puncak -0.00870 (0.0 s) PASS
+FVM V2 pada model V1 terhadap ANSYS V1         Maksimum sel          RMSE 0.00153 MAE 0.00126 MBE -0.00022 maks 0.00363 puncak 0.00327 (0.0 s) PASS
+FVM V2 pada model V1 terhadap ANSYS V1         Rata-rata sel         RMSE 0.00560 MAE 0.00430 MBE 0.00384 maks 0.01188 puncak 0.01134 (0.0 s) PASS
+FVM V2 pada model V1 terhadap ANSYS V1         Rata-rata evaporator  RMSE 0.00437 MAE 0.00360 MBE -0.00360 maks 0.00748 puncak -0.00748 (0.0 s) PASS
+FEM V2 pada model V1 terhadap ANSYS V1         Maksimum sel          RMSE 0.00129 MAE 0.00120 MBE -0.00116 maks 0.00199 puncak 0.00022 (0.0 s) PASS
+FEM V2 pada model V1 terhadap ANSYS V1         Rata-rata sel         RMSE 0.00258 MAE 0.00201 MBE 0.00137 maks 0.00595 puncak 0.00573 (0.0 s) PASS
+FEM V2 pada model V1 terhadap ANSYS V1         Rata-rata evaporator  RMSE 0.00230 MAE 0.00193 MBE -0.00193 maks 0.00380 puncak -0.00380 (0.0 s) PASS
+FEM V2 M04 terhadap FVM V2 M05                 Maksimum sel          RMSE 0.00060 MAE 0.00042 MBE -0.00041 maks 0.00142 puncak -0.00123 (0.0 s) PASS
+FEM V2 M04 terhadap FVM V2 M05                 Rata-rata sel         RMSE 0.00108 MAE 0.00084 MBE -0.00084 maks 0.00210 puncak -0.00196 (0.0 s) PASS
+FEM V2 M04 terhadap FVM V2 M05                 Rata-rata evaporator  RMSE 0.00075 MAE 0.00060 MBE 0.00060 maks 0.00139 puncak 0.00139 (0.0 s) PASS
+ANSYS V2                                       Semua besaran         RMSE  MAE  MBE  maks  puncak  ( s) NOT_RUN

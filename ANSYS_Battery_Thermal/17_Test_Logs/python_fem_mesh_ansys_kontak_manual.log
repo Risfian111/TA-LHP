@@ -1,0 +1,65 @@
+Contact Region     TCC          250 W/m2K manual
+Contact Region 2   TCC          250 W/m2K manual
+Contact Region 3   TCC          250 W/m2K manual
+Contact Region 4   TCC          250 W/m2K manual
+Contact Region 5   TCC          250 W/m2K manual
+Contact Region 6   TCC          250 W/m2K manual
+Contact Region 7   TCC       100000 W/m2K manual
+Contact Region 8   TCC       100000 W/m2K manual
+Contact Region 9   TCC       100000 W/m2K manual
+Contact Region 10  TCC       100000 W/m2K manual
+Contact Region 11  TCC       100000 W/m2K manual
+Contact Region 12  TCC       100000 W/m2K manual
+Contact Region 13  TCC       100000 W/m2K manual
+Contact Region 14  TCC       100000 W/m2K manual
+Contact Region 15  TCC       100000 W/m2K manual
+Contact Region 16  TCC       100000 W/m2K manual
+Contact Region 17  TCC       100000 W/m2K manual
+Contact Region 18  TCC       100000 W/m2K manual
+Contact Region 19  TCC       100000 W/m2K manual
+Contact Region 20  TCC       100000 W/m2K manual
+simpul 97186, luas luar 0.290884 m2, perakitan 5 s
+  Contact Region     Battery_Cell_01        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 2   Battery_Cell_02        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 3   Battery_Cell_03        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 4   Battery_Cell_04        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 5   Battery_Cell_05        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 6   Battery_Cell_06        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 7   Evaporator_Wall_Lower  -> Evaporator_Floor       y=  -0.0 mm luas 0.004040 m2, titik di luar target 0
+  Contact Region 8   Evaporator_Wall_Upper  -> Evaporator_Top         y= 194.0 mm luas 0.004040 m2, titik di luar target 0
+  Contact Region 9   Evaporator_Floor       -> Air_Chamber_Lower      y=   0.0 mm luas 0.023862 m2, titik di luar target 977
+  Contact Region 10  Air_Above_Cell_01      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 11  Air_Above_Cell_02      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 12  Air_Above_Cell_03      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 13  Air_Above_Cell_04      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 14  Air_Above_Cell_05      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 15  Air_Above_Cell_06      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 16  Evaporator_Top         -> Air_Chamber_Upper      y= 194.0 mm luas 0.023862 m2, titik di luar target 977
+  Contact Region 17  Jacket_L_Lower         -> Evaporator_Floor       y=  -0.0 mm luas 0.026447 m2, titik di luar target 0
+  Contact Region 18  Jacket_L_Upper         -> Evaporator_Top         y= 194.0 mm luas 0.026447 m2, titik di luar target 0
+  Contact Region 19  Jacket_R_Lower         -> Evaporator_Floor       y=   0.0 mm luas 0.009489 m2, titik di luar target 0
+  Contact Region 20  Jacket_R_Upper         -> Evaporator_Top         y= 194.0 mm luas 0.009489 m2, titik di luar target 0
+  50/177 t=48.6 its=0 4 s
+  100/177 t=98.6 its=2532 14 s
+  150/177 t=148.6 its=4987 23 s
+{
+ "simpul": 97186,
+ "langkah": 177,
+ "iterasi": 6027,
+ "waktu_s": 26.9,
+ "E_bangkit_J": 259.04501029719233,
+ "E_simpan_J": 258.8856305479808,
+ "E_keluar_J": 0.1593073600888913,
+ "sisa_relatif": 2.794461185660104e-07,
+ "E_sel_J": 240.49578420902742,
+ "E_tembaga_J": 18.128866430143187,
+ "Q_kontak_sel_akhir_W": {
+  "Battery_Cell_01": 0.010307972803032167,
+  "Battery_Cell_02": 0.009382704294943511,
+  "Battery_Cell_03": 0.009282574029430867,
+  "Battery_Cell_04": 0.00935100681915494,
+  "Battery_Cell_05": 0.009596952030446101,
+  "Battery_Cell_06": 0.010377968103316697
+ }
+}
+Suhu maksimum model: beda terbesar Python - ANSYS 0.000951 K dari kenaikan puncak ANSYS 0.085090 K (1.117%), 177 titik

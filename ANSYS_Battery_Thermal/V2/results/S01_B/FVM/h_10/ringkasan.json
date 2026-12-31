@@ -1,0 +1,53 @@
+{
+ "solver": "FVM Python, bukan ANSYS",
+ "volume_kendali": 152655,
+ "titik_grid": 225500,
+ "grid": [
+  99,
+  40,
+  54
+ ],
+ "mutu_min": 0.07984052451020417,
+ "mutu_rata": 0.516341909535468,
+ "rasio_aspek_maks": 8.534320929595303,
+ "rasio_ukuran_maks": 7.258866666667273,
+ "dt_s": 4.9910923694779115,
+ "langkah": 249,
+ "waktu_hitung_s": 96.6,
+ "iterasi_total": 1849,
+ "T0_C": 20.71,
+ "durasi_s": 1242.782,
+ "kenaikan_maks_K": 0.7312588866203276,
+ "T_maks_C": 21.44125888662033,
+ "t_maks_s": 1167.9156144578312,
+ "sel_terpanas": 3,
+ "hotspot_mm": [
+  -26.53,
+  131.32,
+  3.67
+ ],
+ "kenaikan_maks_akhir_K": 0.7106516075924603,
+ "kenaikan_rata_akhir_K": 0.6366941360831433,
+ "kenaikan_evaporator_akhir_K": 0.11252103124029489,
+ "beda_antarsel_akhir_K": 0.03781566346932408,
+ "beda_dalam_sel_maks_K": 0.23734520218933852,
+ "fluks_dasar_rata_akhir_Wm2": 73.67646068335272,
+ "fluks_dasar_maks_akhir_Wm2": 78.93472411891214,
+ "E_sumber_J": 2670.48148170689,
+ "E_sel_J": 1925.6610955342876,
+ "E_evaporator_J": 430.5942322038219,
+ "E_udara_J": 2.2623205201757703,
+ "E_lingkungan_J": 109.89699156839652,
+ "E_pendingin_J": 202.06688908288757,
+ "sisa_energi_maks_relatif": 1.7675718648289903e-08,
+ "massa_sel_kg": 2.7346004399999995,
+ "massa_tembaga_kg": 9.93971140172306,
+ "luas_luar_m2": 0.29088400000000003,
+ "skenario": "S01_B",
+ "level": "M02",
+ "perubahan": {
+  "pendinginan": "B",
+  "batas.h_lhp_W_m2K": 10.0
+ },
+ "detail_terminal_kabel": false
+}

@@ -1,0 +1,28 @@
+{
+ "simpul": 97186,
+ "langkah": 249,
+ "iterasi": 22815,
+ "waktu_s": 124.4,
+ "E_bangkit_J": 2670.5996029155012,
+ "E_simpan_J": 2461.589496776888,
+ "E_keluar_J": 209.00781653827335,
+ "sisa_relatif": 8.573356849288788e-07,
+ "E_sel_J": 1701.4077453076793,
+ "E_tembaga_J": 756.3422465701607,
+ "Q_kontak_sel_akhir_W": {
+  "Battery_Cell_01": 0.031053585762748734,
+  "Battery_Cell_02": 0.030562286499472464,
+  "Battery_Cell_03": 0.03071973559314884,
+  "Battery_Cell_04": 0.030638492695729023,
+  "Battery_Cell_05": 0.031046579556521365,
+  "Battery_Cell_06": 0.030978519873363083
+ },
+ "TCC_sel": 250.0,
+ "TCC_lain": 100000.0,
+ "TCC_udara_lantai": 100000.0,
+ "kenaikan_maks_K": 0.687156746574491,
+ "waktu_maks_s": 1162.9245220883533,
+ "sel_maks": 3,
+ "kenaikan_rata_akhir_K": 0.5625477463946424,
+ "kenaikan_evaporator_akhir_K": 0.2052728459595876
+}

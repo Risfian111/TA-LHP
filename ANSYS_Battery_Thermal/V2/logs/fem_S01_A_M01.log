@@ -1,0 +1,58 @@
+M01: 174336 elemen, 182965 simpul, perakitan 4 s
+  50/249 t=250 s, iterasi 12, 13 s
+  100/249 t=499 s, iterasi 9, 23 s
+  150/249 t=749 s, iterasi 7, 31 s
+  200/249 t=998 s, iterasi 6, 38 s
+{
+ "solver": "FEM Python heksahedral, bukan ANSYS",
+ "elemen": 174336,
+ "simpul": 182965,
+ "jacobian_terskala_min": 0.6960232854539913,
+ "jacobian_terskala_rata": 0.963559461205247,
+ "sudut_min_derajat": 44.108816022345984,
+ "mutu_min": 0.029974091346529494,
+ "mutu_rata": 0.4627215403575987,
+ "rasio_aspek_maks": 21.538296695898197,
+ "mutu_di_bawah_0p1_persen": 2.858847283406755,
+ "dt_s": 4.9910923694779115,
+ "langkah": 249,
+ "waktu_hitung_s": 46.3,
+ "waktu_siap_s": 0.8,
+ "iterasi_total": 2192,
+ "tingkat_multigrid": [
+  182965,
+  86332,
+  43058,
+  11307,
+  2197
+ ],
+ "T0_C": 20.71,
+ "durasi_s": 1242.782,
+ "kenaikan_maks_K": 0.729250793538983,
+ "T_maks_C": 21.439250793538985,
+ "t_maks_s": 1167.9156144578312,
+ "sel_terpanas": 3,
+ "hotspot_mm": [
+  -29.0,
+  135.57,
+  6.45
+ ],
+ "kenaikan_maks_akhir_K": 0.7086883456608497,
+ "kenaikan_rata_akhir_K": 0.6337209170014155,
+ "kenaikan_evaporator_akhir_K": 0.15767257271303237,
+ "beda_antarsel_akhir_K": 0.03728350181051354,
+ "beda_dalam_sel_maks_K": 0.28369190628665564,
+ "fluks_dasar_rata_akhir_Wm2": 62.78763294577381,
+ "E_sumber_J": 2670.48148170689,
+ "E_sel_J": 1916.6686893070264,
+ "E_evaporator_J": 602.9190979003673,
+ "E_udara_J": 3.4098523037373534,
+ "E_lingkungan_J": 147.48382539351007,
+ "sisa_energi_maks_relatif": 6.291842493659109e-09,
+ "massa_sel_kg": 2.73460044,
+ "massa_tembaga_kg": 9.932124553838797,
+ "luas_luar_m2": 0.2908839999999999,
+ "skenario": "S01_A",
+ "level": "M01",
+ "perubahan": {}
+}

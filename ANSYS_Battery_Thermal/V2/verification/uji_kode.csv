@@ -1,0 +1,16 @@
+﻿Uji,Solver,Besaran,Hasil,Acuan,Selisih,Batas,Satuan,Status
+Peluruhan ortotropik 3D,FVM,"amplitudo pada t = 0,7/lambda",0.5029221,0.50256588,0.000356,0.005,-,PASS
+Peluruhan ortotropik 3D,FEM,"amplitudo pada t = 0,7/lambda",0.50199167,0.50256588,0.000574,0.01,-,PASS
+Uji tambal medan linear,FEM,residu simpul dalam / fluks elemen,5.4319624e-13,0,5.43e-13,1e-06,-,PASS
+Uji tambal medan linear,FEM,galat fluks normal muka x+ relatif,2.0228264e-12,0,2.02e-12,1e-06,-,PASS
+Benda serbasama,FVM,kenaikan rata-rata setelah 1200 s,4.766081,4.7660317,4.93e-05,0.00238,K,PASS
+Benda serbasama,FVM,luas konveksi,0.290884,0.290884,5.55e-17,1e-09,m2,PASS
+Benda serbasama,FEM,kenaikan rata-rata setelah 1200 s,4.7660809,4.7660317,4.92e-05,0.00238,K,PASS
+Benda serbasama,FEM,luas konveksi,0.290884,0.290884,0,1e-09,m2,PASS
+Benda serbasama,FEM,kapasitas panas total,2847.0816,2847.0816,1.36e-12,0.00285,J/K,PASS
+Dua massa dengan kontak,FVM,kenaikan sel setelah 1200 s,5.0953491,5.0951753,0.000174,0.0102,K,PASS
+Dua massa dengan kontak,FVM,kenaikan tembaga setelah 1200 s,1.2352071,1.235284,7.69e-05,0.00247,K,PASS
+Dua massa dengan kontak,FEM,kenaikan sel setelah 1200 s,5.0952042,5.0953602,0.000156,0.0102,K,PASS
+Dua massa dengan kontak,FEM,kenaikan tembaga setelah 1200 s,1.2343929,1.2358762,0.00148,0.00247,K,PASS
+Pelat 1D tunak dengan sumber,FVM,orde ruang teramati,2,2,3.11e-11,0.1,-,PASS
+Pelat 1D tunak dengan sumber,FVM,"galat maksimum, 32 volume",0.001173753,0,0.00117,0.01,K,PASS

@@ -1,0 +1,68 @@
+Contact Region     TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 2   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 3   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 4   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 5   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 6   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 7   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 8   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 9   TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 10  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 11  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 12  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 13  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 14  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 15  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 16  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 17  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 18  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 19  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+Contact Region 20  TCC  8.93939e+06 W/m2K OTOMATIS, nilai manual TIDAK dipakai
+simpul 97186, luas luar 0.290884 m2, perakitan 5 s
+  Contact Region     Battery_Cell_01        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 2   Battery_Cell_02        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 3   Battery_Cell_03        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 4   Battery_Cell_04        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 5   Battery_Cell_05        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 6   Battery_Cell_06        -> Evaporator_Floor       y=   0.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 7   Evaporator_Wall_Lower  -> Evaporator_Floor       y=  -0.0 mm luas 0.004040 m2, titik di luar target 0
+  Contact Region 8   Evaporator_Wall_Upper  -> Evaporator_Top         y= 194.0 mm luas 0.004040 m2, titik di luar target 0
+  Contact Region 9   Evaporator_Floor       -> Air_Chamber_Lower      y=   0.0 mm luas 0.023862 m2, titik di luar target 977
+  Contact Region 10  Air_Above_Cell_01      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 11  Air_Above_Cell_02      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 12  Air_Above_Cell_03      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 13  Air_Above_Cell_04      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 14  Air_Above_Cell_05      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 15  Air_Above_Cell_06      -> Evaporator_Top         y= 194.0 mm luas 0.001430 m2, titik di luar target 0
+  Contact Region 16  Evaporator_Top         -> Air_Chamber_Upper      y= 194.0 mm luas 0.023862 m2, titik di luar target 977
+  Contact Region 17  Jacket_L_Lower         -> Evaporator_Floor       y=  -0.0 mm luas 0.026447 m2, titik di luar target 0
+  Contact Region 18  Jacket_L_Upper         -> Evaporator_Top         y= 194.0 mm luas 0.026447 m2, titik di luar target 0
+  Contact Region 19  Jacket_R_Lower         -> Evaporator_Floor       y=   0.0 mm luas 0.009489 m2, titik di luar target 0
+  Contact Region 20  Jacket_R_Upper         -> Evaporator_Top         y= 194.0 mm luas 0.009489 m2, titik di luar target 0
+  50/252 t=234.7 its=17950 46 s
+  100/252 t=484.7 its=35755 77 s
+  150/252 t=734.7 its=48405 101 s
+  200/252 t=984.7 its=55607 116 s
+  250/252 t=1234.7 its=65816 147 s
+{
+ "simpul": 97186,
+ "langkah": 252,
+ "iterasi": 66388,
+ "waktu_s": 149.2,
+ "E_bangkit_J": 2674.555212704007,
+ "E_simpan_J": 2430.4057408257536,
+ "E_keluar_J": 244.1500648027541,
+ "sisa_relatif": -2.2169088078318586e-07,
+ "E_sel_J": 1583.000550985201,
+ "E_tembaga_J": 843.3844925158213,
+ "Q_kontak_sel_akhir_W": {
+  "Battery_Cell_01": 0.0688799966625852,
+  "Battery_Cell_02": 0.0952994882350341,
+  "Battery_Cell_03": 0.07488887048177144,
+  "Battery_Cell_04": 0.06357587814818341,
+  "Battery_Cell_05": 0.05320247424326178,
+  "Battery_Cell_06": 0.05632466894550164
+ }
+}
+Akhir uji, Python / ANSYS: rata-rata sel 0.5234 / 0.5260 K, evaporator 0.2289 / 0.2275 K
+Suhu maksimum model: beda terbesar Python - ANSYS 0.001468 K dari kenaikan puncak ANSYS 0.665060 K (0.221%), 252 titik

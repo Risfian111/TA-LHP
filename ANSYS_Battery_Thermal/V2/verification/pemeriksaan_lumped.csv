@@ -1,0 +1,26 @@
+﻿Besaran,Nilai,Satuan,Catatan
+Arus puncak,10.637,A,
+Arus RMS seluruh durasi,9.46219,A,
+"Panas puncak per sel, I2R",0.452583,W,"R = 4 mOhm, asumsi"
+Sumber volumetrik puncak q = P/V,2167.75,W/m3,
+"Energi panas enam sel, integral I2R",2670.48,J,
+Kontrol: 6 R I_rms^2 t,2670.48,J,Harus sama dengan baris di atas
+Kapasitas panas enam sel,3024.47,J/K,rho V cp
+Kapasitas panas tembaga,3823.87,J/K,rho V cp
+Kapasitas panas udara,13.8833,J/K,Diabaikan pada model lumped
+Kenaikan sel bila adiabatik,0.882959,K,"Batas atas, tidak ada panas keluar dari sel"
+Kenaikan bila sel dan tembaga menyatu,0.389946,K,Batas bawah tanpa kehilangan ke lingkungan
+Resistansi kontak enam sel ke lantai,0.4662,K/W,1/(h A)
+Resistansi konduksi dalam sel,0.213237,K/W,"H/(3 k A), sumber merata"
+Konduktansi jalur udara,0.286356,W/K,"Sisi, ujung, dan atas"
+Konduktansi total sel ke evaporator,1.75816,W/K,
+Konduktansi luar h A,2.32707,W/K,
+Konstanta waktu sel ke evaporator,1720.24,s,"Sebanding dengan durasi uji 1243 s, jadi belum tunak"
+"Kenaikan rata-rata sel akhir, lumped 2 simpul",0.655329,K,"Model 3D: FEM 0.6403, FVM 0.6424"
+"Kenaikan evaporator akhir, lumped 2 simpul",0.140901,K,"Model 3D: FEM 0.1536, FVM 0.1522"
+
+Pemeriksaan,Status
+Energi: integral = RMS,PASS
+Lumped sel dalam 5% dari FEM 3D,PASS
+Lumped evaporator dalam 10% dari FEM 3D,PASS
+Hasil 3D di antara dua batas,PASS

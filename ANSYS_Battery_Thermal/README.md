@@ -2,9 +2,21 @@
 
 Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. Model memakai arus discharge terukur sebagai sumber panas dan geometri dari CAD.
 
-> **Status.** Semua hasil di folder ini berasal dari solver volume hingga (FVM) 3D dalam Python, **bukan ANSYS**. Skrip dan input ANSYS sudah disiapkan, tetapi belum ada hasil ANSYS yang disertakan. Menjalankannya memerlukan lisensi resmi. Model **belum tervalidasi** terhadap pengukuran suhu.
+> **Status.** Model terbaru ada di folder [V2](V2/documentation/PANDUAN_V2.md), dengan geometri dari CAD 29 Desember 2026. Hasil V2 berasal dari FEM dan FVM Python, dibandingkan dengan satu run ANSYS mesh 6 mm. Run ANSYS V1 `S01_A_20261230_234220` selesai dan lolos pemeriksaan, tetapi memakai geometri lama. Model **belum tervalidasi** terhadap pengukuran suhu.
 
-## Hasil utama
+## Model V2
+
+| Dokumen | Isi |
+|---|---|
+| [Panduan V2](V2/documentation/PANDUAN_V2.md) | Menjalankan di ANSYS, langkah manual, dan menghitung ulang |
+| [Audit V1](V2/documentation/LAPORAN_AUDIT_V1.md) | Pemeriksaan hasil ANSYS V1 dari berkas solver |
+| [Perubahan V1 ke V2](V2/documentation/LAPORAN_PERUBAHAN_V2.md) | Beda geometri, pengaruhnya, dan hal yang perlu diukur |
+| [Verifikasi V2](V2/documentation/LAPORAN_VERIFIKASI_V2.md) | Studi mesh, langkah waktu, energi, dan antarsolver |
+| [Draf subbab V2](V2/documentation/SUBBAB_SIMULASI_TERMAL_V2.md) | Bahan laporan |
+
+Kenaikan suhu maksimum S01-A pada V2 adalah 0,733 K (FEM), 0,734 K (FVM), dan 0,730 K (ANSYS, mesh 6 mm). Bagian di bawah ini menjelaskan V1.
+
+## Hasil utama V1
 
 | Skenario | Arus | Kenaikan suhu maksimum, tanpa pendinginan aktif | Dengan pendinginan parametrik |
 |---|---|---:|---:|
@@ -27,7 +39,9 @@ pip install -r requirements.txt
 python START_THERMAL_SIMULATION.py            # daftar perintah
 python START_THERMAL_SIMULATION.py skenario S01_A
 python START_THERMAL_SIMULATION.py semua      # semua tahap Python, sekitar 1-2 jam
-python START_THERMAL_SIMULATION.py ansys      # perlu ANSYS berlisensi resmi, belum teruji penuh
+python START_THERMAL_SIMULATION.py ansys S01_A  # model V1, perlu ANSYS berlisensi resmi
+python 18_Python_Solver/bandingkan_ansys.py <rekap.csv> <folder_keluaran>   # periksa hasil ANSYS
+python 18_Python_Solver/lihat_3d.py <ds.dat>   # penampil 3D hasil FEM Python, satu berkas HTML
 ```
 
 Input panas dibuat MATLAB R2025b dengan `04_MATLAB_Processing/GENERATE_THERMAL_INPUT.m`.
@@ -45,13 +59,16 @@ Input panas dibuat MATLAB R2025b dengan `04_MATLAB_Processing/GENERATE_THERMAL_I
 | `09_Mesh_Independence`, `10_Time_Step_Independence` | Studi grid dan langkah waktu |
 | `11_Simulation_Results` | Riwayat suhu, fluks, energi, dan kontur |
 | `12_Sensitivity_Analysis`, `13_Validation` | Sensitivitas, verifikasi, perbandingan NTC |
-| `14_Figures`, `15_Animations` | Grafik G01–G21 dan animasi MP4 |
+| `14_Figures`, `15_Animations` | Grafik G01–G22 dan animasi MP4 |
 | `16_Documentation` | Panduan, audit, bahan Bab 2–4 |
 | `17_Test_Logs`, `18_Python_Solver` | Log uji dan kode solver |
 
 ## Dokumen
 
 - [Bahan Bab 2, 3, dan 4](16_Documentation/BAHAN_BAB_2_3_4.md)
+- Berkas `.dat` untuk Mechanical APDL tidak disimpan di repo karena besar. Buat dengan `python V2/mechanical/BUILD_MECHANICAL_V2.py`
+- [Penampil 3D S01-A](11_Simulation_Results/Python_FEM_mesh_ANSYS/LIHAT_HASIL_3D_S01_A.html), buka di browser. Hasil FEM Python, bukan ANSYS
+- [Draf subbab ANSYS S01-A](16_Documentation/SUBBAB_ANSYS_S01_A.md), kolom ANSYS belum terisi
 - [Panduan penggunaan](16_Documentation/PANDUAN_PENGGUNAAN.md) dan [panduan ANSYS](16_Documentation/PANDUAN_ANSYS.md)
 - [Tabel audit data dan geometri](16_Documentation/TABEL_AUDIT.md)
 - [Verifikasi numerik](13_Validation/LAPORAN_VERIFIKASI_NUMERIK.md) dan [sensitivitas](12_Sensitivity_Analysis/LAPORAN_SENSITIVITAS.md)

@@ -1,0 +1,16 @@
+﻿Pemeriksaan,Status,Bukti
+Jumlah simpul dan elemen sama dengan mesh FEM,PASS,"182965 simpul, 174336 elemen padat, 24 benda"
+Nomor elemen unik dan semua simpul terpakai,PASS,total 188592 elemen
+Matriks konduksi + kontak + konveksi = FEM V2,PASS,selisih relatif maks 1.4e-08
+Matriks kapasitas panas = FEM V2,PASS,selisih relatif maks 5.7e-09
+Vektor panas per watt = FEM V2,PASS,selisih maks 2.7e-11
+"Volume sel 208,78 cm3",PASS,208.7800 cm3 per sel
+Kontak: muka kontak dan target berimpit,PASS,8 pasangan
+Kontak: normal kontak dan target keluar dari bendanya,PASS,"kaidah tangan kanan, sama dengan deck V1"
+Konveksi: normal SURF152 keluar,PASS,luas 0.290884 m2 (FEM 0.290884)
+Kontak: TCC dan luas,PASS,"dasar sel 1430.0 mm2 x 6, udara 23340.0 mm2, tutup 1008.0 mm2"
+"Kontak: bonded always, hanya termal",PASS,"KEYOPT(12)=5, KEYOPT(1)=2, KEYOPT(9)=1"
+Tabel panas = CSV masukan,PASS,"1242 titik, q maks 2167.75 W/m3"
+Panas dipasang pada enam sel saja,PASS,"BATTERY_CELL_01, BATTERY_CELL_02, ..."
+Komponen evaporator = semua benda tembaga,PASS,"tipe [7, 8, 9, 10, 11, 12, 13]"
+"Konveksi, suhu awal, waktu akhir, langkah",PASS,"h 8, T 20.71 C, T0 20.71 C, 1242.78 s, dt 5 s"

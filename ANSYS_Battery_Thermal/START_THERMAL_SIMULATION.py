@@ -6,7 +6,8 @@
   python START_THERMAL_SIMULATION.py skenario S01_A+T03_A
   python START_THERMAL_SIMULATION.py studi        grid, langkah waktu, sensitivitas, pendinginan
   python START_THERMAL_SIMULATION.py gambar       validasi, grafik, kontur, animasi
-  python START_THERMAL_SIMULATION.py ansys        ANSYS Workbench. Perlu lisensi ANSYS resmi. BELUM TERUJI penuh
+  python START_THERMAL_SIMULATION.py ansys S01_A  ANSYS Workbench, satu skenario. Perlu lisensi ANSYS resmi. Model V1, sudah berjalan untuk S01_A
+  python START_THERMAL_SIMULATION.py ansys        sama, semua skenario kelompok A dan B (berjam-jam)
 
 Masukan panas (05_Thermal_Inputs) dibuat MATLAB: jalankan 04_MATLAB_Processing/GENERATE_THERMAL_INPUT.m
 bila data atau THERMAL_CONFIG.m berubah. Log ada di 17_Test_Logs."""
@@ -45,7 +46,8 @@ def pictures():
     run("validasi", "validate.py"); run("grafik", "charts.py"); run("kontur", "contours.py", "kontur", *ALL); run("animasi", "contours.py", "animasi", *ALL)
 
 
-def ansys():
+def ansys(only=""):
+    if only and only not in ALL: sys.exit("Skenario tidak dikenal. Pilihan: " + ", ".join(ALL))
     roots = [os.environ[k] for k in sorted(os.environ) if k.startswith("AWP_ROOT")]
     exe = next((p for r in roots[::-1] for p in glob.glob(os.path.join(r, "Framework", "bin", "Win64", "RunWB2.exe"))), None)
     if not exe: sys.exit("ANSYS Workbench tidak ditemukan. Lihat 16_Documentation/PANDUAN_ANSYS.md")
@@ -53,9 +55,11 @@ def ansys():
     if input("Ketik YA bila lisensi Anda resmi: ").strip() != "YA": sys.exit("Dibatalkan.")
     if not os.path.exists(os.path.join(R, "01_Geometry", "BATTERY_PACK_THERMAL.scdoc")):
         sys.exit("Buat geometri lebih dahulu: powershell -File 01_Geometry/run_spaceclaim.ps1")
-    env = dict(os.environ, BT_ROOT=R, BT_MODE="solve,archive", BT_SIZE="6", BT_NAME="Battery_Pack_Thermal", BT_GROUPS="A,B")
+    name = "%s_%s" % (only or "Battery_Pack_Thermal", time.strftime("%Y%m%d_%H%M"))   # nama baru tiap run, proyek lama tidak ditimpa
+    env = dict(os.environ, BT_ROOT=R, BT_MODE="solve,archive", BT_SIZE="6", BT_NAME=name, BT_GROUPS=only[-1] if only else "A,B", BT_ONLY=only)
+    env.setdefault("BT_DT", "5")
     subprocess.call([exe, "-B", "-R", os.path.join(R, "06_ANSYS_Workbench", "build_project.wbjn")], env=env)
-    log = os.path.join(LOG, "workbench_Battery_Pack_Thermal.log"); txt = open(log).read() if os.path.exists(log) else "log tidak dibuat"
+    log = os.path.join(LOG, "workbench_%s.log" % name); txt = open(log).read() if os.path.exists(log) else "log tidak dibuat"
     print(txt); sys.exit(0 if "\nFAILED" not in txt and "DONE" in txt else 1)
 
 
@@ -65,6 +69,6 @@ if __name__ == "__main__":
     elif a == "skenario": scenarios(sys.argv[2].split("+") if len(sys.argv) > 2 else ALL)
     elif a == "studi": studies()
     elif a == "gambar": pictures()
-    elif a == "ansys": ansys()
+    elif a == "ansys": ansys(sys.argv[2] if len(sys.argv) > 2 else "")
     elif a == "semua": check(); scenarios(ALL); studies(); pictures()
     else: sys.exit(__doc__)

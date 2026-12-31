@@ -1,0 +1,50 @@
+﻿ID,Nama,Komponen,Material,Dimensi_kotak_mm,Volume_mm3,Massa_kg,Fungsi,Sumber_panas,Kontak_antarkomponen,Jumlah_muka_menyatu,Syarat_batas,Validitas_geometri
+1,Battery_Cell_01,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+2,Battery_Cell_02,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+3,Battery_Cell_03,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+4,Battery_Cell_04,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+5,Battery_Cell_05,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+6,Battery_Cell_06,RUANG,LFP_Cell_Effective,22 x 146 x 65,208780.000,0.45577,Sumber panas dan simpanan panas,"I2R, 0,4526 W pada arus puncak",Cu_Floor (250.0 W/m2K),5,-,Sesuai CAD
+7,Cu_Floor,KOTAK,Copper_Evaporator,344 x 2 x 209,143792.000,1.2845,"Menerima panas dari dasar sel, menyebarkannya ke dinding",0,Battery_Cell_01 (250.0 W/m2K); Battery_Cell_02 (250.0 W/m2K); Battery_Cell_03 (250.0 W/m2K); Battery_Cell_04 (250.0 W/m2K); Battery_Cell_05 (250.0 W/m2K); Battery_Cell_06 (250.0 W/m2K); Air_Gap_12 (250.0 W/m2K); Air_Gap_23 (250.0 W/m2K); Air_Gap_34 (250.0 W/m2K); Air_Gap_45 (250.0 W/m2K); Air_Gap_56 (250.0 W/m2K); Air_End_Left (250.0 W/m2K); Air_End_Right (250.0 W/m2K); Air_Side_Front (250.0 W/m2K); Air_Side_Rear (250.0 W/m2K),22,"Tepi luar h = 8 W/m2K, sisi bawah adiabatik",Sesuai CAD
+8,Cu_Outer_Left,KOTAK,Copper_Evaporator,2 x 194 x 209,81092.000,0.72439,Dinding luar kotak,0,-,7,h = 8 W/m2K ke lingkungan,Sesuai CAD
+9,Cu_Outer_Right,KOTAK,Copper_Evaporator,2 x 194 x 209,81092.000,0.72439,Dinding luar kotak,0,-,7,h = 8 W/m2K ke lingkungan,Sesuai CAD
+10,Cu_Outer_Front,KOTAK,Copper_Evaporator,340 x 194 x 2,131920.000,1.1784,Dinding luar kotak,0,-,10,h = 8 W/m2K ke lingkungan,Sesuai CAD
+11,Cu_Outer_Rear,KOTAK,Copper_Evaporator,340 x 194 x 2,131920.000,1.1784,Dinding luar kotak,0,-,10,h = 8 W/m2K ke lingkungan,Sesuai CAD
+12,Cu_Inner_Left,KOTAK,Copper_Evaporator,2 x 194 x 109,42292.000,0.37779,Dinding ruang baterai,0,Air_End_Left (100000.0 W/m2K); Air_Side_Front (100000.0 W/m2K); Air_Side_Rear (100000.0 W/m2K); Air_Headspace (100000.0 W/m2K),7,-,Sesuai CAD
+13,Cu_Inner_Right,KOTAK,Copper_Evaporator,2 x 194 x 109,42292.000,0.37779,Dinding ruang baterai,0,Air_End_Right (100000.0 W/m2K); Air_Side_Front (100000.0 W/m2K); Air_Side_Rear (100000.0 W/m2K); Air_Headspace (100000.0 W/m2K),7,-,Sesuai CAD
+14,Cu_Inner_Front,KOTAK,Copper_Evaporator,304 x 194 x 2,117952.000,1.0537,Dinding ruang baterai,0,Air_Side_Front (100000.0 W/m2K); Air_Headspace (100000.0 W/m2K),8,-,Sesuai CAD
+15,Cu_Inner_Rear,KOTAK,Copper_Evaporator,304 x 194 x 2,117952.000,1.0537,Dinding ruang baterai,0,Air_Side_Rear (100000.0 W/m2K); Air_Headspace (100000.0 W/m2K),8,-,Sesuai CAD
+16,Cu_Partition_Front,KOTAK,Copper_Evaporator,2 x 194 x 48,16160.991,0.14437,Sekat evaporator dan ruang kompensasi,0,-,10,-,Sesuai CAD
+17,Cu_Partition_Rear,KOTAK,Copper_Evaporator,2 x 194 x 48,15978.779,0.14274,Sekat evaporator dan ruang kompensasi,0,-,9,-,Sesuai CAD
+18,Cu_Ring_Top,KOTAK,Copper_Evaporator,344 x 2 x 209,79952.000,0.71421,Menghubungkan dinding dalam dan luar,0,Cu_Lid (250.0 W/m2K); Air_Lid_Slot (100000.0 W/m2K),22,h = 8 W/m2K ke lingkungan,Sesuai CAD
+19,Cu_Wick_Tube_01,KOTAK,Copper_Evaporator,178 x 30 x 30,16216.901,0.14487,Pipa sumbu evaporator,0,-,4,-,Sesuai CAD
+20,Cu_Wick_Tube_02,KOTAK,Copper_Evaporator,178 x 30 x 30,16216.901,0.14487,Pipa sumbu evaporator,0,-,4,-,Sesuai CAD
+21,Cu_Wick_Tube_03,KOTAK,Copper_Evaporator,178 x 30 x 30,16216.901,0.14487,Pipa sumbu evaporator,0,-,4,-,Sesuai CAD
+22,Cu_Lid,TUTUP,Copper_Evaporator,304 x 2 x 100,60800.000,0.54313,Tutup ruang baterai,0,Cu_Ring_Top (250.0 W/m2K); Air_Headspace (100000.0 W/m2K); Air_Lid_Slot (100000.0 W/m2K),0,h = 8 W/m2K ke lingkungan,Sesuai CAD
+23,Air_Gap_12,RUANG,Air_Gap_Cells,19 x 146 x 65,180310.000,0.00020941,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K),5,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+24,Air_Gap_23,RUANG,Air_Gap_Cells,19 x 146 x 65,180310.000,0.00020941,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K),5,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+25,Air_Gap_34,RUANG,Air_Gap_Cells,19 x 146 x 65,180310.000,0.00020941,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K),5,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+26,Air_Gap_45,RUANG,Air_Gap_Cells,19 x 146 x 65,180310.000,0.00020941,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K),5,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+27,Air_Gap_56,RUANG,Air_Gap_Cells,19 x 146 x 65,180310.000,0.00020941,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K),5,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+28,Air_End_Left,RUANG,Air_End_Left,30 x 146 x 65,284700.000,0.00033065,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K); Cu_Inner_Left (100000.0 W/m2K),4,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+29,Air_End_Right,RUANG,Air_End_Right,47 x 146 x 65,446030.000,0.00051802,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K); Cu_Inner_Right (100000.0 W/m2K),4,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+30,Air_Side_Front,RUANG,Air_Side_Cells,304 x 146 x 20,887680.000,0.001031,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K); Cu_Inner_Left (100000.0 W/m2K); Cu_Inner_Right (100000.0 W/m2K); Cu_Inner_Front (100000.0 W/m2K),14,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+31,Air_Side_Rear,RUANG,Air_Side_Cells,304 x 146 x 20,887680.000,0.001031,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Floor (250.0 W/m2K); Cu_Inner_Left (100000.0 W/m2K); Cu_Inner_Right (100000.0 W/m2K); Cu_Inner_Rear (100000.0 W/m2K),14,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+32,Air_Headspace,RUANG,Air_Headspace,304 x 48 x 105,1532160.000,0.0017795,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Inner_Left (100000.0 W/m2K); Cu_Inner_Right (100000.0 W/m2K); Cu_Inner_Front (100000.0 W/m2K); Cu_Inner_Rear (100000.0 W/m2K); Cu_Lid (100000.0 W/m2K),16,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+33,Air_Lid_Slot,RUANG,Air_Headspace,304 x 2 x 5,3040.000,3.5307e-06,"Udara diam ekuivalen, konduksi dan radiasi",0,Cu_Ring_Top (100000.0 W/m2K); Cu_Lid (100000.0 W/m2K),1,h = 8 W/m2K ke lingkungan,"Volume kosong pada CAD, diisi udara ekuivalen"
+34,Air_Evap_Front_A,KOTAK,Air_Jacket_Side,16 x 194 x 48,148992.000,0.00017304,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+35,Air_Evap_Front_B,KOTAK,Air_Jacket_Side,63.32 x 194 x 48,589630.253,0.0006848,"Udara diam ekuivalen, konduksi dan radiasi",0,-,11,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+36,Air_Evap_Front_C,KOTAK,Air_Jacket_Side,178 x 194 x 48,1405894.428,0.0016328,"Udara diam ekuivalen, konduksi dan radiasi",0,-,8,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+37,Air_Comp_Front_A,KOTAK,Air_Jacket_Side,64.68 x 194 x 48,602305.747,0.00069952,"Udara diam ekuivalen, konduksi dan radiasi",0,-,9,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+38,Air_Comp_Front_B,KOTAK,Air_Jacket_Side,16 x 194 x 48,148992.000,0.00017304,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+39,Air_Evap_Rear_A,KOTAK,Air_Jacket_Side,16 x 194 x 48,148992.000,0.00017304,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+40,Air_Evap_Rear_B,KOTAK,Air_Jacket_Side,63.32 x 194 x 48,589630.253,0.0006848,"Udara diam ekuivalen, konduksi dan radiasi",0,-,9,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+41,Air_Evap_Rear_C,KOTAK,Air_Jacket_Side,178 x 194 x 48,1531715.214,0.0017789,"Udara diam ekuivalen, konduksi dan radiasi",0,-,8,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+42,Air_Comp_Rear_A,KOTAK,Air_Jacket_Side,64.68 x 194 x 48,602305.747,0.00069952,"Udara diam ekuivalen, konduksi dan radiasi",0,-,9,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+43,Air_Comp_Rear_B,KOTAK,Air_Jacket_Side,16 x 194 x 48,148992.000,0.00017304,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+44,Air_Evap_End,KOTAK,Air_Jacket_End,16 x 194 x 109,338336.000,0.00039294,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+45,Air_Comp_End,KOTAK,Air_Jacket_End,16 x 194 x 109,338336.000,0.00039294,"Udara diam ekuivalen, konduksi dan radiasi",0,-,6,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+46,Air_Tube_01,KOTAK,Air_Tube,180 x 28 x 28,110835.389,0.00012872,"Udara diam ekuivalen, konduksi dan radiasi",0,-,4,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+47,Air_Tube_02,KOTAK,Air_Tube,180 x 28 x 28,110835.389,0.00012872,"Udara diam ekuivalen, konduksi dan radiasi",0,-,4,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+48,Air_Tube_03,KOTAK,Air_Tube,180 x 28 x 28,110835.389,0.00012872,"Udara diam ekuivalen, konduksi dan radiasi",0,-,4,-,"Volume kosong pada CAD, diisi udara ekuivalen"
+49,Air_Partition_Hole,KOTAK,Air_Tube,2 x 30 x 30,1413.717,1.6419e-06,"Udara diam ekuivalen, konduksi dan radiasi",0,-,3,-,"Volume kosong pada CAD, diisi udara ekuivalen"

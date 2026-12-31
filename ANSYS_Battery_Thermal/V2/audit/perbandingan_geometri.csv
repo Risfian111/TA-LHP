@@ -1,0 +1,18 @@
+﻿Besaran,CAD SolidWorks,ANSYS V1,Termal V2
+Celah antarsel (mm),19,23,19
+Jarak pusat antarsel (mm),41,45,41
+Volume satu sel (mm3),208823.6,208780.0,208780.0
+Volume enam sel (mm3),1252941.5,1252680.0,1252680.0
+Volume kotak evaporator tanpa tutup (mm3),1044456.5,1007503.1,1051046.5
+Volume tutup (mm3),60630.4,menyatu dengan atap,60800.0
+Volume tembaga total (mm3),1105086.8,1071343.7,1111846.5
+Massa tembaga (kg),9.872,9.57,9.932
+Tebal pelat (mm),2,2,2
+Pipa sumbu (buah),3,0,3
+Lubang sekat tanpa pipa (buah),1,0,1
+Sekat ruang kompensasi (buah),2,2,2
+Port luar terbuka (buah),8,0,0
+Celah buka tutup (mm),5.02,0,5
+Terminal pada sel,ada,tidak,tidak (diuji terpisah)
+Volume rongga jaket dan pipa (mm3),6928041.5,6971583.9,6928041.5
+Jumlah benda,74,22,49

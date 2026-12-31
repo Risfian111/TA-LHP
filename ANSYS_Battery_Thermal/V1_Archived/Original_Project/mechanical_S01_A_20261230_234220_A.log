@@ -1,0 +1,62 @@
+23:45:41 NS Battery_Cell_01: 1 entitas
+23:45:42 NS Battery_Cell_02: 1 entitas
+23:45:42 NS Battery_Cell_03: 1 entitas
+23:45:42 NS Battery_Cell_04: 1 entitas
+23:45:42 NS Battery_Cell_05: 1 entitas
+23:45:42 NS Battery_Cell_06: 1 entitas
+23:45:42 NS Evaporator_01: 4 entitas
+23:45:42 NS Intercell_Air_Gap: 1 entitas
+23:45:42 NS Battery_Terminals: 6 entitas
+23:45:43 NS Thermal_Contact_Surface: 6 entitas
+23:45:43 NS Ambient_Exposed_Surface: 17 entitas
+23:45:43 NS Cooling_Interface: 32 entitas
+23:45:43 kontak Contact Region | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:43 kontak Contact Region 2 | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:43 kontak Contact Region 3 | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:43 kontak Contact Region 4 | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 5 | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 6 | sel-lantai=True | udara-lantai=False | 250 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 7 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 8 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 9 | sel-lantai=False | udara-lantai=True | 250 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 10 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 11 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:44 kontak Contact Region 12 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 13 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 14 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 15 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 16 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 17 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 18 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 19 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 kontak Contact Region 20 | sel-lantai=False | udara-lantai=False | 100000 [W m^-1 m^-1 C^-1]
+23:45:45 jumlah kontak 20
+23:45:55 MESH ukuran 6 mm | node 97186 | elemen 86918 | mutu min 0.21934921381955841 rata 0.86715247016322494 | 9.3 s
+23:45:57 analisis S01_A (EKSPERIMEN): 1242 titik, akhir 1242.8 s
+23:45:59 CEK KONTAK LULUS: 20 nilai manual tertulis pada input solver
+23:59:50 SOLVE S01_A status Done | 831 s | folder C:\ITS Surabaya\Instrumentasi 2026\Ansys\Ansys\PAKET_ANSYS_S01_A\ANSYS_S01_A\06_ANSYS_Workbench\S01_A_20261230_234220_files\dp0\SYS\MECH\
+23:59:50   Temperatur_total maks 21.4163818359375 [C] min 20.846567153930664 [C]
+23:59:50   Temperatur_sel maks 21.4163818359375 [C] min 21.10789680480957 [C]
+23:59:50   Temperatur_Battery_Cell_01 maks 21.387992858886719 [C] min 21.120878219604492 [C]
+23:59:50   Temperatur_Battery_Cell_02 maks 21.408792495727539 [C] min 21.138654708862305 [C]
+23:59:50   Temperatur_Battery_Cell_03 maks 21.4163818359375 [C] min 21.18414306640625 [C]
+23:59:50   Temperatur_Battery_Cell_04 maks 21.414751052856445 [C] min 21.161806106567383 [C]
+23:59:50   Temperatur_Battery_Cell_05 maks 21.410511016845703 [C] min 21.145603179931641 [C]
+23:59:50   Temperatur_Battery_Cell_06 maks 21.384916305541992 [C] min 21.10789680480957 [C]
+23:59:50   Temperatur_evaporator maks 20.979421615600586 [C] min 20.846567153930664 [C]
+23:59:50   Fluks_panas_total_sel maks 191.72870641935305 [W m^-1 m^-1] min 0.6482892192372155 [W m^-1 m^-1]
+23:59:50   Fluks_panas_arah_X maks 7.5338921546936035 [W m^-1 m^-1] min -7.2838640213012695 [W m^-1 m^-1]
+23:59:50   Fluks_panas_arah_Y maks 46.897922515869141 [W m^-1 m^-1] min -183.02210998535156 [W m^-1 m^-1]
+23:59:50   Fluks_panas_arah_Z maks 64.80670166015625 [W m^-1 m^-1] min -70.864608764648438 [W m^-1 m^-1]
+23:59:50 CEK HASIL kenaikan maksimum sel                 ANSYS 0.7238 K | acuan 0.7232 K | beda +0.1%
+23:59:50 CEK HASIL kenaikan rata-rata sel, akhir         ANSYS 0.6302 K | acuan 0.6295 K | beda +0.1%
+23:59:50 CEK HASIL kenaikan rata-rata evaporator, akhir  ANSYS 0.1640 K | acuan 0.1643 K | beda -0.2%
+23:59:50 CEK HASIL sel terpanas: sel 3, 21.43 C, 1182 s
+23:59:50 CEK HASIL LULUS (batas 2%)
+23:59:50 MSG [Info] This solution was solved with less than 4 cores.  Up to 4 cores can be used for the solution without requiring additional High Performance Computing (HPC) licenses.  The number of solution cores can be set via Home -> Solve -> Solve Process Settings.
+
+    Note:  The above may not apply for certain l
+23:59:50 MSG [Error] (sebelum solve) 
+23:59:50 MSG [Error] (sebelum solve) 
+23:59:50 MSG [Error] (sebelum solve) 
+23:59:50 DONE

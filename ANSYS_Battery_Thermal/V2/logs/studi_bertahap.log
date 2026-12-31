@@ -1,0 +1,7 @@
+0. Geometri dan parameter V1                               maks 0.7301 rata 0.6421 evap 0.1565 (88 s)
+1. Celah antarsel 23 menjadi 19 mm                         maks 0.7342 rata 0.6468 evap 0.1537 (148 s)
+2. Pipa sumbu dan lubang sekat                             maks 0.7336 rata 0.6458 evap 0.1495 (188 s)
+3. Tutup terpisah dengan celah 5 mm                        maks 0.7335 rata 0.6460 evap 0.1500 (131 s)
+4. k efektif udara dihitung per celah (V2)                 maks 0.7345 rata 0.6436 evap 0.1515 (127 s)
+5. V2 ditambah terminal dan kabel AWG 10                   maks 0.7285 rata 0.6412 evap 0.1516 (146 s)
+selesai 835 s

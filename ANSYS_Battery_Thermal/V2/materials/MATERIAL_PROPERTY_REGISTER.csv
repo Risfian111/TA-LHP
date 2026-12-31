@@ -1,0 +1,35 @@
+﻿Component,Property,Value,Unit,Source,Measurement_Condition,Status,Uncertainty,Notes
+Battery cell,Density (effective),2183,kg/m3,"Lin dkk. (2022): sel pouch LFP 20 Ah, 489 g / 224 mL",Suhu ruang,Literature,Sekitar 20%,"Massa model 0.456 kg per sel. Datasheet LF22K 0,618 kg dengan volume 347 mL memberi 1.780 kg/m3. Timbang sel terpasang."
+Battery cell,Specific heat,1106,J/(kg K),Lin dkk. (2022): 541 J/K / 489 g,"SOC 100%, turun sekitar 6% pada SOC 50%",Literature,Sekitar 15%,Rentang uji sensitivitas 900 sampai 1.300
+Battery cell,"Thermal conductivity, x (tebal)",0.52,W/(m K),Lin dkk. (2022),"Sel pouch, arah tegak lurus lapisan",Literature,Faktor 2,Arah lapisan elektroda pada sel terpasang belum diketahui
+Battery cell,"Thermal conductivity, y dan z (bidang)",26.6,W/(m K),Lin dkk. (2022),"Sel pouch, sejajar lapisan",Literature,Sekitar 30%,Selubung aluminium sel prismatik tidak dimodelkan terpisah
+Battery cell,Internal resistance,4,mOhm,Brief penelitian dan BTMS/config/system.json,Tidak ada pengukuran,Assumed,3 sampai 7 mOhm,"Datasheet LF22K: DC paling besar 3,0 mOhm. Lereng V-I pack S06 dibagi enam memberi 7 mOhm termasuk sambungan"
+Battery cell,Volume,208.78,cm3,CAD batrai.SLDPRT: 22 x 146 x 65 mm,Badan tanpa terminal,Calculated,Unknown,"Datasheet LF22K 17,7 x 131,8 x 148,7 mm tidak cocok dengan sel terpasang. Ukur dengan jangka sorong"
+Battery cell,Mass,0.455767,kg,Massa jenis x volume,-,Calculated,Sekitar 20%,Massa sel terpasang belum ditimbang
+"Evaporator, copper",Density,8933,kg/m3,"Incropera dkk., tembaga murni 300 K",300 K,Literature,Kecil,Jenis paduan pelat tidak tercatat
+"Evaporator, copper",Specific heat,385,J/(kg K),"Incropera dkk., tembaga murni 300 K",300 K,Literature,Kecil,-
+"Evaporator, copper",Thermal conductivity,401,W/(m K),"Incropera dkk., tembaga murni 300 K",300 K,Literature,Kecil untuk C11000,"Untuk paduan bisa jauh lebih rendah, pengaruhnya kecil karena pelat hampir isotermal"
+"Evaporator, copper",Plate thickness,2,mm,CAD BOX BATERAI.SLDPRT,"Gambar kerja 2,1 mm; brief 1,5 mm",Unknown,"1,5 sampai 2,1 mm",Tiga sumber berbeda. Ukur dengan jangka sorong
+Air,Molecular conductivity,0.0257,W/(m K),"Incropera dkk., udara",294 K,Literature,Kecil,-
+Air,Density,1.1614,kg/m3,"Incropera dkk., udara 300 K","300 K, 1 atm",Literature,Kecil,-
+Air,Specific heat,1007,J/(kg K),"Incropera dkk., udara 300 K",300 K,Literature,Kecil,-
+Battery cell surface,Emissivity,0.9,-,Perkiraan untuk film plastik,Tidak ada pengukuran,Assumed,"0,8 sampai 0,95",-
+Copper surface,Emissivity,0.6,-,Perkiraan untuk tembaga teroksidasi,Tidak ada pengukuran,Assumed,"0,1 sampai 0,8",Permukaan luar kotak dicat
+Air gap between cells,Effective conductivity,0.1153,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 19 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Gap_Cells
+"Air gap, cell side to wall",Effective conductivity,0.090543,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 20 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Side_Cells
+"Air gap, left end",Effective conductivity,0.12297,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 30 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_End_Left
+"Air gap, right end",Effective conductivity,0.17808,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 47 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_End_Right
+Air above cells and lid slot,Effective conductivity,0.20702,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 2, celah 48 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Headspace
+"Air in evaporator and compensation jacket, sides",Effective conductivity,0.15712,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1.5, celah 48 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Jacket_Side
+"Air in jacket, ends",Effective conductivity,0.065224,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 16 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Jacket_End
+Air inside wick tubes and partition hole,Effective conductivity,0.094866,W/(m K),k = Nu k_udara + h_radiasi L,"Nu 1, celah 28 mm, 294 K",Calculated,Sekitar 50%,Material ANSYS: Air_Tube
+Cell to evaporator floor,Contact conductance,250,W/(m2 K),Perkiraan film PET tipis dan celah mikro,Tekanan kontak dan pelapis tidak diketahui,Assumed,50 sampai 2.000,TIM tidak ditemukan pada foto dan CAD
+Chamber air to evaporator floor,Contact conductance,250,W/(m2 K),Disamakan dengan kontak sel,-,Assumed,"Pengaruh di bawah 0,1%",Mencegah fluks tepi dasar sel bergantung ukuran mesh
+Lid to top ring,Contact conductance,250,W/(m2 K),"Tutup lepas, ditekan ringan",-,Assumed,10 sampai 100.000,Tutup adalah pelat terpisah pada CAD
+Other touching parts between components,Contact conductance,100000,W/(m2 K),Praktis menyatu,-,Assumed,Pengaruh dapat diabaikan,"Udara menempel pada dinding, pelat dilas"
+Outer surfaces,Heat transfer coefficient,8,W/(m2 K),Konveksi alami sekitar 3 dan radiasi sekitar 5,Dasar kotak adiabatik,Assumed,4 sampai 12,Suhu lingkungan dianggap sama dengan suhu awal
+"Evaporator walls, group B",Heat transfer coefficient,500,W/(m2 K),Nilai studi parametrik,Bukan data LHP,Assumed,10 sampai 5.000,Tidak dipakai pada kelompok A
+Initial temperature,Temperature,20.71,C,"Rata-rata TT02, TT03, TT05, TT06 selama 60 s pertama sesi S06: 20,709 C","NTC belum dikalibrasi, sebaran awal 17,5 sampai 22,5 C",Measured,"Sekitar 2,5 K",Tidak memengaruhi kenaikan suhu model karena model linear
+Terminals and AWG 10 links,Material,Copper,-,"DED lembar 6: kabel AWG 10, 12 terminal M4",-,Unknown,-,"Diuji sebagai varian --detail, panas sambungan tidak dihitung"
+Thermal interface material,-,-,-,Tidak ditemukan,-,Unknown,-,Tidak dimodelkan
+Working fluid (acetone),Fill level in jacket,-,-,Metadata sesi S06 hanya mencatat nama fluida,-,Unknown,-,Varian 30% dan 60% dihitung sebagai pengujian pengaruh
