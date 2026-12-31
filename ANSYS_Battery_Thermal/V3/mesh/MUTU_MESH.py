@@ -1,0 +1,17 @@
+"""Mutu mesh heksahedral V3 untuk M01-M08 (deck ANSYS APDL dan FEM Python memakai mesh yang sama), lengkap dengan histogram.
+  python mesh/MUTU_MESH.py      -> mesh/mutu_mesh.csv, mesh/histogram_mutu.csv, mesh/mesh_per_benda.csv
+Mesh berupa penampang segi empat yang ditarik sepanjang x, jadi mutu dihitung dari setiap pasangan (segi empat, panjang lapis) lalu dibobot jumlahnya. Tidak perlu solve."""
+import csv, os, sys
+import numpy as np
+V3 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [os.path.join(V3, "config"), os.path.join(V3, "mechanical")]; import model_v3 as m3; import TULIS_DAT_V3 as TD; mv = m3.mv
+B, H, N = [], [], []; BIN = dict(jacobian_terskala=np.linspace(0, 1, 21), mutu_elemen=np.linspace(0, 1, 21), skewness=np.linspace(0, 1, 21), rasio_aspek=np.r_[1, 2, 3, 5, 7, 10, 15, 20, 30, 50, 100])
+for l in sys.argv[1:] or m3.LEVEL:
+    G, x, P, Q, tag = TD.penampang(m3.konfigurasi(), m3.level(l, "FEM")); E = P[Q]; d = np.roll(E, -1, 1) - E; L = np.linalg.norm(d, axis=2); pv = np.roll(d, 1, 1); s = -(pv[..., 0] * d[..., 1] - pv[..., 1] * d[..., 0]) / (L * np.roll(L, 1, 1)); s = s if s.mean() > 0 else -s; s = s.min(1)
+    a = np.degrees(np.arccos(np.clip(-(pv * d).sum(2) / (L * np.roll(L, 1, 1)), -1, 1))); sk = np.maximum((a.max(1) - 90) / 90, (90 - a.min(1)) / 90); A = .5 * abs((E[:, 2, 0] - E[:, 0, 0]) * (E[:, 3, 1] - E[:, 1, 1]) - (E[:, 2, 1] - E[:, 0, 1]) * (E[:, 3, 0] - E[:, 1, 0])); dx, w = np.unique(np.round(np.diff(x), 9), return_counts=True); W = w[:, None] * np.ones(len(Q)); hi = np.maximum(L.max(1), dx[:, None]); lo = np.minimum(L.min(1), dx[:, None])
+    q = 41.5692194 * A * dx[:, None] / (4 * dx[:, None] ** 2 + 2 * (L ** 2).sum(1)) ** 1.5; M = dict(jacobian_terskala=np.broadcast_to(s, W.shape), mutu_elemen=q, skewness=np.broadcast_to(sk, W.shape), rasio_aspek=hi / lo); n = int(W.sum()); assert n == m3.level(l, "FEM")["elemen"], (l, n)
+    lap = {}; xc, yc = (x[1:] + x[:-1]) / 2, E.mean(1); bd = np.array([mv.benda(G, v, yc[:, 0], yc[:, 1], tag) for v in xc]) if n < 6e6 else None
+    if bd is not None: [N.append([l, mv.NAMA[b], int((bd == b).sum()), "SOLID278 heksahedral, tarik sepanjang x", "Linear"]) for b in np.unique(bd)]
+    B.append([l, n, len(Q), len(dx) and len(x) - 1, m3.level(l, "FEM")["dinding"], *["%.4f" % v for v in (s.min(), (M["jacobian_terskala"] * W).sum() / n, q.min(), (q * W).sum() / n, sk.max(), (M["skewness"] * W).sum() / n, a.min(), a.max(), (hi / lo).max(), (hi / lo * W).sum() / n)], "%.3f" % (100 * W[q < .1].sum() / n), 0, "PASS" if s.min() > .3 and A.min() > 0 else "FAIL"]); print(B[-1], flush=True)
+    for k, b in BIN.items(): h, _ = np.histogram(M[k], b, weights=W); [H.append([l, k, "%g" % u, "%g" % v, int(c), "%.3f" % (100 * c / n)]) for u, v, c in zip(b, b[1:], h)]
+for f, k, r in (("mutu_mesh.csv", ["Level", "Elemen", "Segiempat_penampang", "Lapis_x", "Lapis_tebal_pelat", "Jacobian_min", "Jacobian_rata", "Mutu_min", "Mutu_rata", "Skewness_maks", "Skewness_rata", "Sudut_min_derajat", "Sudut_maks_derajat", "Rasio_aspek_maks", "Rasio_aspek_rata", "Mutu_di_bawah_0.1_persen", "Warping", "Status"], B), ("histogram_mutu.csv", ["Level", "Metrik", "Dari", "Sampai", "Elemen", "Persen"], H), ("mesh_per_benda.csv", ["Level", "Benda", "Elemen", "Jenis", "Orde"], N)):
+    with open(os.path.join(V3, "mesh", f), "w", newline="", encoding="utf-8-sig") as g: w = csv.writer(g); w.writerow(k); w.writerows(r)

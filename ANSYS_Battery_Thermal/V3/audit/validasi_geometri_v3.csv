@@ -1,0 +1,8 @@
+﻿Pemeriksaan,Status,Bukti
+Semua solid sah,PASS,254 benda
+Jumlah volume = amplop kotak,PASS,14235408.000 terhadap 14235408.000 mm3
+Volume tiap benda induk = V2,PASS,49 induk; ruang atas berkurang 1499.4 mm3 oleh terminal
+"Terminal = CAD (24 solid, volume dan posisi)",PASS,volume 1499.4 terhadap CAD 1499.4 mm3
+Semua benda KOTAK bisa disapu,PASS,"{'balok': 215, 'prisma_x': 14, 'bebas': 1, 'prisma_y': 24}"
+Luas kontak lantai = 304 x 105,PASS,"31920.00 mm2, dasar sel 8580.00 mm2"
+Luas kontak tutup-cincin = 1008,PASS,62 pasangan kontak

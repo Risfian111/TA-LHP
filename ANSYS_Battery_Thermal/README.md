@@ -2,7 +2,18 @@
 
 Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. Model memakai arus discharge terukur sebagai sumber panas dan geometri dari CAD.
 
-> **Status.** Model terbaru ada di folder [V2](V2/documentation/PANDUAN_V2.md), dengan geometri dari CAD 29 Desember 2026. Hasil V2 berasal dari FEM dan FVM Python, dibandingkan dengan satu run ANSYS mesh 6 mm. Run ANSYS V1 `S01_A_20261230_234220` selesai dan lolos pemeriksaan, tetapi memakai geometri lama. Model **belum tervalidasi** terhadap pengukuran suhu.
+> **Status.** Model terbaru ada di folder [V3](V3/documentation/PANDUAN_V3.md). Hasil ANSYS yang ada berasal dari V1 dan [V2](V2/documentation/PANDUAN_V2.md). V2 dibuat dengan geometri dari CAD 29 Desember 2026. Hasil V2 berasal dari FEM dan FVM Python, dibandingkan dengan satu run ANSYS mesh 6 mm. Run ANSYS V1 `S01_A_20261230_234220` selesai dan lolos pemeriksaan, tetapi memakai geometri lama. Model **belum tervalidasi** terhadap pengukuran suhu.
+
+## Model V3
+
+V3 menambah terminal pada model termal, mesh heksahedral 278 ribu sampai 30 juta elemen untuk ANSYS, dan pemeriksaan RAM sebelum solve. V3 sudah dihitung dengan FEM dan FVM Python. **Di ANSYS, V3 belum dijalankan.**
+
+| Dokumen | Isi |
+|---|---|
+| [Panduan V3](V3/documentation/PANDUAN_V3.md) | Menjalankan di komputer berlisensi dan menghitung ulang |
+| [Verifikasi V3](V3/documentation/LAPORAN_VERIFIKASI_V3.md) | Mesh, langkah waktu, energi, sensitivitas, dan antar solver |
+| [Perubahan V3](V3/documentation/CHANGELOG_V3.md) | Beda dari V2 |
+| [Status V3](V3/documentation/STATUS_V3.csv) | Yang sudah dan belum dijalankan |
 
 ## Model V2
 

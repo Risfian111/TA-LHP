@@ -1,0 +1,10 @@
+K24_presentasi_urai_CAD,Tampak urai rakitan CAD,"Presentation View, tampak urai CAD"
+K01_rakitan_penuh_CAD,Rakitan pack dan evaporator,Geometri presentasi
+K02_isi_pack_CAD,"Isi pack: enam sel, terminal, kabel, dan pipa sumbu",Geometri presentasi
+K03_rakitan_penuh_suhu,"Suhu permukaan luar rakitan, skala global","Rakitan penuh, tampak isometrik"
+K04_pack_tanpa_evaporator,"Enam sel dan terminal tanpa evaporator, skala global",Pack tanpa evaporator
+K05_tampak_urai,"Tampak urai, skala global",Exploded view
+K06_potongan_isometrik,"Potongan memanjang z = 0, skala global",Cutaway isometrik
+K07_tampak_depan,"Tampak depan (arah z), enam sel",Tampak depan
+K08_tampak_atas,"Tampak atas (arah y), enam sel",Tampak atas
+K09_tampak_samping,"Tampak samping (arah x), sel 6",Tampak samping

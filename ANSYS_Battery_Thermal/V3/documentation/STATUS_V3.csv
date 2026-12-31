@@ -1,0 +1,16 @@
+﻿Bagian,Status,Keterangan
+CAD_BASELINE,PASS,Ukuran dari STEP SolidWorks
+AS_BUILT_EXPERIMENT,REQUIRES_VERIFICATION,Hanya celah 16 mm yang punya catatan sesi
+DESIGN_VARIATION,REQUIRES_VERIFICATION,"Pelat 1,5 mm dan clearance 2 mm"
+Kebebasan mesh Python,PASS,"FEM M03, FVM M04"
+Kebebasan mesh ANSYS,NOT_RUN,0 level selesai
+ANSYS Workbench V3 6 mm,NOT_RUN,0 run
+ANSYS M05 sampai M08,NOT_RUN,Deck siap. Pada laptop ini PENDING_RESOURCES
+CURRENT_JK_BMS,REQUIRES_VERIFICATION,Belum dikalibrasi
+CURRENT_INA226,REQUIRES_VERIFICATION,"Rasio 0,632 terhadap JK BMS"
+CURRENT_VALIDATED_REFERENCE,PENDING_DATA,Butuh clamp meter atau shunt terkalibrasi
+S01_A,PASS,Python
+S01_B,PASS,"Python, pendingin parametrik"
+"S02_A, S02_B, S03_A, S03_B",PENDING_DATA,Belum ada rekaman arus 4 dan 6 resistor
+Fluent dan LHP,NOT_RUN,Data LHP belum ada
+Validasi terhadap suhu terukur,PENDING_DATA,NTC belum dikalibrasi

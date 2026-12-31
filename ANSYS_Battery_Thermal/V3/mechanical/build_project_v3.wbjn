@@ -1,0 +1,49 @@
+# encoding: utf-8
+# Proyek Workbench V3. BT_V3 = folder V3, BT_NAME = nama proyek, BT_SKENARIO, BT_MODE = mesh | solve | lanjut (gabung dengan koma: solve,archive)
+#   mesh   : bangun model dan mesh, simpan, berhenti        solve : bangun, mesh, solve        lanjut : buka proyek BT_NAME yang sudah bermesh, lalu solve
+SetScriptVersion(Version="24.1")
+import os, json, traceback, time
+V3 = os.environ['BT_V3']; name = os.environ['BT_NAME']; sk = os.environ.get('BT_SKENARIO', 'S01_A'); mode = os.environ.get('BT_MODE', 'solve,archive').split(',')
+logf = open(os.path.join(V3, 'logs', 'workbench_%s.log' % name), 'a' if 'lanjut' in mode else 'w')
+def say(s):
+    logf.write('%s %s\n' % (time.strftime('%H:%M:%S'), s)); logf.flush()
+galat = []
+def coba(model, isi):
+    """Proyek tetap disimpan walau solve ditolak atau gagal, supaya mesh tidak hilang."""
+    try: jalankan(model, isi)
+    except Exception as e: galat.append(e)
+def jalankan(model, isi):
+    code = open(os.path.join(V3, 'mechanical', 'mechanical_setup_v3.py')).read(); log_path = os.path.join(V3, 'logs', 'mechanical_%s.log' % name)
+    try: model.SendCommand(Language="Python", Command='V3=r"""%s"""\nMODE="%s"\nSKENARIO="%s"\nNAME="%s"\n' % (V3, isi, sk, name) + code)
+    finally: model.Exit()
+    if not os.path.isfile(log_path) or not open(log_path).read().rstrip().endswith(' DONE'): raise RuntimeError('Periksa log Mechanical')
+try:
+    P = json.load(open(os.path.join(V3, 'materials', 'material_parameters_v3.json'))); M = P['materials']; wb = os.path.join(V3, 'mechanical', 'proyek', name + '.wbpj')
+    if sk not in P['skenario']: raise ValueError('Skenario %s belum punya data (PENDING_DATA)' % sk)
+    if 'lanjut' in mode:
+        if not os.path.exists(wb): raise ValueError('Proyek %s tidak ada' % wb)
+        Open(FilePath=wb); s = GetAllSystems()[0]; model = s.GetContainer(ComponentName="Model"); model.Edit(Interactive=False); say('proyek dibuka: ' + s.DisplayText); coba(model, 'lanjut')
+    else:
+        if os.path.exists(wb): raise ValueError('Nama proyek sudah ada')
+        if not os.path.isdir(os.path.dirname(wb)): os.makedirs(os.path.dirname(wb))
+        geo = os.path.join(V3, 'geometry', 'BTMS_LHP_Thermal_Geometry_V3.scdoc')
+        if not os.path.exists(geo): raise ValueError('Geometri .scdoc belum dibuat. Jalankan BUILD_SPACECLAIM_V3.py')
+        s = GetTemplate(TemplateName="Transient Thermal", Solver="ANSYS").CreateSystem(); s.DisplayText = 'V3 ' + sk; s.GetContainer(ComponentName="Geometry").SetFile(FilePath=geo); ed = s.GetContainer(ComponentName="Engineering Data")
+        for n in sorted(M):
+            p = M[n]; m = ed.CreateMaterial(Name=n); d = m.CreateProperty(Name="Density"); d.SetData(Variables="Density", Values="%g [kg m^-3]" % p['rho'])
+            c = m.CreateProperty(Name="Specific Heat", Definition="", Behavior="", Qualifiers={"Definition": "Constant Pressure"}); c.SetData(Variables="Specific Heat", Values="%g [J kg^-1 C^-1]" % p['cp'])
+            if len(set(p['k'])) == 1:
+                k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Isotropic"}); k.SetData(Variables="Thermal Conductivity", Values="%.8g [W m^-1 C^-1]" % p['k'][0])
+            else:
+                k = m.CreateProperty(Name="Thermal Conductivity", Qualifiers={"Behavior": "Orthotropic"})
+                for ax, v in zip("XYZ", p['k']): k.SetData(Variables="Thermal Conductivity %s direction" % ax, Values="%.8g [W m^-1 C^-1]" % v)
+            say('material ' + n)
+        Save(FilePath=wb, Overwrite=True); s.GetComponent(Name="Model").Refresh(); say('model refreshed'); model = s.GetContainer(ComponentName="Model"); model.Edit(Interactive=False); coba(model, 'mesh' if 'mesh' in mode else 'solve')
+    Save(FilePath=wb, Overwrite=True); say('proyek disimpan')
+    if galat: raise galat[0]
+    say('mechanical script selesai')
+    if 'archive' in mode: Archive(FilePath=wb[:-5] + '.wbpz', IncludeSkippedFiles=True, IncludeUserFiles=True, IncludeExternalImportedFiles=True); say('arsip dibuat')
+    say('DONE')
+except Exception:
+    say(traceback.format_exc()); say('FAILED')
+logf.close()

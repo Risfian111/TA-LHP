@@ -1,0 +1,11 @@
+K10_potongan_memanjang,"Potongan memanjang z = 0, skala global",Potongan memanjang
+K11_potongan_melintang,"Potongan melintang di tengah sel 3 (x = −29 mm), skala global",Potongan melintang
+K13_enam_sel_dengan_mesh,"Enam sel dan terminal dengan garis mesh, skala lokal",Enam baterai dengan mesh
+K14_tiap_sel,"Bagian dalam tiap sel, potongan z = 0",Masing-masing baterai
+K15_evaporator,"Evaporator tanpa tutup, skala lokal",Evaporator
+K16_dalam_evaporator,"Bagian dalam evaporator, dinding depan dilepas, skala lokal",Bagian dalam evaporator
+K17_fluks_panas,"Fluks panas di dalam sel, potongan z = 0",Heat flux
+K18_titik_terpanas,"Titik terpanas: sel 3, 132 mm di atas dasar",Hotspot
+K19_mesh_potongan,Mesh M03 dipotong di z = 0,Mesh
+K20_mesh_pipa_sumbu,"Mesh di sekitar pipa sumbu, tampak melintang",Close-up mesh
+K21_mutu_mesh,Mutu elemen: Jacobian terskala,Kualitas mesh

@@ -1,0 +1,8 @@
+﻿Permukaan,Luas_mm2,Nilai_model,Satuan,Hitungan ganda,Dasar,Rentang uji,Status
+Dasar sel ke lantai,8580,250,W/m2K,"Tidak: simpul rangkap, satu kontak",Asumsi film PET dan celah mikro,50 sampai 2000,REQUIRES_VERIFICATION
+Udara ruang ke lantai,23340,250,W/m2K,Tidak,Disamakan dengan kontak sel,-,REQUIRES_VERIFICATION
+Tepi tutup ke cincin,1008,250,W/m2K,Tidak,Tutup lepas,10 sampai 100000 (V2),REQUIRES_VERIFICATION
+Terminal ke sel,858.5,menyatu,-,Tidak,Simpul bersama,Terminal dihapus,PASS
+Sisi sel ke udara,-,menyatu,-,"Tidak: radiasi celah sudah di k efektif udara, tidak ada syarat radiasi tambahan",k = Nu k_udara + h_radiasi L,"x 0,5 sampai x 1,5",REQUIRES_VERIFICATION
+Permukaan luar kotak,290884,8,W/m2K,Tidak: h memuat konveksi alami 1.4 dan radiasi 3.5 sampai 5.5; tidak ada SURF152 atau radiasi terpisah,"Korelasi pelat tegak dan emisivitas 0,6 sampai 0,95",4 sampai 12,REQUIRES_VERIFICATION
+Dasar kotak,71896,0,W/m2K,Tidak,Kotak berdiri di atas alas,8,REQUIRES_VERIFICATION

@@ -1,0 +1,12 @@
+﻿Dimensi,CAD_BASELINE,Sumber lain,Dipakai pada,Status,Yang perlu diukur
+"Sel, tebal x tinggi x lebar (mm)",22 x 146 x 65,"Datasheet LF22K 17,7 x 131,8 x 148,7",Semua,REQUIRES_VERIFICATION,"Jangka sorong pada satu sel, dan berat satu sel"
+Celah antarsel (mm),19,Metadata sesi S06: 16; V1: 23,AS_BUILT_EXPERIMENT memakai 16,REQUIRES_VERIFICATION,Lima celah pada pack terpasang
+Clearance samping sel ke dinding (mm),20,Spesifikasi awal: 2,DESIGN_VARIATION memakai 2,REQUIRES_VERIFICATION,Lebar dalam ruang baterai
+Tebal pelat tembaga (mm),"2,0","Gambar kerja 2,1; spesifikasi awal 1,5","DESIGN_VARIATION memakai 1,5",REQUIRES_VERIFICATION,Mikrometer pada tepi pelat
+Ruang baterai (mm),304 x 194 x 105,-,Semua,PASS,-
+Kotak luar (mm),344 x 198 x 209,-,Semua,PASS,-
+"Pipa sumbu, diameter luar/dalam (mm)","30/28, tiga pipa",-,Semua,PASS,Cocokkan jumlah pipa terpasang
+"Terminal, pelat dan tiang (mm)","3,7587 x 1,5 x 19,0326 dan diameter 3,7587 x 2",DED: terminal M4,Semua,REQUIRES_VERIFICATION,Jenis logam dan ukuran terminal
+Busbar,Tidak ada di CAD,DED: kabel AWG 10,Hanya gambar presentasi,REQUIRES_VERIFICATION,"Jalur dan panjang kabel, resistansi sambungan"
+Port luar,8 lubang terbuka,-,Gambar CAD; ditutup pada model termal,PASS,-
+Tonjolan kecil pada sel (mm3 per sel),"43,6",-,"Diabaikan, 0,02 persen volume sel",PASS,-

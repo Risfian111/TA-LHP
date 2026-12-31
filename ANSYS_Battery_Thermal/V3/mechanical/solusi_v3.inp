@@ -1,0 +1,32 @@
+! Solve transien V3. Parameter dari atur.inp: BTDT_ langkah maksimum (s), BTNS_ jumlah waktu simpan, BTEQ_ 1 = PCG, 0 = sparse.
+! Langkah awal 0,5 s menggantikan 5 s pada V2, yang memicu peringatan initial time increment.
+/solu
+antype,4
+kbc,1
+*if,BTEQ_,eq,1,then
+  eqslv,pcg,1.e-8
+*else
+  eqslv,sparse
+*endif
+thopt,quasi,5.e-002
+nlhist,nsol,MAX_TEMP,temp,max
+nlhist,nsol,MIN_TEMP,temp,min
+bfe,BATTERY_CELL_01,hgen,,%QSEL%
+bfe,BATTERY_CELL_02,hgen,,%QSEL%
+bfe,BATTERY_CELL_03,hgen,,%QSEL%
+bfe,BATTERY_CELL_04,hgen,,%QSEL%
+bfe,BATTERY_CELL_05,hgen,,%QSEL%
+bfe,BATTERY_CELL_06,hgen,,%QSEL%
+autots,on
+deltim,0.5,0.25,BTDT_
+time,TAKHIR_
+timint,on
+outres,erase
+outres,all,none
+outres,nsol,-BTNS_
+outres,fflux,-BTNS_
+rescontrol,define,all,-10,2     ! titik lanjut, dua terakhir disimpan
+cnvtol,heat,,1.e-003,,1.e-006
+save
+solve
+finish

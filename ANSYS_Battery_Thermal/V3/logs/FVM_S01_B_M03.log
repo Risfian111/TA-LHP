@@ -1,0 +1,11 @@
+M03 FVM: 982488 volume, siap 1 s
+  25/249 t=125 s, iterasi 26, 46 s
+  50/249 t=250 s, iterasi 20, 95 s
+  75/249 t=374 s, iterasi 16, 147 s
+  100/249 t=499 s, iterasi 14, 179 s
+  125/249 t=624 s, iterasi 15, 224 s
+  150/249 t=749 s, iterasi 13, 262 s
+  175/249 t=873 s, iterasi 13, 299 s
+  200/249 t=998 s, iterasi 12, 335 s
+  225/249 t=1123 s, iterasi 11, 369 s
+{'kenaikan_maks_K': 0.7102488432370874, 'kenaikan_rata_akhir_K': 0.6018498065984694, 'kenaikan_evaporator_akhir_K': 0.014949853996693463, 'sisa_energi_maks_relatif': 5.211733906516387e-09, 'ram_puncak_GB': 0.42, 'waktu_total_s': 420.6}

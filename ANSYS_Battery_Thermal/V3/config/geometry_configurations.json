@@ -1,0 +1,88 @@
+{
+ "_catatan": "Panjang dalam mm. Parameter yang tidak disebut memakai V2/config/thermal_v2.json. dipakai=false berarti dicatat, tetapi tidak masuk model.",
+ "konfigurasi": {
+  "CAD_BASELINE": {
+   "arti": "Ukuran persis dari rakitan SolidWorks TA_CAHYO_AS_BUILT_V2. Dipakai untuk semua angka utama V3.",
+   "status": "PASS",
+   "terminal": true,
+   "parameter": {
+    "geometri.tebal": {
+     "nilai": 2.0,
+     "status": "PASS",
+     "sumber": "CAD BOX BATERAI, diukur dari STEP"
+    },
+    "geometri.celah": {
+     "nilai": 19.0,
+     "status": "PASS",
+     "sumber": "CAD, lima celah diukur dari STEP"
+    },
+    "geometri.sel_x0": {
+     "nilai": -122.0,
+     "status": "PASS",
+     "sumber": "CAD"
+    },
+    "geometri.ruang_z": {
+     "nilai": 105.0,
+     "status": "PASS",
+     "sumber": "CAD; clearance samping 20 mm"
+    }
+   }
+  },
+  "AS_BUILT_EXPERIMENT": {
+   "arti": "Perangkat pada sesi S06. Hanya celah 16 mm yang punya catatan sesi. Ukuran lain belum diukur pada perangkat fisik, jadi masih mengikuti CAD.",
+   "status": "REQUIRES_VERIFICATION",
+   "terminal": true,
+   "parameter": {
+    "geometri.celah": {
+     "nilai": 16.0,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Metadata sesi S06"
+    },
+    "geometri.sel_x0": {
+     "nilai": -114.5,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Deret sel dianggap tetap berpusat seperti CAD"
+    },
+    "geometri.tebal": {
+     "nilai": 1.5,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Spesifikasi awal 1,5 mm; CAD 2 mm; gambar kerja 2,1 mm",
+     "dipakai": false
+    },
+    "geometri.ruang_z": {
+     "nilai": 69.0,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Spesifikasi awal clearance 2 mm; CAD 20 mm",
+     "dipakai": false
+    }
+   }
+  },
+  "DESIGN_VARIATION": {
+   "arti": "Spesifikasi awal diterapkan bersamaan: pelat 1,5 mm dan clearance samping 2 mm. Variasi rancangan, bukan perangkat yang diuji.",
+   "status": "REQUIRES_VERIFICATION",
+   "terminal": true,
+   "parameter": {
+    "geometri.tebal": {
+     "nilai": 1.5,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Spesifikasi awal"
+    },
+    "geometri.ruang_z": {
+     "nilai": 69.0,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Spesifikasi awal: 65 + 2 x 2 mm"
+    },
+    "geometri.tutup_z0": {
+     "nilai": -34.5,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Tutup mengikuti lebar ruang"
+    },
+    "geometri.tutup_z1": {
+     "nilai": 29.5,
+     "status": "REQUIRES_VERIFICATION",
+     "sumber": "Celah buka tutup tetap 5 mm"
+    }
+   }
+  }
+ }
+}

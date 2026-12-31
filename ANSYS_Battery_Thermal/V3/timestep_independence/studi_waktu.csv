@@ -1,0 +1,16 @@
+﻿Solver,Level_mesh,dt_maks_s,Maksimum_sel_K,Rata-rata_sel_K,Rata-rata_evaporator_K,Waktu_hitung_s,Beda_maks_terhadap_1_s_K,Status_batas_0.005_K
+FVM,M02,20,0.72779,0.64122,0.15151,76,,
+FVM,M02,10,0.73060,0.64198,0.15152,110,,
+FVM,M02,5,0.73174,0.64236,0.15153,45,,
+FVM,M02,2.5,,,,,,NOT_RUN
+FVM,M02,1,,,,,,NOT_RUN
+FEM,M01,20,,,,,,NOT_RUN
+FEM,M01,10,,,,,,NOT_RUN
+FEM,M01,5,0.72741,0.63608,0.15546,81,,
+FEM,M01,2.5,,,,,,NOT_RUN
+FEM,M01,1,,,,,,NOT_RUN
+ANSYS APDL,M01,20,,,,,,NOT_RUN
+ANSYS APDL,M01,10,,,,,,NOT_RUN
+ANSYS APDL,M01,5,,,,,,NOT_RUN
+ANSYS APDL,M01,2.5,,,,,,NOT_RUN
+ANSYS APDL,M01,1,,,,,,NOT_RUN

@@ -1,0 +1,20 @@
+{
+ "_catatan": "Pilihan arus V3. Kedua sensor belum dikalibrasi, jadi JK BMS dipakai sebagai acuan perhitungan karena sama dengan V1 dan V2, bukan karena terbukti lebih akurat.",
+ "sumber": {
+  "CURRENT_JK_BMS": {
+   "berkas": "S01_2WW_JK_BMS.csv",
+   "status": "REQUIRES_VERIFICATION",
+   "catatan": "V/I lebih dekat ke nilai nominal resistor, tetapi resistor itu sendiri belum diukur."
+  },
+  "CURRENT_INA226": {
+   "berkas": "S01_2WW_INA226.csv",
+   "status": "REQUIRES_VERIFICATION",
+   "catatan": "Rasio terhadap JK hampir konstan 0.632. Pola ini cocok dengan salah skala shunt, belum dibuktikan."
+  },
+  "CURRENT_VALIDATED_REFERENCE": {
+   "berkas": null,
+   "status": "PENDING_DATA",
+   "catatan": "Butuh rekaman clamp meter atau shunt terkalibrasi pada sesi yang sama."
+  }
+ }
+}

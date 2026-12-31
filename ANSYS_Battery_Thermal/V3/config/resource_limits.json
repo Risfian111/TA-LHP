@@ -1,0 +1,12 @@
+{
+ "_catatan": "Pengaman buatan proyek ini, bukan batas lisensi ANSYS. Batas simpul dari lisensi (misalnya ANSYS Student) ditetapkan ANSYS dan tidak diubah di sini.",
+ "profil_simpul_maks": {"STANDARD": 400000, "HIGH": 1500000, "ULTRA": 4000000, "EXTREME": 15000000, "CUSTOM": "isi BT_MAKS_SIMPUL"},
+ "perkiraan": {
+  "_arti": "Perkiraan kasar per simpul untuk termal transien satu derajat bebas. REQUIRES_VERIFICATION: perbarui dari solve.out setelah run pertama.",
+  "ram_byte_per_simpul": 2500,
+  "disk_byte_per_simpul_tetap": 1500,
+  "disk_byte_per_simpul_per_set": 40
+ },
+ "komputer_ini": {"_arti": "Laptop pembuatan V3: RAM 15,4 GB, sekitar separuh terpakai Windows dan program lain.", "ram_fisik_GB": 15.4, "ram_bisa_dipakai_GB": 6.0},
+ "cadangan": {"ram_GB": 2.0, "disk_GB": 5.0}
+}

@@ -1,0 +1,377 @@
+{
+"jumlah_kontak": 62,
+"kontak": [
+{
+"a": "Battery_Cell_01",
+"b": "Cu_Floor__25",
+"luas_mm2": 1430.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_02",
+"b": "Cu_Floor__32",
+"luas_mm2": 1430.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_03",
+"b": "Cu_Floor__32",
+"luas_mm2": 1430.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_04",
+"b": "Cu_Floor__32",
+"luas_mm2": 1430.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_05",
+"b": "Cu_Floor__32",
+"luas_mm2": 1430.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_06",
+"b": "Cu_Floor__32",
+"luas_mm2": 280.761,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_06",
+"b": "Cu_Floor__39",
+"luas_mm2": 130.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Battery_Cell_06",
+"b": "Cu_Floor__46",
+"luas_mm2": 1019.239,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__25",
+"b": "Air_Gap_12",
+"luas_mm2": 605.761,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__25",
+"b": "Air_End_Left",
+"luas_mm2": 1950.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__25",
+"b": "Air_Side_Front",
+"luas_mm2": 1226.388,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__25",
+"b": "Air_Side_Rear",
+"luas_mm2": 1226.388,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Gap_12",
+"luas_mm2": 629.239,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Gap_23",
+"luas_mm2": 1235.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Gap_34",
+"luas_mm2": 1235.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Gap_45",
+"luas_mm2": 1235.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Gap_56",
+"luas_mm2": 1235.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Side_Front",
+"luas_mm2": 3560.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__32",
+"b": "Air_Side_Rear",
+"luas_mm2": 3560.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__39",
+"b": "Air_Side_Front",
+"luas_mm2": 40.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__39",
+"b": "Air_Side_Rear",
+"luas_mm2": 40.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__46",
+"b": "Air_End_Right",
+"luas_mm2": 3055.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__46",
+"b": "Air_Side_Front",
+"luas_mm2": 1253.612,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Floor__46",
+"b": "Air_Side_Rear",
+"luas_mm2": 1253.612,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Inner_Left__02",
+"b": "Air_End_Left",
+"luas_mm2": 9490.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Left__02",
+"b": "Air_Side_Front",
+"luas_mm2": 2920.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Left__02",
+"b": "Air_Side_Rear",
+"luas_mm2": 2920.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Left__02",
+"b": "Air_Headspace",
+"luas_mm2": 5040.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Right__02",
+"b": "Air_End_Right",
+"luas_mm2": 9490.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Right__02",
+"b": "Air_Side_Front",
+"luas_mm2": 2920.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Right__02",
+"b": "Air_Side_Rear",
+"luas_mm2": 2920.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Right__02",
+"b": "Air_Headspace",
+"luas_mm2": 5040.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__01",
+"b": "Air_Side_Front",
+"luas_mm2": 8952.6324,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__01",
+"b": "Air_Headspace",
+"luas_mm2": 2943.3312,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__02",
+"b": "Air_Side_Front",
+"luas_mm2": 25988.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__02",
+"b": "Air_Headspace",
+"luas_mm2": 8544.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__03",
+"b": "Air_Side_Front",
+"luas_mm2": 292.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__03",
+"b": "Air_Headspace",
+"luas_mm2": 96.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__04",
+"b": "Air_Side_Front",
+"luas_mm2": 9151.3676,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Front__04",
+"b": "Air_Headspace",
+"luas_mm2": 3008.6688,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__01",
+"b": "Air_Side_Rear",
+"luas_mm2": 8952.6324,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__01",
+"b": "Air_Headspace",
+"luas_mm2": 2943.3312,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__02",
+"b": "Air_Side_Rear",
+"luas_mm2": 25988.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__02",
+"b": "Air_Headspace",
+"luas_mm2": 8544.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__03",
+"b": "Air_Side_Rear",
+"luas_mm2": 292.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__03",
+"b": "Air_Headspace",
+"luas_mm2": 96.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__04",
+"b": "Air_Side_Rear",
+"luas_mm2": 9151.3676,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Inner_Rear__04",
+"b": "Air_Headspace",
+"luas_mm2": 3008.6688,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__18",
+"b": "Cu_Lid",
+"luas_mm2": 200.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__18",
+"b": "Air_Lid_Slot",
+"luas_mm2": 10.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__24",
+"b": "Cu_Lid",
+"luas_mm2": 122.6388,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__25",
+"b": "Air_Lid_Slot",
+"luas_mm2": 122.6388,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__30",
+"b": "Cu_Lid",
+"luas_mm2": 356.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__31",
+"b": "Air_Lid_Slot",
+"luas_mm2": 356.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__36",
+"b": "Cu_Lid",
+"luas_mm2": 4.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__37",
+"b": "Air_Lid_Slot",
+"luas_mm2": 4.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__42",
+"b": "Cu_Lid",
+"luas_mm2": 125.3612,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__43",
+"b": "Air_Lid_Slot",
+"luas_mm2": 125.3612,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Ring_Top__49",
+"b": "Cu_Lid",
+"luas_mm2": 200.0,
+"tcc_W_m2K": 250.0
+},
+{
+"a": "Cu_Ring_Top__49",
+"b": "Air_Lid_Slot",
+"luas_mm2": 10.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Lid",
+"b": "Air_Headspace",
+"luas_mm2": 30400.0,
+"tcc_W_m2K": 100000.0
+},
+{
+"a": "Cu_Lid",
+"b": "Air_Lid_Slot",
+"luas_mm2": 608.0,
+"tcc_W_m2K": 100000.0
+}
+]
+}

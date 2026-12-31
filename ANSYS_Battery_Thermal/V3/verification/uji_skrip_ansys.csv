@@ -1,0 +1,28 @@
+﻿Skrip,Keadaan,Status,Harus_ada,Tidak_boleh_ada
+SpaceClaim,STEP normal,PASS,STEP terbaca: 254 benda; Komponen RUANG: 41 benda; Komponen TUTUP: 1 benda; DONE,FAILED
+SpaceClaim,"Kotak batas longgar 0,4 mm",PASS,STEP terbaca: 254 benda; DONE,FAILED
+SpaceClaim,Satu benda hilang,PASS,Terbaca 253 dari 254; FAILED,DONE
+SpaceClaim,"Satu volume bergeser 0,1%",PASS,cocok dengan []; FAILED,DONE
+Workbench,Normal,PASS,"254 benda, material terpasang; Automatic untuk 1 benda bebas; untuk 62 pasangan; CEK KONTAK LULUS: 62; MESH AUTO; langkah=5 [s]; awal=0.5 [s]; arsip dibuat; KELUARAN 14 berkas; CEK HASIL LULUS",PERINGATAN; FAILED
+Workbench,"Mesh saja, lalu berhenti",PASS,Mesh dan model siap; proyek disimpan; DONE,SOLVE; FAILED
+Workbench,Lanjut dari proyek bermesh,PASS,Melanjutkan proyek: 127000 simpul; CEK KONTAK LULUS: 62; SOLVE; CEK HASIL LULUS,FAILED
+Workbench,Lanjut tanpa proyek,PASS,tidak ada; FAILED,SOLVE
+Workbench,"Arus INA226, dt 1 s",PASS,langkah=1 [s]; CEK HASIL TIDAK LULUS,FAILED
+Workbench,MultiZone tidak lengkap,PASS,dikembalikan ke Automatic; CEK HASIL LULUS,FAILED
+Workbench,Satu kontak tidak terdeteksi,PASS,Kontak belum terdeteksi; FAILED,SOLVE
+Workbench,Kontak otomatis berlebih,PASS,Contact Region 99 dimatikan; CEK KONTAK LULUS: 62; CEK HASIL LULUS,FAILED
+Workbench,Nilai kontak tertulis otomatis,PASS,konduktansi otomatis; FAILED,SOLVE
+Workbench,Luas muka tidak terbaca,PASS,PERINGATAN: luas muka; CEK HASIL LULUS,FAILED
+Workbench,Sizing ditolak,PASS,tidak dipasang; CEK HASIL LULUS,FAILED
+Workbench,Mutu elemen nol,PASS,bermutu nol; FAILED,SOLVE
+Workbench,Mesh melebihi batas profil,PASS,PENDING_RESOURCES; proyek disimpan; FAILED,SOLVE
+Workbench,Profil lebih tinggi,PASS,SUMBER DAYA: 1270000 simpul; CEK HASIL LULUS,FAILED
+Workbench,RAM tidak cukup,PASS,PENDING_RESOURCES: RAM; proyek disimpan; FAILED,SOLVE
+Workbench,"RAM tidak cukup, dipaksa",PASS,tetap dilanjutkan; CEK HASIL LULUS,FAILED
+Workbench,Rekap terpotong,PASS,CEK HASIL tidak dapat dihitung,CEK HASIL LULUS
+Workbench,Hasil menyimpang 30%,PASS,CEK HASIL TIDAK LULUS,CEK HASIL LULUS
+Workbench,Solve gagal,PASS,Gagal solve; memori tidak cukup; solver berhenti; proyek disimpan; FAILED,CEK HASIL
+Workbench,Lisensi tidak aktif,PASS,valid license; FAILED,material terpasang
+Workbench,Kelompok B,PASS,benda dimatikan; Pendinginan_parametrik; CEK KONTAK LULUS: 62,FAILED
+Workbench,Skenario tanpa data,PASS,PENDING_DATA; FAILED,material LFP
+Workbench,Geometri belum dibuat,PASS,Jalankan BUILD_SPACECLAIM_V3.py; FAILED,material LFP

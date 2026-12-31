@@ -1,0 +1,17 @@
+deck dibaca 26 s: 494952 elemen, 516034 simpul, 612 simpul yatim dihapus
+PASS Jumlah elemen dan simpul sesuai penulis                  494952, 516034
+  kontak 102: 1045 muka, target 3424, TCC 250
+  kontak 104: 2379 muka, target 3424, TCC 250
+  kontak 106: 334 muka, target 334, TCC 250
+PASS Setiap simpul FEM ada di deck, satu lawan satu           516034 simpul
+PASS Koordinat simpul sama                                    selisih maks 4.9e-11 m
+PASS Jumlah elemen tiap benda = FEM                           25 benda aktif, paling sedikit 144 elemen
+PASS Matriks konduksi, kontak, konveksi = FEM V3              selisih relatif 2.0e-08
+PASS Matriks kapasitas panas = FEM V3                         selisih relatif 8.7e-09
+PASS Volume enam sel                                          208.7800 cm3
+PASS Luas konveksi luar                                       0.290884 m2
+PASS Muka kontak berpasangan persis                           8580.0 mm2, 23340.0 mm2, 1008.0 mm2
+PASS Kontak bonded, termal saja                               3 pasang
+PASS Normal kontak dan target keluar                          kaidah tangan kanan
+PASS Komponen sel dan evaporator benar                        7 komponen
+12 pemeriksaan, 0 FAIL, 170 s

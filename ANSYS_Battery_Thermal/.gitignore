@@ -28,3 +28,12 @@ V2/logs/tes_tulis.tmp
 06_ANSYS_Workbench/_ProjectScratch/
 17_Test_Logs/ansys_v241_license_check.log
 07_ANSYS_Mechanical/S01_A_ANSYS.dat
+# V3: sama seperti V2
+V3/**/_medan*.npz
+V3/mechanical/dat/*.dat
+V3/hasil_dat_*/
+V3/logs/workbench_*.log
+V3/logs/mechanical_*.log
+V3/logs/spaceclaim_*.log
+V3/logs/tes_tulis.tmp
+V3/verification/_*/

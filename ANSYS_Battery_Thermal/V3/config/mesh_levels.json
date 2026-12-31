@@ -1,0 +1,237 @@
+{
+ "_catatan": "Dibuat mesh/TENTUKAN_LEVEL.py. target_elemen adalah rencana; elemen adalah jumlah grid yang dihitung. Berhasil atau tidaknya tiap level ada di mesh_independence/, bukan di sini. FEM juga dipakai deck ANSYS APDL.",
+ "level": {
+  "M01": {
+   "target_elemen": 250000,
+   "FEM": {
+    "h": 15.05,
+    "sel": 3.15,
+    "atas": 9.1,
+    "udara_dinding": 6.65,
+    "dinding": 2,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 278120
+   },
+   "FVM": {
+    "h": 9.40122,
+    "sel": 1.9677,
+    "atas": 5.68446,
+    "udara_dinding": 4.15403,
+    "dinding": 2,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 245037
+   }
+  },
+  "M02": {
+   "target_elemen": 500000,
+   "FEM": {
+    "h": 8.45834,
+    "sel": 1.77035,
+    "atas": 5.11435,
+    "udara_dinding": 3.73741,
+    "dinding": 2,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 494952
+   },
+   "FVM": {
+    "h": 6.44026,
+    "sel": 1.34796,
+    "atas": 3.89411,
+    "udara_dinding": 2.8457,
+    "dinding": 2,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 496762
+   }
+  },
+  "M03": {
+   "target_elemen": 1000000,
+   "FEM": {
+    "h": 5.56485,
+    "sel": 1.16474,
+    "atas": 3.36479,
+    "udara_dinding": 2.45889,
+    "dinding": 4,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 953160
+   },
+   "FVM": {
+    "h": 5.56485,
+    "sel": 1.16474,
+    "atas": 3.36479,
+    "udara_dinding": 2.45889,
+    "dinding": 4,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 982488
+   }
+  },
+  "M04": {
+   "target_elemen": 2000000,
+   "FEM": {
+    "h": 3.40424,
+    "sel": 0.71252,
+    "atas": 2.05838,
+    "udara_dinding": 1.5042,
+    "dinding": 4,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 1964310
+   },
+   "FVM": {
+    "h": 3.55238,
+    "sel": 0.74352,
+    "atas": 2.14795,
+    "udara_dinding": 1.56966,
+    "dinding": 4,
+    "cincin": [
+     2,
+     4,
+     3
+    ],
+    "elemen": 1999156
+   }
+  },
+  "M05": {
+   "target_elemen": 5000000,
+   "FEM": {
+    "h": 2.27164,
+    "sel": 0.47546,
+    "atas": 1.37355,
+    "udara_dinding": 1.00375,
+    "dinding": 6,
+    "cincin": [
+     3,
+     4,
+     3
+    ],
+    "elemen": 4957680
+   },
+   "FVM": {
+    "h": 2.43879,
+    "sel": 0.51044,
+    "atas": 1.47462,
+    "udara_dinding": 1.07761,
+    "dinding": 6,
+    "cincin": [
+     3,
+     4,
+     3
+    ],
+    "elemen": 4975104
+   }
+  },
+  "M06": {
+   "target_elemen": 10000000,
+   "FEM": {
+    "h": 1.76437,
+    "sel": 0.36929,
+    "atas": 1.06683,
+    "udara_dinding": 0.7796,
+    "dinding": 8,
+    "cincin": [
+     4,
+     5,
+     3
+    ],
+    "elemen": 9974296
+   },
+   "FVM": {
+    "h": 1.83255,
+    "sel": 0.38356,
+    "atas": 1.10805,
+    "udara_dinding": 0.80973,
+    "dinding": 8,
+    "cincin": [
+     4,
+     5,
+     3
+    ],
+    "elemen": 9943560
+   }
+  },
+  "M07": {
+   "target_elemen": 20000000,
+   "FEM": {
+    "h": 1.33296,
+    "sel": 0.27899,
+    "atas": 0.80597,
+    "udara_dinding": 0.58898,
+    "dinding": 10,
+    "cincin": [
+     5,
+     7,
+     5
+    ],
+    "elemen": 19863582
+   },
+   "FVM": {
+    "h": 1.39274,
+    "sel": 0.2915,
+    "atas": 0.84212,
+    "udara_dinding": 0.61539,
+    "dinding": 10,
+    "cincin": [
+     5,
+     6,
+     4
+    ],
+    "elemen": 19951488
+   }
+  },
+  "M08": {
+   "target_elemen": 30000000,
+   "FEM": {
+    "h": 1.13344,
+    "sel": 0.23723,
+    "atas": 0.68533,
+    "udara_dinding": 0.50082,
+    "dinding": 12,
+    "cincin": [
+     6,
+     8,
+     5
+    ],
+    "elemen": 29971242
+   },
+   "FVM": {
+    "h": 1.20222,
+    "sel": 0.25163,
+    "atas": 0.72692,
+    "udara_dinding": 0.53121,
+    "dinding": 12,
+    "cincin": [
+     6,
+     7,
+     5
+    ],
+    "elemen": 29988630
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+﻿Parameter,Nilai,Maksimum_sel_K,Rata-rata_sel_K,Rata-rata_evaporator_K,Perubahan_maks_sel_persen,Status
+Acuan,"Kontak 250, clearance 20 mm, h 8, R 4 mOhm, JK BMS",0.73174,0.64236,0.15153,0.0,PASS
+Kontak sel ke lantai,50 W/m2K,,,,,NOT_RUN
+Kontak sel ke lantai,1000 W/m2K,,,,,NOT_RUN
+Kontak sel ke lantai,2000 W/m2K,,,,,NOT_RUN
+Clearance samping,2 mm,,,,,NOT_RUN
+Konveksi luar,4 W/m2K,,,,,NOT_RUN
+Konveksi luar,12 W/m2K,,,,,NOT_RUN
+Konveksi dasar kotak,8 W/m2K,,,,,NOT_RUN
+k efektif udara,"x 0,5",,,,,NOT_RUN
+k efektif udara,"x 1,5",,,,,NOT_RUN
+Nu celah antarsel dan samping,"1,5",,,,,NOT_RUN
+Terminal,dihapus,,,,,NOT_RUN
+Resistansi internal sel,3 mOhm,,,,,NOT_RUN
+Resistansi internal sel,7 mOhm,,,,,NOT_RUN
+Sumber arus,INA226,0.29253,0.25670,0.06069,-60.0,PASS
+Geometri,AS_BUILT_EXPERIMENT,0.73560,0.64583,0.14945,+0.5,PASS
+Geometri,DESIGN_VARIATION,0.69225,0.61458,0.21013,-5.4,PASS

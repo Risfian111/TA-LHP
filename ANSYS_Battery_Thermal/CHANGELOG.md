@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.0 – 31 Desember 2026
+
+Model V3 ada di folder `V3`. Rinciannya di [CHANGELOG_V3](V3/documentation/CHANGELOG_V3.md). ANSYS V3 belum dijalankan.
+
 ## 2.0.0 – 31 Desember 2026
 
 Model V2 dengan geometri dari CAD terbaru ada di folder `V2`. Rinciannya di [CHANGELOG_V2](V2/documentation/CHANGELOG_V2.md).

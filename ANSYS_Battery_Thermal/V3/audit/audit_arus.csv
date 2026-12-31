@@ -1,0 +1,10 @@
+﻿Besaran,JK BMS,INA226
+Arus maksimum (A),10.6370,6.8570
+Arus RMS seluruh durasi (A),9.4622,5.9838
+Muatan keluar (Ah),3.0717,1.9437
+"Panas pack maksimum, R 4 mOhm (W)",2.7155,1.1284
+Energi panas pack (J),2670.4815,1067.9659
+"V/I saat 1 resistor (ohm), nominal 3.30",3.6850,5.6869
+"V/I saat 2 resistor (ohm), nominal 1.65",1.9024,2.9493
+"Rasio INA226/JK saat beban penuh, median (95%)",1,0.6319 (0.6282 sampai 0.6364)
+Titik contoh t = 83.1 s (A),10.561,6.700

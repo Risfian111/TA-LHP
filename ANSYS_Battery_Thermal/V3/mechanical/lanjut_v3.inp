@@ -1,0 +1,5 @@
+! Lanjutkan solve yang terputus dari titik lanjut terakhir di folder kerja yang sama.
+/solu
+antype,,rest
+solve
+finish

@@ -1,0 +1,28 @@
+deck dibaca 7 s: 278120 elemen, 291182 simpul, 416 simpul yatim dihapus
+PASS Jumlah elemen dan simpul sesuai penulis                  278120, 291182
+  kontak 102: 528 muka, target 1704, TCC 250
+  kontak 104: 1176 muka, target 1704, TCC 250
+  kontak 106: 234 muka, target 234, TCC 250
+PASS Setiap simpul FEM ada di deck, satu lawan satu           291182 simpul
+PASS Koordinat simpul sama                                    selisih maks 5.0e-11 m
+PASS Jumlah elemen tiap benda = FEM                           25 benda aktif, paling sedikit 142 elemen
+PASS Matriks konduksi, kontak, konveksi = FEM V3              selisih relatif 1.1e-08
+PASS Matriks kapasitas panas = FEM V3                         selisih relatif 7.3e-09
+PASS Volume enam sel                                          208.7800 cm3
+PASS Luas konveksi luar                                       0.290884 m2
+PASS Muka kontak berpasangan persis                           8580.0 mm2, 23340.0 mm2, 1008.0 mm2
+PASS Kontak bonded, termal saja                               3 pasang
+PASS Normal kontak dan target keluar                          kaidah tangan kanan
+PASS Komponen sel dan evaporator benar                        7 komponen
+solve dari berkas: 249 langkah, 107 s, kenaikan puncak semua langkah 0.72740 K
+S01_A V3, dihitung ANSYS Mechanical APDL. Kenaikan suhu dari suhu awal.
+Maksimum sel                 0.7271 K, beda dari acuan   -0.05 persen
+Rata-rata sel, akhir         0.6349 K, beda dari acuan   -0.18 persen
+Rata-rata evaporator, akhir  0.1561 K, beda dari acuan    0.39 persen
+Sel terpanas: sel 3.   21.44 C pada   1167.9 s. Waktu akhir   1242.8 s
+LULUS: semua selisih paling banyak 2 persen
+PASS POST1: semua perintah dikenali dan rekap lengkap     350 baris
+PASS POST1: rata-rata sel = hitungan numpy                selisih maks 4.5e-07 C
+PASS POST1: maksimum sel = hitungan numpy                 21.4371 C
+PASS Hasil dari berkas lolos pemeriksaan 2 persen di POST1 Maksimum sel                 0.7271 K, beda dari acuan   -0.05 persen
+16 pemeriksaan, 0 FAIL, 251 s

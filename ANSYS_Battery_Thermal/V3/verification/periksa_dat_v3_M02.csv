@@ -1,0 +1,13 @@
+﻿Pemeriksaan,Status,Bukti
+Jumlah elemen dan simpul sesuai penulis,PASS,"494952, 516034"
+"Setiap simpul FEM ada di deck, satu lawan satu",PASS,516034 simpul
+Koordinat simpul sama,PASS,selisih maks 4.9e-11 m
+Jumlah elemen tiap benda = FEM,PASS,"25 benda aktif, paling sedikit 144 elemen"
+"Matriks konduksi, kontak, konveksi = FEM V3",PASS,selisih relatif 2.0e-08
+Matriks kapasitas panas = FEM V3,PASS,selisih relatif 8.7e-09
+Volume enam sel,PASS,208.7800 cm3
+Luas konveksi luar,PASS,0.290884 m2
+Muka kontak berpasangan persis,PASS,"8580.0 mm2, 23340.0 mm2, 1008.0 mm2"
+"Kontak bonded, termal saja",PASS,3 pasang
+Normal kontak dan target keluar,PASS,kaidah tangan kanan
+Komponen sel dan evaporator benar,PASS,7 komponen
