@@ -6,6 +6,10 @@ import numpy as np
 V3 = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(V3, "config")); import model_v3 as m3; mv = m3.mv; sys.path.insert(0, os.path.join(m3.V2, "verification")); from COMPARE_ANSYS_FEM_FVM import riwayat, rekap, metrik
 KU = ("kenaikan_maks_K", "kenaikan_rata_akhir_K", "kenaikan_evaporator_akhir_K"); NM = ("Maksimum sel", "Rata-rata sel", "Rata-rata evaporator"); LV = m3.baca("config", "mesh_levels.json")["level"]; BT = m3.baca("config", "resource_limits.json"); T0 = 20.71
 D = lambda *p: os.path.join(V3, "results", *p)
+# Laptop tertidur 1354 s (31-12-2026, 12:25:49 sampai 12:48:23, log Windows) saat run ini. ringkasan.json tetap mencatat waktu mentah.
+TIDUR = {("FVM", "M06", 3556.1): 1354}
+
+
 def info(*p): f = D(*p, "ringkasan.json"); return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else None
 def tulis(f, kepala, isi):
     with open(os.path.join(V3, *f.split("/")), "w", newline="", encoding="utf-8-sig") as h: w = csv.writer(h); w.writerow(kepala); w.writerows(isi)
@@ -48,7 +52,7 @@ def mesh(A):
             i = info("S01_A", s, l)
             if not i:
                 but = n * (2900 if s == "FEM" else 310) / 1e9; B.append([s, l, n, "", "", g(ukuran(n), 3)] + [""] * 10 + ["PENDING_RESOURCES" if but > BT["komputer_ini"]["ram_bisa_dipakai_GB"] else "NOT_RUN"]); continue
-            e = i.get("volume_kendali") or i["elemen"]; P[l] = (e, [i[k] for k in KU]); B.append([s, l, n, e, i.get("simpul", e), g(ukuran(e), 3), g(i["mutu_min"], 4), g(i["mutu_rata"], 4), g(i.get("jacobian_terskala_min"), 3), g(i.get("rasio_aspek_maks"), 1), *[g(i[k]) for k in KU], g(i["ram_puncak_GB"], 2), g(i["waktu_total_s"], 0), "%.1e" % i["sisa_energi_maks_relatif"], "PASS"])
+            e = i.get("volume_kendali") or i["elemen"]; P[l] = (e, [i[k] for k in KU]); B.append([s, l, n, e, i.get("simpul", e), g(ukuran(e), 3), g(i["mutu_min"], 4), g(i["mutu_rata"], 4), g(i.get("jacobian_terskala_min"), 3), g(i.get("rasio_aspek_maks"), 1), *[g(i[k]) for k in KU], g(i["ram_puncak_GB"], 2), g(i["waktu_total_s"] - TIDUR.get((s, l, i["waktu_total_s"]), 0), 0), "%.1e" % i["sisa_energi_maks_relatif"], "PASS"])
         L = list(P)
         for a, b in zip(L, L[1:]): e = [P[b][1][k] - P[a][1][k] for k in range(3)]; m = max(map(abs, e)); K.append([s, "%s ke %s" % (a, b), *[g(v) for v in e], g(100 * abs(e[0]) / P[b][1][0], 2), "PASS" if m <= .01 else "FAIL", "PASS" if m <= .005 else "FAIL"])
         if len(L) >= 3:

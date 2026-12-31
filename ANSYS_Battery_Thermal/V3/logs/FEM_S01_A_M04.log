@@ -1,0 +1,11 @@
+M04 FEM: 1964310 elemen, 2021952 simpul, siap 105 s
+  25/249 t=125 s, iterasi 34, 123 s
+  50/249 t=250 s, iterasi 26, 284 s
+  75/249 t=374 s, iterasi 22, 432 s
+  100/249 t=499 s, iterasi 20, 560 s
+  125/249 t=624 s, iterasi 19, 670 s
+  150/249 t=749 s, iterasi 17, 777 s
+  175/249 t=873 s, iterasi 16, 881 s
+  200/249 t=998 s, iterasi 15, 974 s
+  225/249 t=1123 s, iterasi 13, 1065 s
+{'kenaikan_maks_K': 0.729891136232781, 'kenaikan_rata_akhir_K': 0.639552957750869, 'kenaikan_evaporator_akhir_K': 0.15332401502329063, 'sisa_energi_maks_relatif': 1.0351417465823957e-09, 'ram_puncak_GB': 4.26, 'waktu_total_s': 1308.1}

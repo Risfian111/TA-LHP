@@ -78,7 +78,7 @@ def g10():
     for a, k, t in zip(ax, ("RAM_puncak_GB", "Waktu_s"), ("RAM puncak (GB)", "Waktu hitung (menit)")):
         for s, w, mk in (("FEM", B, "o"), ("FVM", O, "s")): q = [(int(r["Elemen"]) / 1e6, float(r[k]) / (60 if k == "Waktu_s" else 1)) for r in M if r["Solver"] == s]; a.plot(*zip(*q), color=w, marker=mk, ms=5, label=s + " Python")
         a.set_xscale("log"); a.set_yscale("log"); a.set_title(t); a.set_xlabel("Juta elemen"); juta(a); y = [.2, .5, 1, 2, 4] if k[0] == "R" else [.3, 1, 3, 10, 30, 100]; a.set_yticks(y, [("%g" % v).replace(".", ",") for v in y]); a.minorticks_off()
-    ax[0].legend(); simpan(f, "G10_kebutuhan_komputer", "RAM dan waktu terukur tiap level pada laptop ini, sebagian dihitung bersamaan dengan run lain")
+    ax[0].legend(); simpan(f, "G10_kebutuhan_komputer", "RAM dan waktu terukur tiap level pada laptop ini, sebagian dihitung bersamaan dengan run lain. FVM M06 sudah dikurangi 1.354 s saat laptop tidur")
 
 
 if __name__ == "__main__":

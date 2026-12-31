@@ -8,6 +8,8 @@ Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. 
 
 V3 menambah terminal pada model termal, mesh heksahedral 278 ribu sampai 30 juta elemen untuk ANSYS, dan pemeriksaan RAM sebelum solve. V3 sudah dihitung dengan FEM dan FVM Python. **Di ANSYS, V3 belum dijalankan.**
 
+Kenaikan suhu maksimum S01-A pada V3 adalah 0,730 K (FEM, 1,96 juta elemen) dan 0,731 K (FVM, 9,94 juta elemen).
+
 | Dokumen | Isi |
 |---|---|
 | [Panduan V3](V3/documentation/PANDUAN_V3.md) | Menjalankan di komputer berlisensi dan menghitung ulang |

@@ -1,18 +1,18 @@
 ﻿Parameter,Nilai,Maksimum_sel_K,Rata-rata_sel_K,Rata-rata_evaporator_K,Perubahan_maks_sel_persen,Status
 Acuan,"Kontak 250, clearance 20 mm, h 8, R 4 mOhm, JK BMS",0.73174,0.64236,0.15153,0.0,PASS
-Kontak sel ke lantai,50 W/m2K,,,,,NOT_RUN
-Kontak sel ke lantai,1000 W/m2K,,,,,NOT_RUN
-Kontak sel ke lantai,2000 W/m2K,,,,,NOT_RUN
-Clearance samping,2 mm,,,,,NOT_RUN
-Konveksi luar,4 W/m2K,,,,,NOT_RUN
-Konveksi luar,12 W/m2K,,,,,NOT_RUN
-Konveksi dasar kotak,8 W/m2K,,,,,NOT_RUN
-k efektif udara,"x 0,5",,,,,NOT_RUN
-k efektif udara,"x 1,5",,,,,NOT_RUN
-Nu celah antarsel dan samping,"1,5",,,,,NOT_RUN
-Terminal,dihapus,,,,,NOT_RUN
-Resistansi internal sel,3 mOhm,,,,,NOT_RUN
-Resistansi internal sel,7 mOhm,,,,,NOT_RUN
+Kontak sel ke lantai,50 W/m2K,0.77757,0.72642,0.09874,+6.3,PASS
+Kontak sel ke lantai,1000 W/m2K,0.69321,0.57349,0.19330,-5.3,PASS
+Kontak sel ke lantai,2000 W/m2K,0.68224,0.55478,0.20431,-6.8,PASS
+Clearance samping,2 mm,0.68022,0.59724,0.18157,-7.0,PASS
+Konveksi luar,4 W/m2K,0.73277,0.64471,0.16632,+0.1,PASS
+Konveksi luar,12 W/m2K,0.73084,0.64032,0.13914,-0.1,PASS
+Konveksi dasar kotak,8 W/m2K,0.73011,0.63889,0.14166,-0.2,PASS
+k efektif udara,"x 0,5",0.75795,0.66855,0.13559,+3.6,PASS
+k efektif udara,"x 1,5",0.70945,0.62011,0.16497,-3.0,PASS
+Nu celah antarsel dan samping,"1,5",0.72789,0.63793,0.15428,-0.5,PASS
+Terminal,dihapus,0.73455,0.64363,0.15152,+0.4,PASS
+Resistansi internal sel,3 mOhm,0.54881,0.48177,0.11364,-25.0,PASS
+Resistansi internal sel,7 mOhm,1.28055,1.12414,0.26517,+75.0,PASS
 Sumber arus,INA226,0.29253,0.25670,0.06069,-60.0,PASS
 Geometri,AS_BUILT_EXPERIMENT,0.73560,0.64583,0.14945,+0.5,PASS
 Geometri,DESIGN_VARIATION,0.69225,0.61458,0.21013,-5.4,PASS

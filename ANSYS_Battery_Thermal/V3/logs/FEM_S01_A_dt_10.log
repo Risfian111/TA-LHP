@@ -1,0 +1,6 @@
+M01 FEM: 278120 elemen, 291182 simpul, siap 27 s
+  25/124 t=251 s, iterasi 16, 43 s
+  50/124 t=501 s, iterasi 14, 79 s
+  75/124 t=752 s, iterasi 12, 110 s
+  100/124 t=1002 s, iterasi 11, 137 s
+{'kenaikan_maks_K': 0.7262828994872225, 'kenaikan_rata_akhir_K': 0.6357018073958649, 'kenaikan_evaporator_akhir_K': 0.15544725286657268, 'sisa_energi_maks_relatif': 7.833287102087066e-10, 'ram_puncak_GB': 0.77, 'waktu_total_s': 193.0}

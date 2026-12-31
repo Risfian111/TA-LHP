@@ -8,4 +8,4 @@ G06_kebebasan_langkah_waktu,Kenaikan suhu terhadap langkah waktu
 G07_sensitivitas,"Pengaruh kontak, udara, konveksi, geometri, resistansi, dan sumber arus"
 G08_neraca_energi,Neraca energi S01-A
 G09_kelompok_A_dan_B,"S01-A dan S01-B, koefisien pendingin asumsi"
-G10_kebutuhan_komputer,"RAM dan waktu terukur tiap level pada laptop ini, sebagian dihitung bersamaan dengan run lain"
+G10_kebutuhan_komputer,"RAM dan waktu terukur tiap level pada laptop ini, sebagian dihitung bersamaan dengan run lain. FVM M06 sudah dikurangi 1.354 s saat laptop tidur"

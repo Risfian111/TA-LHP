@@ -2,7 +2,7 @@
 CAD_BASELINE,PASS,Ukuran dari STEP SolidWorks
 AS_BUILT_EXPERIMENT,REQUIRES_VERIFICATION,Hanya celah 16 mm yang punya catatan sesi
 DESIGN_VARIATION,REQUIRES_VERIFICATION,"Pelat 1,5 mm dan clearance 2 mm"
-Kebebasan mesh Python,PASS,"FEM M03, FVM M04"
+Kebebasan mesh Python,PASS,"FEM M04, FVM M06"
 Kebebasan mesh ANSYS,NOT_RUN,0 level selesai
 ANSYS Workbench V3 6 mm,NOT_RUN,0 run
 ANSYS M05 sampai M08,NOT_RUN,Deck siap. Pada laptop ini PENDING_RESOURCES

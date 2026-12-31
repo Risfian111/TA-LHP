@@ -1,8 +1,8 @@
 ﻿Solver,Level,Besaran,Orde_teramati,Nilai_terhalus_K,Ekstrapolasi_K,GCI_halus_persen,Keterangan
-FEM,M01 M02 M03,Maksimum sel,5.12,0.72947,,,"Orde teramati di luar 0,5 sampai 4, GCI tidak dilaporkan"
-FEM,M01 M02 M03,Rata-rata sel,6.59,0.63892,,,"Orde teramati di luar 0,5 sampai 4, GCI tidak dilaporkan"
-FEM,M01 M02 M03,Rata-rata evaporator,6.58,0.15372,,,"Orde teramati di luar 0,5 sampai 4, GCI tidak dilaporkan"
-FVM,M02 M03 M04,Maksimum sel,1.97,0.73120,0.73062,0.098,Berlaku
-FVM,M02 M03 M04,Rata-rata sel,1.99,0.64152,0.64063,0.172,Berlaku
-FVM,M02 M03 M04,Rata-rata evaporator,2.09,0.15202,0.15252,0.405,Berlaku
+FEM,M02 M03 M04,Maksimum sel,1.88,0.72989,0.73063,0.127,Berlaku
+FEM,M02 M03 M04,Rata-rata sel,0.55,0.63955,0.64404,0.877,Berlaku
+FEM,M02 M03 M04,Rata-rata evaporator,0.52,0.15332,0.15037,2.405,Berlaku
+FVM,M04 M05 M06,Maksimum sel,2.15,0.73078,0.73059,0.033,Berlaku
+FVM,M04 M05 M06,Rata-rata sel,1.89,0.64092,0.64057,0.067,Berlaku
+FVM,M04 M05 M06,Rata-rata evaporator,1.95,0.15238,0.15257,0.158,Berlaku
 ANSYS APDL,,Semua besaran,,,,,NOT_RUN: butuh tiga level
