@@ -1,0 +1,79 @@
+08:41:18 49 benda, material terpasang, 0 benda dimatikan
+08:41:18 NS Battery_Cell_01: 1 entitas
+08:41:18 NS Battery_Cell_02: 1 entitas
+08:41:19 NS Battery_Cell_03: 1 entitas
+08:41:19 NS Battery_Cell_04: 1 entitas
+08:41:19 NS Battery_Cell_05: 1 entitas
+08:41:19 NS Battery_Cell_06: 1 entitas
+08:41:19 NS Evaporator_01: 16 entitas
+08:41:19 NS Battery_Terminals: 6 entitas
+08:41:19 NS Thermal_Contact_Surface: 6 entitas
+08:41:19 Luas muka luar 0.290884 m2, acuan 0.290884
+08:41:20 NS Ambient_Exposed_Surface: 19 entitas
+08:41:20 NS Cooling_Interface: 38 entitas
+08:41:20 kontak Contact Region | Battery_Cell_01 - Cu_Floor | 250
+08:41:20 kontak Contact Region 2 | Battery_Cell_02 - Cu_Floor | 250
+08:41:20 kontak Contact Region 3 | Battery_Cell_03 - Cu_Floor | 250
+08:41:20 kontak Contact Region 4 | Battery_Cell_04 - Cu_Floor | 250
+08:41:20 kontak Contact Region 5 | Battery_Cell_05 - Cu_Floor | 250
+08:41:21 kontak Contact Region 6 | Battery_Cell_06 - Cu_Floor | 250
+08:41:21 kontak Contact Region 7 | Air_Gap_12 - Cu_Floor | 250
+08:41:21 kontak Contact Region 8 | Air_Gap_23 - Cu_Floor | 250
+08:41:21 kontak Contact Region 9 | Air_Gap_34 - Cu_Floor | 250
+08:41:21 kontak Contact Region 10 | Air_Gap_45 - Cu_Floor | 250
+08:41:21 kontak Contact Region 11 | Air_Gap_56 - Cu_Floor | 250
+08:41:21 kontak Contact Region 12 | Air_End_Left - Cu_Floor | 250
+08:41:22 kontak Contact Region 13 | Air_End_Right - Cu_Floor | 250
+08:41:22 kontak Contact Region 14 | Air_Side_Front - Cu_Floor | 250
+08:41:22 kontak Contact Region 15 | Air_Side_Rear - Cu_Floor | 250
+08:41:22 kontak Contact Region 16 | Air_End_Left - Cu_Inner_Left | 100000
+08:41:22 kontak Contact Region 17 | Air_Side_Front - Cu_Inner_Left | 100000
+08:41:22 kontak Contact Region 18 | Air_Side_Rear - Cu_Inner_Left | 100000
+08:41:22 kontak Contact Region 19 | Air_Headspace - Cu_Inner_Left | 100000
+08:41:22 kontak Contact Region 20 | Air_End_Right - Cu_Inner_Right | 100000
+08:41:23 kontak Contact Region 21 | Air_Side_Front - Cu_Inner_Right | 100000
+08:41:23 kontak Contact Region 22 | Air_Side_Rear - Cu_Inner_Right | 100000
+08:41:23 kontak Contact Region 23 | Air_Headspace - Cu_Inner_Right | 100000
+08:41:23 kontak Contact Region 24 | Air_Side_Front - Cu_Inner_Front | 100000
+08:41:23 kontak Contact Region 25 | Air_Headspace - Cu_Inner_Front | 100000
+08:41:23 kontak Contact Region 26 | Air_Side_Rear - Cu_Inner_Rear | 100000
+08:41:23 kontak Contact Region 27 | Air_Headspace - Cu_Inner_Rear | 100000
+08:41:24 kontak Contact Region 28 | Air_Lid_Slot - Cu_Ring_Top | 100000
+08:41:24 kontak Contact Region 29 | Cu_Lid - Cu_Ring_Top | 250
+08:41:24 kontak Contact Region 30 | Air_Headspace - Cu_Lid | 100000
+08:41:24 kontak Contact Region 31 | Air_Lid_Slot - Cu_Lid | 100000
+08:41:24 kontak aktif 31 untuk 31 pasangan
+08:41:24 pembagian tebal pelat: 60 rusuk x 2 lapis
+08:42:51 MESH MultiZone 6 mm | node 48533 | elemen 43378 | mutu min 0.30079311157354627 rata 0.941873454788807 | 86 s
+08:42:51 Benda tanpa elemen: ['Cu_Wick_Tube_02', 'Cu_Wick_Tube_03', 'Cu_Inner_Front', 'Cu_Wick_Tube_01', 'Air_Evap_Front_C', 'Cu_Floor', 'Cu_Partition_Front', 'Air_Evap_End', 'Air_Partition_Hole', 'Air_Evap_Rear_B', 'Air_Evap_Rear_C', 'Air_Evap_Rear_A', 'Air_Evap_Front_B', 'Cu_Outer_Right', 'Cu_Partition_Rear', 'Cu_Ring_Top', 'Cu_Inner_Right', 'Air_Comp_Front_B', 'Cu_Outer_Rear', 'Cu_Inner_Rear', 'Air_Tube_01', 'Air_Comp_Front_A', 'Air_Tube_02', 'Air_Tube_03', 'Air_Evap_Front_A', 'Cu_Outer_Front', 'Cu_Inner_Left', 'Air_Comp_Rear_A', 'Air_Comp_Rear_B', 'Cu_Outer_Left', 'Air_Comp_End']
+08:42:51 PERINGATAN: MultiZone tidak menutup 31 benda. Benda itu memakai Automatic linear, sisanya tetap MultiZone.
+08:43:09 MESH campuran 6 mm | node 154522 | elemen 227874 | mutu min 0.033918794611244023 rata 0.65005516554580434 | 18 s
+08:43:11 analisis S01_A V2: 1242 titik, akhir 1242.8 s
+08:43:14 CEK KONTAK LULUS: 31 nilai manual tertulis pada input solver
+09:21:04 SOLVE S01_A status Done | 2269 s
+09:21:05   Temperatur_total maks 21.419849395751953 [C] min 20.833295822143555 [C]
+09:21:05   Temperatur_sel maks 21.419849395751953 [C] min 21.112524032592773 [C]
+09:21:05   Temperatur_Battery_Cell_01 maks 21.393413543701172 [C] min 21.128396987915039 [C]
+09:21:05   Temperatur_Battery_Cell_02 maks 21.417625427246094 [C] min 21.167804718017578 [C]
+09:21:05   Temperatur_Battery_Cell_03 maks 21.419849395751953 [C] min 21.174678802490234 [C]
+09:21:05   Temperatur_Battery_Cell_04 maks 21.41935920715332 [C] min 21.172956466674805 [C]
+09:21:05   Temperatur_Battery_Cell_05 maks 21.416187286376953 [C] min 21.163864135742188 [C]
+09:21:05   Temperatur_Battery_Cell_06 maks 21.389984130859375 [C] min 21.112524032592773 [C]
+09:21:05   Temperatur_evaporator maks 20.980741500854492 [C] min 20.838422775268555 [C]
+09:21:05   Fluks_panas_total_sel maks 157.93077080749174 [W m^-1 m^-1] min 0.67257945334237579 [W m^-1 m^-1]
+09:21:05   Fluks_panas_arah_X maks 6.73976469039917 [W m^-1 m^-1] min -5.9318466186523438 [W m^-1 m^-1]
+09:21:05   Fluks_panas_arah_Y maks 39.691520690917969 [W m^-1 m^-1] min -148.98309326171875 [W m^-1 m^-1]
+09:21:05   Fluks_panas_arah_Z maks 51.778976440429688 [W m^-1 m^-1] min -52.136734008789063 [W m^-1 m^-1]
+09:21:05 CEK HASIL kenaikan maksimum sel                 ANSYS 0.7304 K | acuan 0.7326 K | beda -0.0022 K (-0.3%)
+09:21:05 CEK HASIL kenaikan rata-rata sel, akhir         ANSYS 0.6342 K | acuan 0.6403 K | beda -0.0062 K (-1.0%)
+09:21:05 CEK HASIL kenaikan rata-rata evaporator, akhir  ANSYS 0.1576 K | acuan 0.1536 K | beda +0.0040 K (+2.6%)
+09:21:05 CEK HASIL sel terpanas: sel 3, 21.44 C, 1170 s
+09:21:05 CEK HASIL LULUS (batas 0.02 K)
+09:21:05 MSG [Info] This solution was solved with less than 4 cores.  Up to 4 cores can be used for the solution without requiring additional High Performance Computing (HPC) licenses.  The number of solution cores can be set via Home -> Solve -> Solve Process Settings.
+
+    Note:  The above may not apply for certain l
+09:21:05 MSG [Warning] (sebelum solve) The initial time increment may be too large for this problem.  Check results carefully.  Refer to Troubleshooting in the Help System for more details.
+09:21:05 MSG [Warning] (sebelum solve) Quad map meshing failed on one or more surfaces. A surface could be narrow with many boundary edges which may not have been properly paired up for meshing.  Using hard size controls on the boundary edges to force the same number of divisions might help.
+09:21:05 MSG [Error] (sebelum solve) 
+09:21:05 MSG [Error] (sebelum solve) 
+09:21:05 DONE

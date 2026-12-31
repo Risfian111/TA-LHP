@@ -28,7 +28,7 @@ MEMBUKA BERKASNYA LANGSUNG DI ANSYS
                     Mechanical APDL, File > Read Input from. Model termuat lalu berhenti sebelum solve.
 
 STATUS
-- Model V2 belum pernah di-solve di ANSYS. Skripnya baru diuji tanpa ANSYS.
+- Model V2 mesh 6 mm sudah pernah selesai di ANSYS 2024 R1. Mesh 4 mm belum.
 - Hasil V2 yang sudah ada berasal dari FEM dan FVM Python: kenaikan suhu maksimum 0,733 dan 0,734 K.
 - LULUS berarti selisih ANSYS terhadap FEM Python tidak lebih dari 0,02 K.
 - Uji cepat (pilihan 1) hanya untuk memeriksa skrip. Angkanya bukan untuk laporan.

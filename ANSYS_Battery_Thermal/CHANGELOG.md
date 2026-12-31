@@ -4,7 +4,7 @@
 
 Model V2 dengan geometri dari CAD terbaru ada di folder `V2`. Rinciannya di [CHANGELOG_V2](V2/documentation/CHANGELOG_V2.md).
 - Run ANSYS V1 `S01_A_20261230_234220` selesai di ANSYS 2024 R1 dan lolos 23 pemeriksaan. Salinan hasil kecilnya ada di `V1_Archived`.
-- Model V2 dihitung dengan FEM dan FVM Python. Run ANSYS V2 belum ada.
+- Model V2 dihitung dengan FEM dan FVM Python. Run ANSYS V2 `S01_A_V2_6mm_20261231_083953` memberi kenaikan maksimum 0,730 K.
 
 ## 1.0.2 – 30 Desember 2026
 

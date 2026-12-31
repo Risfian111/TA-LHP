@@ -4,7 +4,7 @@ Urutan tercepat: bagian 1 di komputer kampus, lalu bagian 4. Bagian 2 dan 3 hany
 
 ## 1. Menjalankan di ANSYS Workbench
 
-Perlu ANSYS 2024 R1 atau lebih baru dengan lisensi resmi dan SpaceClaim, serta sekitar 5 GB ruang kosong.
+Perlu ANSYS 2024 R1 atau lebih baru dengan lisensi resmi dan SpaceClaim, serta sekitar 15 GB ruang kosong.
 
 1. Salin seluruh folder V2 ke disk komputer itu, misalnya `D:\ANSYS_V2`. Jangan dijalankan dari dalam ZIP atau flashdisk.
 2. Klik dua kali `JALANKAN_ANSYS_V2.bat`.
@@ -18,7 +18,7 @@ Lama run di atas adalah perkiraan dari run V1, yang selesai dalam 14 menit denga
 
 `LULUS` berarti selisih kenaikan suhu terhadap FEM Python tidak lebih dari 0,02 K. Pada uji cepat batasnya 0,08 K. Bila keluar `TIDAK LULUS`, jangan kutip angkanya dan periksa folder `logs`.
 
-**Yang sudah dan belum terbukti di ANSYS.** Percobaan 31 Desember 2026 pukul 03.39 berhasil sampai geometri 49 benda, 31 kontak, dan penulisan input solver. MultiZone gagal pada 31 benda kotak tembaga dan jaket, lalu solve berhenti karena mesh cadangannya 735.280 simpul. Skrip sekarang memakai mesh campuran: MultiZone untuk benda yang berhasil dan elemen linear otomatis untuk sisanya. Mesh campuran ini belum pernah dicoba di ANSYS. Bila mesh melebihi 400.000 simpul, skrip berhenti sebelum solve. Bila solve gagal, pesan solver masuk ke log, dan bagian 2 tetap bisa dipakai.
+**Yang sudah dan belum terbukti di ANSYS.** Pilihan 1 dan 2 sudah selesai dan `LULUS`. MultiZone gagal pada 31 benda kotak tembaga dan jaket, lalu skrip memakai elemen linear otomatis untuk benda itu. Pesan `.uns` dan `.tin` dari mesher boleh diabaikan selama log menulis `MESH campuran`. Pilihan 3 berhenti karena disk penuh, jadi siapkan sekitar 30 GB dan jalankan satu run saja dalam satu waktu. Skrip berhenti sebelum solve bila mesh melebihi 400.000 simpul.
 
 ## 2. Menjalankan berkas .dat langsung di solver
 

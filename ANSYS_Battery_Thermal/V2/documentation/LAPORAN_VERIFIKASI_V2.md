@@ -2,7 +2,7 @@
 
 Dua solver Python dengan mesh terpisah memberi kenaikan suhu sel maksimum 0,7329 K (FEM) dan 0,7341 K (FVM). Selisihnya 1,2 mK. Yang diperiksa di sini adalah kebenaran hitungan. Kecocokan model dengan alat sebenarnya belum dibuktikan, karena suhu terukur yang terkalibrasi belum ada.
 
-**Model V2 belum pernah diselesaikan di ANSYS.** Berkas `.dat` dan skrip Workbench baru diperiksa tanpa ANSYS.
+Run ANSYS V2 `S01_A_V2_6mm_20261231_083953` sudah ada dan ikut dibandingkan.
 
 ## Status
 
@@ -19,7 +19,7 @@ Dua solver Python dengan mesh terpisah memberi kenaikan suhu sel maksimum 0,7329
 | Neraca energi | PASS | 27 dari 27 run |
 | Berkas .dat ANSYS, tanpa ANSYS | PASS | 38 dari 38 pemeriksaan isi, M00 dan M01 |
 | Skrip SpaceClaim, Workbench, Mechanical, tanpa ANSYS | PASS | 20 dari 20 keadaan dengan objek tiruan |
-| Run ANSYS V2, S01-A | NOT_RUN | Belum dijalankan |
+| Run ANSYS V2, S01-A | REQUIRES_VERIFICATION | S01_A_V2_6mm_20261231_083953 |
 | Kebebasan mesh di ANSYS | NOT_RUN | Pilihan 3 pada JALANKAN_ANSYS_V2.bat |
 | S01-B, pendinginan parametrik | REQUIRES_VERIFICATION | Koefisien asumsi, tanpa data LHP |
 | S02 dan S03, grup A dan B | PENDING_DATA | Rekaman arus 4 dan 6 resistor belum ada |
@@ -98,6 +98,12 @@ Langkah 5 s dipakai sebagai acuan. Beban lepas pada 1.172 s, dan panas tiap lang
 | FEM V2 M04 terhadap FVM V2 M05 | Maksimum sel | 0,00060 | 0,00042 | −0,00041 | 0,0014 | −0,0012 | 0 | PASS |
 | FEM V2 M04 terhadap FVM V2 M05 | Rata-rata sel | 0,00108 | 0,00084 | −0,00084 | 0,0021 | −0,0020 | 0 | PASS |
 | FEM V2 M04 terhadap FVM V2 M05 | Rata-rata evaporator | 0,00075 | 0,00060 | 0,00060 | 0,0014 | 0,0014 | 0 | PASS |
+| FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Maksimum sel | 0,00206 | 0,00176 | −0,00121 | 0,0033 | 0,0022 | 0 | PASS |
+| FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Rata-rata sel | 0,00261 | 0,00210 | 0,00065 | 0,0062 | 0,0054 | 0 | PASS |
+| FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Rata-rata evaporator | 0,00244 | 0,00206 | −0,00206 | 0,0040 | −0,0040 | 0 | PASS |
+| FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Maksimum sel | 0,00222 | 0,00189 | −0,00078 | 0,0045 | 0,0034 | 0 | PASS |
+| FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Rata-rata sel | 0,00353 | 0,00277 | 0,00151 | 0,0083 | 0,0073 | 0 | PASS |
+| FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953 | Rata-rata evaporator | 0,00320 | 0,00268 | −0,00268 | 0,0053 | −0,0053 | 0 | PASS |
 
 FEM Python V1 memakai mesh dari ANSYS, jadi galat mesh keduanya sama dan tidak ikut teruji. FEM V2 dan FVM V2 membuat mesh sendiri. Rincian kesamaan dan perbedaan solver ada di `verification/independensi_solver.csv`.
 

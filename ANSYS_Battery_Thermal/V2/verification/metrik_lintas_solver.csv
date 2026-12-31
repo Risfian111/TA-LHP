@@ -14,4 +14,9 @@ FEM V2 pada model V1 terhadap ANSYS V1,Rata-rata evaporator,40,0.00230,0.00193,-
 FEM V2 M04 terhadap FVM V2 M05,Maksimum sel,250,0.00060,0.00042,-0.00041,0.00142,1242.8,-0.00123,0.0,-0.00142,0.08,PASS,"Berbagi config/model_v2.py; mesh, diskretisasi, dan penyelesai terpisah"
 FEM V2 M04 terhadap FVM V2 M05,Rata-rata sel,250,0.00108,0.00084,-0.00084,0.00210,1242.8,-0.00196,0.0,-0.00210,0.16,PASS,"Berbagi config/model_v2.py; mesh, diskretisasi, dan penyelesai terpisah"
 FEM V2 M04 terhadap FVM V2 M05,Rata-rata evaporator,250,0.00075,0.00060,0.00060,0.00139,1242.8,0.00139,0.0,0.00139,0.50,PASS,"Berbagi config/model_v2.py; mesh, diskretisasi, dan penyelesai terpisah"
-ANSYS V2,Semua besaran,0,,,,,,,,,,NOT_RUN,Menunggu run di komputer berlisensi
+FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Maksimum sel,50,0.00206,0.00176,-0.00121,0.00326,99.9,0.00220,0.0,0.00304,0.28,PASS,Mesh dan kode terpisah
+FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Rata-rata sel,50,0.00261,0.00210,0.00065,0.00617,1242.8,0.00539,0.0,0.00617,0.40,PASS,Mesh dan kode terpisah
+FEM V2 M04 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Rata-rata evaporator,50,0.00244,0.00206,-0.00206,0.00395,1242.8,-0.00395,0.0,-0.00395,1.55,PASS,Mesh dan kode terpisah
+FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Maksimum sel,50,0.00222,0.00189,-0.00078,0.00446,1242.8,0.00343,0.0,0.00446,0.30,PASS,Mesh dan kode terpisah
+FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Rata-rata sel,50,0.00353,0.00277,0.00151,0.00827,1242.8,0.00735,0.0,0.00827,0.54,PASS,Mesh dan kode terpisah
+FVM V2 M05 terhadap ANSYS V2 S01_A_V2_6mm_20261231_083953,Rata-rata evaporator,50,0.00320,0.00268,-0.00268,0.00534,1242.8,-0.00534,0.0,-0.00534,2.03,PASS,Mesh dan kode terpisah

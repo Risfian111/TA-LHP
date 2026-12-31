@@ -33,29 +33,29 @@ Terminal dan kabel menurunkan puncak menjadi 0,729 K karena menambah kapasitas p
 
 ## V1 dan V2 berdampingan
 
-| Besaran | V1, ANSYS | V2, FEM Python M04 |
-|---|---:|---:|
-| Celah antarsel (mm) | 23 | 19 |
-| Volume satu sel (mm³) | 208.780 | 208.780 |
-| Massa enam sel (kg) | 2,735 | 2,735 |
-| Volume tembaga (mm³) | 1.071.344 | 1.111.846 |
-| Massa tembaga (kg) | 9,570 | 9,932 |
-| Tebal pelat (mm) | 2,0 | 2,0 |
-| Pipa sumbu | 0 | 3 |
-| Celah tutup (mm) | 0 | 5 |
-| Jumlah benda | 22 | 49 |
-| Pasangan kontak | 20 | 31 |
-| Simpul | 97.186 | 1.046.049 |
-| Elemen padat | 86.918 | 1.010.880 |
-| Element Quality rata-rata dan terendah | 0,87 dan 0,22 | 0,55 dan 0,06 |
-| Rasio aspek terbesar | 5,9 | 9,6 |
-| Suhu maksimum sel (°C) | 21,438 | 21,443 |
-| Kenaikan maksimum sel (K) | 0,728 | 0,733 |
-| Kenaikan rata-rata sel, akhir (K) | 0,630 | 0,640 |
-| Kenaikan rata-rata evaporator, akhir (K) | 0,164 | 0,154 |
-| Energi panas (J) | 2.671 | 2.670 |
-| Lepas ke lingkungan (J) | 156 | 143 |
-| Waktu hitung (s) | 831 | 759 |
+| Besaran | V1, ANSYS | V2, FEM Python M04 | V2, ANSYS |
+|---|---:|---:|---:|
+| Celah antarsel (mm) | 23 | 19 |  |
+| Volume satu sel (mm³) | 208.780 | 208.780 |  |
+| Massa enam sel (kg) | 2,735 | 2,735 |  |
+| Volume tembaga (mm³) | 1.071.344 | 1.111.846 |  |
+| Massa tembaga (kg) | 9,570 | 9,932 |  |
+| Tebal pelat (mm) | 2,0 | 2,0 |  |
+| Pipa sumbu | 0 | 3 |  |
+| Celah tutup (mm) | 0 | 5 |  |
+| Jumlah benda | 22 | 49 |  |
+| Pasangan kontak | 20 | 31 |  |
+| Simpul | 97.186 | 1.046.049 |  |
+| Elemen padat | 86.918 | 1.010.880 |  |
+| Element Quality rata-rata dan terendah | 0,87 dan 0,22 | 0,55 dan 0,06 |  |
+| Rasio aspek terbesar | 5,9 | 9,6 |  |
+| Suhu maksimum sel (°C) | 21,438 | 21,443 |  |
+| Kenaikan maksimum sel (K) | 0,728 | 0,733 | 0,730 |
+| Kenaikan rata-rata sel, akhir (K) | 0,630 | 0,640 | 0,634 |
+| Kenaikan rata-rata evaporator, akhir (K) | 0,164 | 0,154 | 0,158 |
+| Energi panas (J) | 2.671 | 2.670 |  |
+| Lepas ke lingkungan (J) | 156 | 143 |  |
+| Waktu hitung (s) | 831 | 759 |  |
 
 Element Quality di bawah 0,1 pada V2 hanya ada di pelat tembaga, karena tebal 2 mm dibagi empat lapis. Studi mesh menunjukkan hasilnya tidak bergantung pada elemen tersebut.
 

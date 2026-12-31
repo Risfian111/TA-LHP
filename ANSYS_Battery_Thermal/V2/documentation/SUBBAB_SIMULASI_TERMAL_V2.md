@@ -1,6 +1,6 @@
 # Simulasi Termal Battery Pack pada Discharge Dua Resistor
 
-**Catatan kerja, hapus setelah kolom ANSYS terisi.** Tanda … menunggu run ANSYS V2. Setelah run selesai, jalankan `python GENERATE_REPORT.py` agar kolomnya terisi, lalu cocokkan kalimat pembahasan dengan angkanya.
+Kolom ANSYS diambil dari run `S01_A_V2_6mm_20261231_083953`.
 
 ## Metode
 
@@ -25,9 +25,9 @@ Persamaan yang sama diselesaikan dengan ANSYS Mechanical dan dua solver Python, 
 
 | Besaran | ANSYS | FEM | FVM |
 |---|---:|---:|---:|
-| Kenaikan suhu maksimum sel (K) | … | 0,733 | 0,734 |
-| Kenaikan rata-rata enam sel, akhir uji (K) | … | 0,640 | 0,642 |
-| Kenaikan rata-rata evaporator, akhir uji (K) | … | 0,154 | 0,152 |
+| Kenaikan suhu maksimum sel (K) | 0,730 | 0,733 | 0,734 |
+| Kenaikan rata-rata enam sel, akhir uji (K) | 0,634 | 0,640 | 0,642 |
+| Kenaikan rata-rata evaporator, akhir uji (K) | 0,158 | 0,154 | 0,152 |
 
 Suhu tertinggi 21,44 °C terjadi di sel 3 pada 1.168 s, sesaat sebelum beban dilepas. Titik itu berada di bagian atas sel, karena bagian bawah sel melepas panas ke lantai evaporator. Suhu rata-rata antarsel berbeda paling besar 0,04 K, dan sel di kedua ujung paling dingin.
 

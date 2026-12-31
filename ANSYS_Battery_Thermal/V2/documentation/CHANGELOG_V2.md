@@ -1,5 +1,10 @@
 # Changelog V2
 
+## 2.0.2, 31 Desember 2026
+
+- Run ANSYS V2 `S01_A_V2_6mm_20261231_083953` selesai dengan mesh campuran 154.522 simpul. Kenaikan maksimum 0,730 K, beda terbesar terhadap FEM Python 0,006 K.
+- Kebebasan mesh di ANSYS belum diuji. Run 4 mm (393.699 simpul) berhenti karena disk penuh.
+
 ## 2.0.1, 31 Desember 2026
 
 Run ANSYS V2 pertama gagal saat solve, jadi belum ada hasil ANSYS V2.

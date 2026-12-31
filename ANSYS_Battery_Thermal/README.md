@@ -2,7 +2,7 @@
 
 Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. Model memakai arus discharge terukur sebagai sumber panas dan geometri dari CAD.
 
-> **Status.** Model terbaru ada di folder [V2](V2/documentation/PANDUAN_V2.md), dengan geometri dari CAD 29 Desember 2026. Hasil V2 berasal dari FEM dan FVM Python, **belum dari ANSYS**. Run ANSYS V1 `S01_A_20261230_234220` selesai dan lolos pemeriksaan, tetapi memakai geometri lama. Model **belum tervalidasi** terhadap pengukuran suhu.
+> **Status.** Model terbaru ada di folder [V2](V2/documentation/PANDUAN_V2.md), dengan geometri dari CAD 29 Desember 2026. Hasil V2 berasal dari FEM dan FVM Python, dibandingkan dengan satu run ANSYS mesh 6 mm. Run ANSYS V1 `S01_A_20261230_234220` selesai dan lolos pemeriksaan, tetapi memakai geometri lama. Model **belum tervalidasi** terhadap pengukuran suhu.
 
 ## Model V2
 
@@ -12,9 +12,9 @@ Analisis numerik pendukung tugas akhir monitoring dan proteksi arus–tegangan. 
 | [Audit V1](V2/documentation/LAPORAN_AUDIT_V1.md) | Pemeriksaan hasil ANSYS V1 dari berkas solver |
 | [Perubahan V1 ke V2](V2/documentation/LAPORAN_PERUBAHAN_V2.md) | Beda geometri, pengaruhnya, dan hal yang perlu diukur |
 | [Verifikasi V2](V2/documentation/LAPORAN_VERIFIKASI_V2.md) | Studi mesh, langkah waktu, energi, dan antarsolver |
-| [Draf subbab V2](V2/documentation/SUBBAB_SIMULASI_TERMAL_V2.md) | Bahan laporan, kolom ANSYS belum terisi |
+| [Draf subbab V2](V2/documentation/SUBBAB_SIMULASI_TERMAL_V2.md) | Bahan laporan |
 
-Kenaikan suhu maksimum S01-A pada V2 adalah 0,733 K (FEM) dan 0,734 K (FVM). Bagian di bawah ini menjelaskan V1.
+Kenaikan suhu maksimum S01-A pada V2 adalah 0,733 K (FEM), 0,734 K (FVM), dan 0,730 K (ANSYS, mesh 6 mm). Bagian di bawah ini menjelaskan V1.
 
 ## Hasil utama V1
 
